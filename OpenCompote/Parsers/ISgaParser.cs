@@ -1,4 +1,3 @@
-
 namespace OpenCompote.SGA.Parsers;
 
 interface ISgaParser

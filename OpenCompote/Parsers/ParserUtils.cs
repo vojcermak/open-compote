@@ -28,7 +28,7 @@ internal static class ParserUtils
         sgaFile.Write(bytes);
     }
 
-        public static byte[] HashMD5(Stream fileStream, long dataLength, ReadOnlySpan<byte> initialValue)
+    public static byte[] HashMD5(Stream fileStream, long dataLength, ReadOnlySpan<byte> initialValue)
     {
         long originalPosition = fileStream.Position;
 
