@@ -1,0 +1,2938 @@
+Použití nastavení spuštění z OpenCompote.Cli/Properties/launchSettings.json...
+Reading /run/media/Vojta/Verbatim HDD/SteamLibrary/steamapps/common/Company of Heroes Relaunch/WW2/Archives/WW2Data.sga
+StreamCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+StreamCompress
+StreamCompress
+Uncompress
+Uncompress
+StreamCompress
+StreamCompress
+Uncompress
+StreamCompress
+StreamCompress
+StreamCompress
+StreamCompress
+StreamCompress
+StreamCompress
+StreamCompress
+StreamCompress
+StreamCompress
+StreamCompress
+StreamCompress
+StreamCompress
+StreamCompress
+StreamCompress
+StreamCompress
+Uncompress
+StreamCompress
+StreamCompress
+StreamCompress
+StreamCompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+StreamCompress
+StreamCompress
+StreamCompress
+Uncompress
+StreamCompress
+Uncompress
+StreamCompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+StreamCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+StreamCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+StreamCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+StreamCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+Uncompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+StreamCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+StreamCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+StreamCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+StreamCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+StreamCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+StreamCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+StreamCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+StreamCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+StreamCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+BufferCompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+Uncompress
+Uncompress
+Uncompress
+BufferCompress
+Uncompress
+Uncompress
+BufferCompress
+BufferCompress
+BufferCompress
+BufferCompress
+Uncompress
+Uncompress
+Archive name: WW2Data
+Drives:
+    Drive name: data
+    Drive alias: ww2otherdata
+    Folder: squadai
+      File: assault-building-plan.squadai - Size: 2529 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: assault-infantry-plan.squadai - Size: 1948 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: assault-la-fiere-building-plan.squadai - Size: 2529 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: assault-la-fiere-infantry-plan.squadai - Size: 1948 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: assault-la-fiere-vehicle-plan.squadai - Size: 1661 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: assault-vehicle-plan.squadai - Size: 1661 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: churchill-tank-shock.squadai - Size: 1794 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: cw-infantry-plan.squadai - Size: 4950 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: cw-reaction-plan.squadai - Size: 776 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: default-plan-sniper.squadai - Size: 487 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: default-plan.squadai - Size: 488 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: default-tank-plan.squadai - Size: 428 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: empty-plan.squadai - Size: 133 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: engineer-attack-plan.squadai - Size: 2584 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: infantry-idle-plan-no-move.squadai - Size: 832 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: infantry-idle-plan.squadai - Size: 833 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: infantry-plan.squadai - Size: 4880 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: infantry-prone.squadai - Size: 831 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: la-fiere-able-plan.squadai - Size: 2579 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: motorcycle-plan.squadai - Size: 428 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: officer-plan.squadai - Size: 1486 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: pe-infantry-plan.squadai - Size: 3898 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: pinned-reaction-plan.squadai - Size: 854 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: reaction-plan.squadai - Size: 774 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: reaction-plan_dive_for_cover.squadai - Size: 1235 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: sniper-plan.squadai - Size: 481 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: squadai-util.squadai - Size: 12470 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: stug-axis-plan.squadai - Size: 1046 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: surrender.squadai - Size: 501 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: tank-axis-plan.squadai - Size: 5309 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: tank-plan.squadai - Size: 6145 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: tank-ret-plan.squadai - Size: 2114 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: villers-bocage-reaction.squadai - Size: 2052 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: villers-bocage-tank-shock.squadai - Size: 1793 - Modified: 26.01.2017 18:24:46 +01:00 - CRC: 
+      File: weapon-team-plan.squadai - Size: 458 - Modified: 26.01.2017 18:24:47 +01:00 - CRC: 
+    Folder: simulation
+      Folder: deformdata
+        File: allied_hq.tga - Size: 16428 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: artillery_deform.tga - Size: 12332 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: artillery_reform.tga - Size: 12332 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: atpit_deform.tga - Size: 12332 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: axis_howitzer_deform.tga - Size: 49196 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: boforpit_deform.tga - Size: 12332 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: crater.tga - Size: 49196 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: crater_fill_in.tga - Size: 16428 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: hull_down_l_deform.tga - Size: 12332 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: hull_down_l_reform2.tga - Size: 16428 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: lock_deform.tga - Size: 30225 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: mg_deform.tga - Size: 12332 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: mortar_crater.tga - Size: 49196 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: mortarpit_deform.tga - Size: 12332 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: mortarpit_reform.tga - Size: 12332 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: offmap_artillery_crater.tga - Size: 49196 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: rubble_terrain_deformation_heightmap.tga - Size: 49196 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+        File: trench_dirt_deform.tga - Size: 12332 - Modified: 26.01.2017 18:23:54 +01:00 - CRC: 
+    Folder: scenarios
+      File: default_loadscreen.tga - Size: 7682444 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      Folder: gametypes
+        File: announce.lua - Size: 612 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+        File: collectpowerpoints.lua - Size: 7505 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+        File: deathmatch.lua - Size: 6419 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+        File: destroyhq.lua - Size: 6300 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+        File: gameover.lua - Size: 1668 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+        File: holdstrategicpoints.lua - Size: 9045 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+        File: objective.lua - Size: 877 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+        File: scartest.lua - Size: 3236 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+        File: util.lua - Size: 974 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      Folder: mp
+        File: ambientaudiodefaultpresets.scar - Size: 350 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+        File: coho_art_pass_versions.nis - Size: 10075 - Modified: 26.01.2017 18:22:03 +01:00 - CRC: 
+        Folder: classic
+          Folder: 2p_angoville farms
+            File: 2p_angoville farms.info - Size: 292 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+            File: 2p_angoville farms.options - Size: 107 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+            File: 2p_angoville farms.sgb - Size: 11716705 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+            File: 2p_angoville farms.tga - Size: 7682444 - Modified: 26.01.2017 18:20:11 +01:00 - CRC: 
+            File: 2p_angoville farms.xml - Size: 82466 - Modified: 26.01.2017 18:20:11 +01:00 - CRC: 
+            File: 2p_angoville farms_id.scar - Size: 532 - Modified: 26.01.2017 18:20:11 +01:00 - CRC: 
+            File: 2p_angoville farms_map.tga - Size: 2359340 - Modified: 26.01.2017 18:20:11 +01:00 - CRC: 
+            File: 2p_angoville farms_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:20:11 +01:00 - CRC: 
+            File: 2p_angoville farms_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:20:11 +01:00 - CRC: 
+            File: 2p_angoville farms_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:20:11 +01:00 - CRC: 
+            File: 2p_angoville farms_ss.tga - Size: 147500 - Modified: 26.01.2017 18:20:11 +01:00 - CRC: 
+            File: 2p_angoville farms_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:20:11 +01:00 - CRC: 
+            File: 2p_angoville farms_tty.tga - Size: 262162 - Modified: 26.01.2017 18:20:11 +01:00 - CRC: 
+          Folder: 2p_beach_assault
+            File: 2p_beach_assault.info - Size: 294 - Modified: 26.01.2017 18:20:11 +01:00 - CRC: 
+            File: 2p_beach_assault.sgb - Size: 18027025 - Modified: 26.01.2017 18:20:11 +01:00 - CRC: 
+            File: 2p_beach_assault.tga - Size: 7682444 - Modified: 26.01.2017 18:20:12 +01:00 - CRC: 
+            File: 2p_beach_assault_id.scar - Size: 102 - Modified: 26.01.2017 18:20:12 +01:00 - CRC: 
+            File: 2p_beach_assault_map.tga - Size: 2095148 - Modified: 26.01.2017 18:20:12 +01:00 - CRC: 
+            File: 2p_beach_assault_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:20:12 +01:00 - CRC: 
+            File: 2p_beach_assault_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:20:12 +01:00 - CRC: 
+            File: 2p_beach_assault_mm.tga - Size: 2095122 - Modified: 26.01.2017 18:20:12 +01:00 - CRC: 
+            File: 2p_beach_assault_ss.tga - Size: 147500 - Modified: 26.01.2017 18:20:12 +01:00 - CRC: 
+            File: 2p_beach_assault_tml.tga - Size: 2095122 - Modified: 26.01.2017 18:20:12 +01:00 - CRC: 
+          Folder: 2p_beaux lowlands
+            File: 2p_beaux lowlands.info - Size: 291 - Modified: 26.01.2017 18:20:12 +01:00 - CRC: 
+            File: 2p_beaux lowlands.options - Size: 95 - Modified: 26.01.2017 18:20:12 +01:00 - CRC: 
+            File: 2p_beaux lowlands.sgb - Size: 15111249 - Modified: 26.01.2017 18:20:12 +01:00 - CRC: 
+            File: 2p_beaux lowlands.tga - Size: 9630240 - Modified: 26.01.2017 18:20:13 +01:00 - CRC: 
+            File: 2p_beaux lowlands.xml - Size: 89345 - Modified: 26.01.2017 18:20:13 +01:00 - CRC: 
+            File: 2p_beaux lowlands_id.scar - Size: 2899 - Modified: 26.01.2017 18:20:13 +01:00 - CRC: 
+            File: 2p_beaux lowlands_map.tga - Size: 1450028 - Modified: 26.01.2017 18:20:13 +01:00 - CRC: 
+            File: 2p_beaux lowlands_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:20:14 +01:00 - CRC: 
+            File: 2p_beaux lowlands_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:20:14 +01:00 - CRC: 
+            File: 2p_beaux lowlands_mm.tga - Size: 1450002 - Modified: 26.01.2017 18:20:14 +01:00 - CRC: 
+            File: 2p_beaux lowlands_ss.tga - Size: 147500 - Modified: 26.01.2017 18:20:14 +01:00 - CRC: 
+            File: 2p_beaux lowlands_tml.tga - Size: 1450002 - Modified: 26.01.2017 18:20:15 +01:00 - CRC: 
+            File: 2p_beaux lowlands_tty.tga - Size: 262162 - Modified: 26.01.2017 18:20:15 +01:00 - CRC: 
+          Folder: 2p_bernieres-sur-mer
+            File: 2p_bernieres-sur-mer.info - Size: 291 - Modified: 26.01.2017 18:20:15 +01:00 - CRC: 
+            File: 2p_bernieres-sur-mer.options - Size: 125 - Modified: 26.01.2017 18:20:15 +01:00 - CRC: 
+            File: 2p_bernieres-sur-mer.sgb - Size: 21780876 - Modified: 26.01.2017 18:20:15 +01:00 - CRC: 
+            File: 2p_bernieres-sur-mer.tga - Size: 7682444 - Modified: 26.01.2017 18:20:15 +01:00 - CRC: 
+            File: 2p_bernieres-sur-mer.xml - Size: 154280 - Modified: 26.01.2017 18:20:15 +01:00 - CRC: 
+            File: 2p_bernieres-sur-mer_id.scar - Size: 1052 - Modified: 26.01.2017 18:20:15 +01:00 - CRC: 
+            File: 2p_bernieres-sur-mer_map.tga - Size: 1631276 - Modified: 26.01.2017 18:20:16 +01:00 - CRC: 
+            File: 2p_bernieres-sur-mer_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:20:16 +01:00 - CRC: 
+            File: 2p_bernieres-sur-mer_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:20:16 +01:00 - CRC: 
+            File: 2p_bernieres-sur-mer_mm.tga - Size: 1631250 - Modified: 26.01.2017 18:20:16 +01:00 - CRC: 
+            File: 2p_bernieres-sur-mer_ss.tga - Size: 147500 - Modified: 26.01.2017 18:20:16 +01:00 - CRC: 
+            File: 2p_bernieres-sur-mer_tml.tga - Size: 1631250 - Modified: 26.01.2017 18:20:16 +01:00 - CRC: 
+            File: 2p_bernieres-sur-mer_tty.tga - Size: 262162 - Modified: 26.01.2017 18:20:16 +01:00 - CRC: 
+          Folder: 2p_best
+            File: 2p_best.info - Size: 292 - Modified: 26.01.2017 18:20:16 +01:00 - CRC: 
+            File: 2p_best.options - Size: 108 - Modified: 26.01.2017 18:20:16 +01:00 - CRC: 
+            File: 2p_best.sgb - Size: 14867556 - Modified: 26.01.2017 18:20:17 +01:00 - CRC: 
+            File: 2p_best.tga - Size: 7682444 - Modified: 26.01.2017 18:20:17 +01:00 - CRC: 
+            File: 2p_best_id.scar - Size: 1265 - Modified: 26.01.2017 18:20:17 +01:00 - CRC: 
+            File: 2p_best_map.tga - Size: 1834028 - Modified: 26.01.2017 18:20:19 +01:00 - CRC: 
+            File: 2p_best_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:20:19 +01:00 - CRC: 
+            File: 2p_best_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:20:19 +01:00 - CRC: 
+            File: 2p_best_mm.tga - Size: 1834002 - Modified: 26.01.2017 18:20:19 +01:00 - CRC: 
+            File: 2p_best_ss.tga - Size: 147500 - Modified: 26.01.2017 18:20:19 +01:00 - CRC: 
+            File: 2p_best_tml.tga - Size: 1834002 - Modified: 26.01.2017 18:20:19 +01:00 - CRC: 
+          Folder: 2p_carpiquet
+            File: 2p_carpiquet.info - Size: 297 - Modified: 26.01.2017 18:20:19 +01:00 - CRC: 
+            File: 2p_carpiquet.options - Size: 96 - Modified: 26.01.2017 18:20:19 +01:00 - CRC: 
+            File: 2p_carpiquet.sgb - Size: 20568707 - Modified: 26.01.2017 18:20:20 +01:00 - CRC: 
+            File: 2p_carpiquet_id.scar - Size: 102 - Modified: 26.01.2017 18:20:20 +01:00 - CRC: 
+            File: 2p_carpiquet_map.rgt - Size: 1637950 - Modified: 26.01.2017 18:21:10 +01:00 - CRC: 
+            File: 2p_carpiquet_map_anih_base.rgt - Size: 168494 - Modified: 26.01.2017 18:21:10 +01:00 - CRC: 
+            File: 2p_carpiquet_map_anih_slots.rgt - Size: 168542 - Modified: 26.01.2017 18:21:10 +01:00 - CRC: 
+            File: 2p_carpiquet_map_base.rgt - Size: 158269 - Modified: 26.01.2017 18:21:10 +01:00 - CRC: 
+            File: 2p_carpiquet_map_slots.rgt - Size: 158374 - Modified: 26.01.2017 18:21:10 +01:00 - CRC: 
+            File: 2p_carpiquet_map_vic_base.rgt - Size: 168642 - Modified: 26.01.2017 18:21:10 +01:00 - CRC: 
+            File: 2p_carpiquet_map_vic_slots.rgt - Size: 168689 - Modified: 26.01.2017 18:21:10 +01:00 - CRC: 
+            File: 2p_carpiquet_mm.tga - Size: 1631250 - Modified: 26.01.2017 18:21:10 +01:00 - CRC: 
+            File: 2p_carpiquet_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:10 +01:00 - CRC: 
+            File: 2p_carpiquet_tml.tga - Size: 1631250 - Modified: 26.01.2017 18:21:10 +01:00 - CRC: 
+          Folder: 2p_circle_wall
+            File: 2p_circle_wall.info - Size: 291 - Modified: 26.01.2017 18:21:10 +01:00 - CRC: 
+            File: 2p_circle_wall.options - Size: 105 - Modified: 26.01.2017 18:21:10 +01:00 - CRC: 
+            File: 2p_circle_wall.sgb - Size: 17554584 - Modified: 26.01.2017 18:21:10 +01:00 - CRC: 
+            File: 2p_circle_wall.tga - Size: 7682444 - Modified: 26.01.2017 18:21:10 +01:00 - CRC: 
+            File: 2p_circle_wall.xml - Size: 65170 - Modified: 26.01.2017 18:21:11 +01:00 - CRC: 
+            File: 2p_circle_wall_id.scar - Size: 669 - Modified: 26.01.2017 18:21:11 +01:00 - CRC: 
+            File: 2p_circle_wall_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:11 +01:00 - CRC: 
+            File: 2p_circle_wall_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:11 +01:00 - CRC: 
+            File: 2p_circle_wall_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:11 +01:00 - CRC: 
+            File: 2p_circle_wall_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:11 +01:00 - CRC: 
+            File: 2p_circle_wall_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:11 +01:00 - CRC: 
+            File: 2p_circle_wall_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:11 +01:00 - CRC: 
+            File: 2p_circle_wall_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:11 +01:00 - CRC: 
+          Folder: 2p_flooded_plains
+            File: 2p_flooded_plains.info - Size: 291 - Modified: 26.01.2017 18:21:11 +01:00 - CRC: 
+            File: 2p_flooded_plains.sgb - Size: 18313861 - Modified: 26.01.2017 18:21:11 +01:00 - CRC: 
+            File: 2p_flooded_plains.tga - Size: 7682444 - Modified: 26.01.2017 18:21:12 +01:00 - CRC: 
+            File: 2p_flooded_plains_id.scar - Size: 293 - Modified: 26.01.2017 18:21:12 +01:00 - CRC: 
+            File: 2p_flooded_plains_map.psd - Size: 6578163 - Modified: 26.01.2017 18:21:12 +01:00 - CRC: 
+            File: 2p_flooded_plains_map.tga - Size: 1886252 - Modified: 26.01.2017 18:21:12 +01:00 - CRC: 
+            File: 2p_flooded_plains_map_base.tga - Size: 1886252 - Modified: 26.01.2017 18:21:12 +01:00 - CRC: 
+            File: 2p_flooded_plains_map_slots.tga - Size: 1886252 - Modified: 26.01.2017 18:21:12 +01:00 - CRC: 
+            File: 2p_flooded_plains_mm.tga - Size: 1886226 - Modified: 26.01.2017 18:21:12 +01:00 - CRC: 
+            File: 2p_flooded_plains_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:12 +01:00 - CRC: 
+            File: 2p_flooded_plains_tml.tga - Size: 1886226 - Modified: 26.01.2017 18:21:12 +01:00 - CRC: 
+          Folder: 2p_langres
+            File: 2p_langres.info - Size: 297 - Modified: 26.01.2017 18:21:12 +01:00 - CRC: 
+            File: 2p_langres.sgb - Size: 12302452 - Modified: 26.01.2017 18:21:13 +01:00 - CRC: 
+            File: 2p_langres.tga - Size: 7682444 - Modified: 26.01.2017 18:21:13 +01:00 - CRC: 
+            File: 2p_langres.txt - Size: 100 - Modified: 26.01.2017 18:21:13 +01:00 - CRC: 
+            File: 2p_langres_id.scar - Size: 687 - Modified: 26.01.2017 18:21:13 +01:00 - CRC: 
+            File: 2p_langres_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:13 +01:00 - CRC: 
+            File: 2p_langres_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:13 +01:00 - CRC: 
+            File: 2p_langres_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:13 +01:00 - CRC: 
+            File: 2p_langres_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:13 +01:00 - CRC: 
+            File: 2p_langres_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:13 +01:00 - CRC: 
+            File: 2p_langres_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:13 +01:00 - CRC: 
+            File: 2p_langres_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:13 +01:00 - CRC: 
+          Folder: 2p_lyon
+            File: 2p_lyon.info - Size: 308 - Modified: 26.01.2017 18:21:13 +01:00 - CRC: 
+            File: 2p_lyon.sgb - Size: 27351181 - Modified: 26.01.2017 18:21:14 +01:00 - CRC: 
+            File: 2p_lyon.tga - Size: 7682444 - Modified: 26.01.2017 18:21:14 +01:00 - CRC: 
+            File: 2p_lyon.xml - Size: 195507 - Modified: 26.01.2017 18:21:14 +01:00 - CRC: 
+            File: 2p_lyon_id.scar - Size: 102 - Modified: 26.01.2017 18:21:14 +01:00 - CRC: 
+            File: 2p_lyon_map.tga - Size: 2021420 - Modified: 26.01.2017 18:21:14 +01:00 - CRC: 
+            File: 2p_lyon_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:14 +01:00 - CRC: 
+            File: 2p_lyon_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:14 +01:00 - CRC: 
+            File: 2p_lyon_mm.tga - Size: 2021394 - Modified: 26.01.2017 18:21:15 +01:00 - CRC: 
+            File: 2p_lyon_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:15 +01:00 - CRC: 
+            File: 2p_lyon_tml.tga - Size: 2021394 - Modified: 26.01.2017 18:21:15 +01:00 - CRC: 
+            File: 2p_lyon_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:15 +01:00 - CRC: 
+          Folder: 2p_semois
+            File: 2p_semois.info - Size: 293 - Modified: 26.01.2017 18:21:15 +01:00 - CRC: 
+            File: 2p_semois.options - Size: 91 - Modified: 26.01.2017 18:21:15 +01:00 - CRC: 
+            File: 2p_semois.sgb - Size: 18876155 - Modified: 26.01.2017 18:21:15 +01:00 - CRC: 
+            File: 2p_semois.tga - Size: 7682444 - Modified: 26.01.2017 18:21:15 +01:00 - CRC: 
+            File: 2p_semois.xml - Size: 125268 - Modified: 26.01.2017 18:21:15 +01:00 - CRC: 
+            File: 2p_semois_fe.tga - Size: 219068 - Modified: 26.01.2017 18:21:15 +01:00 - CRC: 
+            File: 2p_semois_id.scar - Size: 102 - Modified: 26.01.2017 18:21:15 +01:00 - CRC: 
+            File: 2p_semois_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:15 +01:00 - CRC: 
+            File: 2p_semois_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:15 +01:00 - CRC: 
+            File: 2p_semois_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:16 +01:00 - CRC: 
+            File: 2p_semois_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:16 +01:00 - CRC: 
+            File: 2p_semois_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:16 +01:00 - CRC: 
+            File: 2p_semois_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:16 +01:00 - CRC: 
+            File: 2p_semois_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:16 +01:00 - CRC: 
+          Folder: 2p_st_mere_dumont
+            File: 2p_st_mere_dumont.info - Size: 327 - Modified: 26.01.2017 18:21:16 +01:00 - CRC: 
+            File: 2p_st_mere_dumont.sgb - Size: 16882418 - Modified: 26.01.2017 18:21:16 +01:00 - CRC: 
+            File: 2p_st_mere_dumont.tga - Size: 7682444 - Modified: 26.01.2017 18:21:16 +01:00 - CRC: 
+            File: 2p_st_mere_dumont.xml - Size: 100636 - Modified: 26.01.2017 18:21:16 +01:00 - CRC: 
+            File: 2p_st_mere_dumont_id.scar - Size: 408 - Modified: 26.01.2017 18:21:16 +01:00 - CRC: 
+            File: 2p_st_mere_dumont_map.tga - Size: 1413164 - Modified: 26.01.2017 18:21:16 +01:00 - CRC: 
+            File: 2p_st_mere_dumont_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:16 +01:00 - CRC: 
+            File: 2p_st_mere_dumont_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:16 +01:00 - CRC: 
+            File: 2p_st_mere_dumont_mm.tga - Size: 1413138 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_st_mere_dumont_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_st_mere_dumont_tml.tga - Size: 1413138 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_st_mere_dumont_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+          Folder: 2p_sturzdorf
+            File: 2p_sturzdorf.info - Size: 291 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_sturzdorf.options - Size: 97 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_sturzdorf.sgb - Size: 14305136 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_sturzdorf.tga - Size: 7682444 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_sturzdorf.xml - Size: 115256 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_sturzdorf_id.scar - Size: 707 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_sturzdorf_map.tga - Size: 2095148 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_sturzdorf_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_sturzdorf_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_sturzdorf_mm.tga - Size: 2095122 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_sturzdorf_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_sturzdorf_tml.tga - Size: 2095122 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_sturzdorf_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+          Folder: 2p_verrieres_ridge
+            File: 2p_verrieres_ridge.info - Size: 291 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_verrieres_ridge.options - Size: 106 - Modified: 26.01.2017 18:21:17 +01:00 - CRC: 
+            File: 2p_verrieres_ridge.sgb - Size: 15749184 - Modified: 26.01.2017 18:21:18 +01:00 - CRC: 
+            File: 2p_verrieres_ridge.tga - Size: 7682444 - Modified: 26.01.2017 18:21:18 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_id.scar - Size: 306 - Modified: 26.01.2017 18:21:18 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:18 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:18 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:18 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:18 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:18 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:18 +01:00 - CRC: 
+          Folder: 2p_verrieres_ridge_no_bunkers
+            File: 2p_verrieres_ridge_no_bunkers.info - Size: 292 - Modified: 26.01.2017 18:21:18 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_no_bunkers.options - Size: 106 - Modified: 26.01.2017 18:21:18 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_no_bunkers.sgb - Size: 15747079 - Modified: 26.01.2017 18:21:19 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_no_bunkers_id.scar - Size: 306 - Modified: 26.01.2017 18:21:19 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_no_bunkers_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:19 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_no_bunkers_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:19 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_no_bunkers_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:19 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_no_bunkers_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:19 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_no_bunkers_ss.tga - Size: 83420 - Modified: 26.01.2017 18:21:19 +01:00 - CRC: 
+            File: 2p_verrieres_ridge_no_bunkers_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:19 +01:00 - CRC: 
+          Folder: 2p_wrecked_train
+            File: 2p_wrecked_train.info - Size: 326 - Modified: 26.01.2017 18:21:19 +01:00 - CRC: 
+            File: 2p_wrecked_train.sgb - Size: 12803404 - Modified: 26.01.2017 18:21:19 +01:00 - CRC: 
+            File: 2p_wrecked_train.tga - Size: 7682444 - Modified: 26.01.2017 18:21:20 +01:00 - CRC: 
+            File: 2p_wrecked_train_id.scar - Size: 899 - Modified: 26.01.2017 18:21:20 +01:00 - CRC: 
+            File: 2p_wrecked_train_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:20 +01:00 - CRC: 
+            File: 2p_wrecked_train_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:20 +01:00 - CRC: 
+            File: 2p_wrecked_train_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:20 +01:00 - CRC: 
+            File: 2p_wrecked_train_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:20 +01:00 - CRC: 
+            File: 2p_wrecked_train_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:20 +01:00 - CRC: 
+            File: 2p_wrecked_train_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:20 +01:00 - CRC: 
+            File: 2p_wrecked_train_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:20 +01:00 - CRC: 
+          Folder: 4p_achelous river
+            File: 4p_achelous river.info - Size: 292 - Modified: 26.01.2017 18:21:20 +01:00 - CRC: 
+            File: 4p_achelous river.sgb - Size: 18910179 - Modified: 26.01.2017 18:21:20 +01:00 - CRC: 
+            File: 4p_achelous river.tga - Size: 7682444 - Modified: 26.01.2017 18:21:21 +01:00 - CRC: 
+            File: 4p_achelous river_id.scar - Size: 102 - Modified: 26.01.2017 18:21:21 +01:00 - CRC: 
+            File: 4p_achelous river_map.psd - Size: 8025063 - Modified: 26.01.2017 18:21:21 +01:00 - CRC: 
+            File: 4p_achelous river_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:21 +01:00 - CRC: 
+            File: 4p_achelous river_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:21 +01:00 - CRC: 
+            File: 4p_achelous river_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:21 +01:00 - CRC: 
+            File: 4p_achelous river_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:21 +01:00 - CRC: 
+            File: 4p_achelous river_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:21 +01:00 - CRC: 
+            File: 4p_achelous river_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:21 +01:00 - CRC: 
+          Folder: 4p_bedum
+            File: 4p_bedum.info - Size: 292 - Modified: 26.01.2017 18:21:21 +01:00 - CRC: 
+            File: 4p_bedum.options - Size: 116 - Modified: 26.01.2017 18:21:21 +01:00 - CRC: 
+            File: 4p_bedum.sgb - Size: 21471830 - Modified: 26.01.2017 18:21:22 +01:00 - CRC: 
+            File: 4p_bedum.tga - Size: 7682444 - Modified: 26.01.2017 18:21:24 +01:00 - CRC: 
+            File: 4p_bedum_id.scar - Size: 1780 - Modified: 26.01.2017 18:21:24 +01:00 - CRC: 
+            File: 4p_bedum_map.tga - Size: 1812524 - Modified: 26.01.2017 18:21:24 +01:00 - CRC: 
+            File: 4p_bedum_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:24 +01:00 - CRC: 
+            File: 4p_bedum_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:24 +01:00 - CRC: 
+            File: 4p_bedum_mm.tga - Size: 1812498 - Modified: 26.01.2017 18:21:24 +01:00 - CRC: 
+            File: 4p_bedum_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:24 +01:00 - CRC: 
+            File: 4p_bedum_tml.tga - Size: 1812498 - Modified: 26.01.2017 18:21:24 +01:00 - CRC: 
+          Folder: 4p_coastal_harbour
+            File: 4p_coastal_harbour.info - Size: 291 - Modified: 26.01.2017 18:21:24 +01:00 - CRC: 
+            File: 4p_coastal_harbour.options - Size: 116 - Modified: 26.01.2017 18:21:24 +01:00 - CRC: 
+            File: 4p_coastal_harbour.sgb - Size: 18743442 - Modified: 26.01.2017 18:21:24 +01:00 - CRC: 
+            File: 4p_coastal_harbour.tga - Size: 7682444 - Modified: 26.01.2017 18:21:25 +01:00 - CRC: 
+            File: 4p_coastal_harbour.xml - Size: 70881 - Modified: 26.01.2017 18:21:25 +01:00 - CRC: 
+            File: 4p_coastal_harbour_id.scar - Size: 828 - Modified: 26.01.2017 18:21:25 +01:00 - CRC: 
+            File: 4p_coastal_harbour_map.tga - Size: 1714220 - Modified: 26.01.2017 18:21:25 +01:00 - CRC: 
+            File: 4p_coastal_harbour_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:25 +01:00 - CRC: 
+            File: 4p_coastal_harbour_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:25 +01:00 - CRC: 
+            File: 4p_coastal_harbour_mm.tga - Size: 1714194 - Modified: 26.01.2017 18:21:25 +01:00 - CRC: 
+            File: 4p_coastal_harbour_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:25 +01:00 - CRC: 
+            File: 4p_coastal_harbour_tml.tga - Size: 1714194 - Modified: 26.01.2017 18:21:25 +01:00 - CRC: 
+            File: 4p_coastal_harbour_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:25 +01:00 - CRC: 
+          Folder: 4p_ecliptic fields
+            File: 4p_ecliptic_fields.info - Size: 292 - Modified: 26.01.2017 18:21:25 +01:00 - CRC: 
+            File: 4p_ecliptic_fields.sgb - Size: 21536287 - Modified: 26.01.2017 18:21:25 +01:00 - CRC: 
+            File: 4p_ecliptic_fields.tga - Size: 7682444 - Modified: 26.01.2017 18:21:27 +01:00 - CRC: 
+            File: 4p_ecliptic_fields_id.scar - Size: 163 - Modified: 26.01.2017 18:21:29 +01:00 - CRC: 
+            File: 4p_ecliptic_fields_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:29 +01:00 - CRC: 
+            File: 4p_ecliptic_fields_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:30 +01:00 - CRC: 
+            File: 4p_ecliptic_fields_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:30 +01:00 - CRC: 
+            File: 4p_ecliptic_fields_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:30 +01:00 - CRC: 
+            File: 4p_ecliptic_fields_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:30 +01:00 - CRC: 
+            File: 4p_ecliptic_fields_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:30 +01:00 - CRC: 
+          Folder: 4p_etavaux
+            File: 4p_etavaux.info - Size: 290 - Modified: 26.01.2017 18:21:30 +01:00 - CRC: 
+            File: 4p_etavaux.options - Size: 110 - Modified: 26.01.2017 18:21:30 +01:00 - CRC: 
+            File: 4p_etavaux.sgb - Size: 30577464 - Modified: 26.01.2017 18:21:30 +01:00 - CRC: 
+            File: 4p_etavaux.tga - Size: 7682444 - Modified: 26.01.2017 18:21:31 +01:00 - CRC: 
+            File: 4p_etavaux_id.scar - Size: 2361 - Modified: 26.01.2017 18:21:31 +01:00 - CRC: 
+            File: 4p_etavaux_map.tga - Size: 1474604 - Modified: 26.01.2017 18:21:31 +01:00 - CRC: 
+            File: 4p_etavaux_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:31 +01:00 - CRC: 
+            File: 4p_etavaux_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:31 +01:00 - CRC: 
+            File: 4p_etavaux_mm.tga - Size: 1474578 - Modified: 26.01.2017 18:21:31 +01:00 - CRC: 
+            File: 4p_etavaux_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:31 +01:00 - CRC: 
+            File: 4p_etavaux_tml.tga - Size: 1474578 - Modified: 26.01.2017 18:21:31 +01:00 - CRC: 
+          Folder: 4p_linden
+            File: 4p_linden.info - Size: 291 - Modified: 26.01.2017 18:21:31 +01:00 - CRC: 
+            File: 4p_linden.options - Size: 105 - Modified: 26.01.2017 18:21:31 +01:00 - CRC: 
+            File: 4p_linden.sgb - Size: 25867235 - Modified: 26.01.2017 18:21:32 +01:00 - CRC: 
+            File: 4p_linden.tga - Size: 7682444 - Modified: 26.01.2017 18:21:32 +01:00 - CRC: 
+            File: 4p_linden_id.scar - Size: 1250 - Modified: 26.01.2017 18:21:32 +01:00 - CRC: 
+            File: 4p_linden_map.tga - Size: 1729580 - Modified: 26.01.2017 18:21:32 +01:00 - CRC: 
+            File: 4p_linden_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:32 +01:00 - CRC: 
+            File: 4p_linden_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:32 +01:00 - CRC: 
+            File: 4p_linden_mm.tga - Size: 1729554 - Modified: 26.01.2017 18:21:32 +01:00 - CRC: 
+            File: 4p_linden_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:32 +01:00 - CRC: 
+            File: 4p_linden_tml.tga - Size: 1729554 - Modified: 26.01.2017 18:21:32 +01:00 - CRC: 
+          Folder: 4p_lorraine
+            File: 4p_lorraine.info - Size: 292 - Modified: 26.01.2017 18:21:32 +01:00 - CRC: 
+            File: 4p_lorraine.options - Size: 102 - Modified: 26.01.2017 18:21:32 +01:00 - CRC: 
+            File: 4p_lorraine.sgb - Size: 19295405 - Modified: 26.01.2017 18:21:32 +01:00 - CRC: 
+            File: 4p_lorraine.tga - Size: 7682444 - Modified: 26.01.2017 18:21:33 +01:00 - CRC: 
+            File: 4p_lorraine.xml - Size: 126395 - Modified: 26.01.2017 18:21:33 +01:00 - CRC: 
+            File: 4p_lorraine_id.scar - Size: 872 - Modified: 26.01.2017 18:21:33 +01:00 - CRC: 
+            File: 4p_lorraine_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:33 +01:00 - CRC: 
+            File: 4p_lorraine_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:33 +01:00 - CRC: 
+            File: 4p_lorraine_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:33 +01:00 - CRC: 
+            File: 4p_lorraine_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:33 +01:00 - CRC: 
+            File: 4p_lorraine_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:33 +01:00 - CRC: 
+            File: 4p_lorraine_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:33 +01:00 - CRC: 
+            File: 4p_lorraine_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:33 +01:00 - CRC: 
+          Folder: 4p_lyon
+            File: 4p_lyon.info - Size: 310 - Modified: 26.01.2017 18:21:33 +01:00 - CRC: 
+            File: 4p_lyon.options - Size: 95 - Modified: 26.01.2017 18:21:33 +01:00 - CRC: 
+            File: 4p_lyon.sgb - Size: 27435529 - Modified: 26.01.2017 18:21:33 +01:00 - CRC: 
+            File: 4p_lyon.tga - Size: 7682444 - Modified: 26.01.2017 18:21:34 +01:00 - CRC: 
+            File: 4p_lyon.xml - Size: 195727 - Modified: 26.01.2017 18:21:35 +01:00 - CRC: 
+            File: 4p_lyon_id.scar - Size: 1037 - Modified: 26.01.2017 18:21:36 +01:00 - CRC: 
+            File: 4p_lyon_map.tga - Size: 2021420 - Modified: 26.01.2017 18:21:36 +01:00 - CRC: 
+            File: 4p_lyon_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:36 +01:00 - CRC: 
+            File: 4p_lyon_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:36 +01:00 - CRC: 
+            File: 4p_lyon_mm.tga - Size: 2021394 - Modified: 26.01.2017 18:21:36 +01:00 - CRC: 
+            File: 4p_lyon_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:36 +01:00 - CRC: 
+            File: 4p_lyon_tml.tga - Size: 2021394 - Modified: 26.01.2017 18:21:36 +01:00 - CRC: 
+            File: 4p_lyon_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:36 +01:00 - CRC: 
+          Folder: 4p_mcgechaens war
+            File: 4p_mcgechaens war.info - Size: 290 - Modified: 26.01.2017 18:21:36 +01:00 - CRC: 
+            File: 4p_mcgechaens war.options - Size: 98 - Modified: 26.01.2017 18:21:36 +01:00 - CRC: 
+            File: 4p_mcgechaens war.sgb - Size: 24033831 - Modified: 26.01.2017 18:21:36 +01:00 - CRC: 
+            File: 4p_mcgechaens war.tga - Size: 7682444 - Modified: 26.01.2017 18:21:36 +01:00 - CRC: 
+            File: 4p_mcgechaens war.xml - Size: 175932 - Modified: 26.01.2017 18:21:36 +01:00 - CRC: 
+            File: 4p_mcgechaens war_id.scar - Size: 1037 - Modified: 26.01.2017 18:21:36 +01:00 - CRC: 
+            File: 4p_mcgechaens war_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:37 +01:00 - CRC: 
+            File: 4p_mcgechaens war_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:37 +01:00 - CRC: 
+            File: 4p_mcgechaens war_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:37 +01:00 - CRC: 
+            File: 4p_mcgechaens war_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:37 +01:00 - CRC: 
+            File: 4p_mcgechaens war_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:37 +01:00 - CRC: 
+            File: 4p_mcgechaens war_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:37 +01:00 - CRC: 
+            File: 4p_mcgechaens war_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:37 +01:00 - CRC: 
+          Folder: 4p_point_du_hoc
+            File: 4p_point_du_hoc.info - Size: 291 - Modified: 26.01.2017 18:21:37 +01:00 - CRC: 
+            File: 4p_point_du_hoc.options - Size: 105 - Modified: 26.01.2017 18:21:37 +01:00 - CRC: 
+            File: 4p_point_du_hoc.sgb - Size: 29055817 - Modified: 26.01.2017 18:21:37 +01:00 - CRC: 
+            File: 4p_point_du_hoc.tga - Size: 7682444 - Modified: 26.01.2017 18:21:37 +01:00 - CRC: 
+            File: 4p_point_du_hoc.xml - Size: 174819 - Modified: 26.01.2017 18:21:37 +01:00 - CRC: 
+            File: 4p_point_du_hoc_id.scar - Size: 1387 - Modified: 26.01.2017 18:21:37 +01:00 - CRC: 
+            File: 4p_point_du_hoc_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:37 +01:00 - CRC: 
+            File: 4p_point_du_hoc_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:38 +01:00 - CRC: 
+            File: 4p_point_du_hoc_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:38 +01:00 - CRC: 
+            File: 4p_point_du_hoc_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:38 +01:00 - CRC: 
+            File: 4p_point_du_hoc_ss.tga - Size: 110636 - Modified: 26.01.2017 18:21:38 +01:00 - CRC: 
+            File: 4p_point_du_hoc_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:38 +01:00 - CRC: 
+            File: 4p_point_du_hoc_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:38 +01:00 - CRC: 
+          Folder: 4p_rails and metal
+            File: 4p_rails and metal.info - Size: 292 - Modified: 26.01.2017 18:21:38 +01:00 - CRC: 
+            File: 4p_rails and metal.options - Size: 101 - Modified: 26.01.2017 18:21:38 +01:00 - CRC: 
+            File: 4p_rails and metal.sgb - Size: 20539992 - Modified: 26.01.2017 18:21:39 +01:00 - CRC: 
+            File: 4p_rails and metal.tga - Size: 7682444 - Modified: 26.01.2017 18:21:39 +01:00 - CRC: 
+            File: 4p_rails and metal.xml - Size: 162498 - Modified: 26.01.2017 18:21:39 +01:00 - CRC: 
+            File: 4p_rails and metal_id.scar - Size: 1631 - Modified: 26.01.2017 18:21:39 +01:00 - CRC: 
+            File: 4p_rails and metal_map.tga - Size: 1179692 - Modified: 26.01.2017 18:21:39 +01:00 - CRC: 
+            File: 4p_rails and metal_map_base.tga - Size: 1179692 - Modified: 26.01.2017 18:21:39 +01:00 - CRC: 
+            File: 4p_rails and metal_map_slots.tga - Size: 1179692 - Modified: 26.01.2017 18:21:39 +01:00 - CRC: 
+            File: 4p_rails and metal_mm.tga - Size: 1179666 - Modified: 26.01.2017 18:21:39 +01:00 - CRC: 
+            File: 4p_rails and metal_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:39 +01:00 - CRC: 
+            File: 4p_rails and metal_tml.tga - Size: 1179666 - Modified: 26.01.2017 18:21:39 +01:00 - CRC: 
+            File: 4p_rails and metal_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:39 +01:00 - CRC: 
+          Folder: 4p_st hilaire
+            File: 4p_st hilaire.info - Size: 293 - Modified: 26.01.2017 18:21:39 +01:00 - CRC: 
+            File: 4p_st hilaire.options - Size: 100 - Modified: 26.01.2017 18:21:39 +01:00 - CRC: 
+            File: 4p_st hilaire.sgb - Size: 23095336 - Modified: 26.01.2017 18:21:40 +01:00 - CRC: 
+            File: 4p_st hilaire.tga - Size: 7682444 - Modified: 26.01.2017 18:21:40 +01:00 - CRC: 
+            File: 4p_st hilaire.xml - Size: 144146 - Modified: 26.01.2017 18:21:40 +01:00 - CRC: 
+            File: 4p_st hilaire_fe.tga - Size: 219068 - Modified: 26.01.2017 18:21:40 +01:00 - CRC: 
+            File: 4p_st hilaire_id.scar - Size: 1135 - Modified: 26.01.2017 18:21:40 +01:00 - CRC: 
+            File: 4p_st hilaire_map.tga - Size: 1179692 - Modified: 26.01.2017 18:21:40 +01:00 - CRC: 
+            File: 4p_st hilaire_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:40 +01:00 - CRC: 
+            File: 4p_st hilaire_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:40 +01:00 - CRC: 
+            File: 4p_st hilaire_mm.tga - Size: 1179666 - Modified: 26.01.2017 18:21:40 +01:00 - CRC: 
+            File: 4p_st hilaire_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:40 +01:00 - CRC: 
+            File: 4p_st hilaire_tml.tga - Size: 1179666 - Modified: 26.01.2017 18:21:40 +01:00 - CRC: 
+            File: 4p_st hilaire_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:40 +01:00 - CRC: 
+          Folder: 4p_vire river valley
+            File: 4p_vire river valley.info - Size: 291 - Modified: 26.01.2017 18:21:40 +01:00 - CRC: 
+            File: 4p_vire river valley.options - Size: 86 - Modified: 26.01.2017 18:21:40 +01:00 - CRC: 
+            File: 4p_vire river valley.sgb - Size: 22242588 - Modified: 26.01.2017 18:21:40 +01:00 - CRC: 
+            File: 4p_vire river valley.tga - Size: 7682444 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_vire river valley.xml - Size: 154151 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_vire river valley_id.scar - Size: 1312 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_vire river valley_map.tga - Size: 1179692 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_vire river valley_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_vire river valley_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_vire river valley_mm.tga - Size: 1179666 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_vire river valley_tml.tga - Size: 1179666 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_vire river valley_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_vire river valleyl_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+          Folder: 4p_wolfheze
+            File: 4p_wolfheze.info - Size: 292 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_wolfheze.options - Size: 117 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_wolfheze.sgb - Size: 17214755 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_wolfheze.tga - Size: 7682444 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_wolfheze_id.scar - Size: 7105 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_wolfheze_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_wolfheze_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_wolfheze_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_wolfheze_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_wolfheze_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:41 +01:00 - CRC: 
+            File: 4p_wolfheze_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:42 +01:00 - CRC: 
+          Folder: 6p_close_river_combat
+            File: 6p_close_river_combat.info - Size: 291 - Modified: 26.01.2017 18:21:42 +01:00 - CRC: 
+            File: 6p_close_river_combat.options - Size: 135 - Modified: 26.01.2017 18:21:42 +01:00 - CRC: 
+            File: 6p_close_river_combat.sgb - Size: 14191114 - Modified: 26.01.2017 18:21:42 +01:00 - CRC: 
+            File: 6p_close_river_combat.tga - Size: 7682444 - Modified: 26.01.2017 18:21:43 +01:00 - CRC: 
+            File: 6p_close_river_combat.xml - Size: 68300 - Modified: 26.01.2017 18:21:43 +01:00 - CRC: 
+            File: 6p_close_river_combat_id.scar - Size: 1146 - Modified: 26.01.2017 18:21:43 +01:00 - CRC: 
+            File: 6p_close_river_combat_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:43 +01:00 - CRC: 
+            File: 6p_close_river_combat_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:43 +01:00 - CRC: 
+            File: 6p_close_river_combat_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:43 +01:00 - CRC: 
+            File: 6p_close_river_combat_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:43 +01:00 - CRC: 
+            File: 6p_close_river_combat_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:43 +01:00 - CRC: 
+            File: 6p_close_river_combat_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:43 +01:00 - CRC: 
+            File: 6p_close_river_combat_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:43 +01:00 - CRC: 
+          Folder: 6p_drekplaats
+            File: 6p_drekplaats.info - Size: 291 - Modified: 26.01.2017 18:21:43 +01:00 - CRC: 
+            File: 6p_drekplaats.options - Size: 106 - Modified: 26.01.2017 18:21:43 +01:00 - CRC: 
+            File: 6p_drekplaats.sgb - Size: 34783967 - Modified: 26.01.2017 18:21:44 +01:00 - CRC: 
+            File: 6p_drekplaats.tga - Size: 7682444 - Modified: 26.01.2017 18:21:44 +01:00 - CRC: 
+            File: 6p_drekplaats_id.scar - Size: 720 - Modified: 26.01.2017 18:21:44 +01:00 - CRC: 
+            File: 6p_drekplaats_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:44 +01:00 - CRC: 
+            File: 6p_drekplaats_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:44 +01:00 - CRC: 
+            File: 6p_drekplaats_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:44 +01:00 - CRC: 
+            File: 6p_drekplaats_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:44 +01:00 - CRC: 
+            File: 6p_drekplaats_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:44 +01:00 - CRC: 
+            File: 6p_drekplaats_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:44 +01:00 - CRC: 
+          Folder: 6p_hedgerow_siege
+            File: 6p_hedgerow_siege.info - Size: 293 - Modified: 26.01.2017 18:21:44 +01:00 - CRC: 
+            File: 6p_hedgerow_siege.options - Size: 117 - Modified: 26.01.2017 18:21:44 +01:00 - CRC: 
+            File: 6p_hedgerow_siege.sgb - Size: 24934328 - Modified: 26.01.2017 18:21:45 +01:00 - CRC: 
+            File: 6p_hedgerow_siege.tga - Size: 7682444 - Modified: 26.01.2017 18:21:46 +01:00 - CRC: 
+            File: 6p_hedgerow_siege.xml - Size: 122135 - Modified: 26.01.2017 18:21:46 +01:00 - CRC: 
+            File: 6p_hedgerow_siege_id.scar - Size: 982 - Modified: 26.01.2017 18:21:46 +01:00 - CRC: 
+            File: 6p_hedgerow_siege_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:46 +01:00 - CRC: 
+            File: 6p_hedgerow_siege_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:46 +01:00 - CRC: 
+            File: 6p_hedgerow_siege_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:46 +01:00 - CRC: 
+            File: 6p_hedgerow_siege_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:46 +01:00 - CRC: 
+            File: 6p_hedgerow_siege_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:46 +01:00 - CRC: 
+            File: 6p_hedgerow_siege_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:46 +01:00 - CRC: 
+            File: 6p_hedgerow_siege_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:46 +01:00 - CRC: 
+          Folder: 6p_hill 331
+            File: 6p_hill 331.info - Size: 293 - Modified: 26.01.2017 18:21:46 +01:00 - CRC: 
+            File: 6p_hill 331.options - Size: 93 - Modified: 26.01.2017 18:21:46 +01:00 - CRC: 
+            File: 6p_hill 331.sgb - Size: 26841880 - Modified: 26.01.2017 18:21:46 +01:00 - CRC: 
+            File: 6p_hill 331.tga - Size: 7682444 - Modified: 26.01.2017 18:21:47 +01:00 - CRC: 
+            File: 6p_hill 331.xml - Size: 130570 - Modified: 26.01.2017 18:21:47 +01:00 - CRC: 
+            File: 6p_hill 331_id.scar - Size: 1642 - Modified: 26.01.2017 18:21:47 +01:00 - CRC: 
+            File: 6p_hill 331_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:47 +01:00 - CRC: 
+            File: 6p_hill 331_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:47 +01:00 - CRC: 
+            File: 6p_hill 331_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:47 +01:00 - CRC: 
+            File: 6p_hill 331_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:47 +01:00 - CRC: 
+            File: 6p_hill 331_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:47 +01:00 - CRC: 
+            File: 6p_hill 331_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:47 +01:00 - CRC: 
+            File: 6p_hill 331_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:47 +01:00 - CRC: 
+          Folder: 6p_montherme
+            File: 6p_montherme.info - Size: 293 - Modified: 26.01.2017 18:21:47 +01:00 - CRC: 
+            File: 6p_montherme.options - Size: 100 - Modified: 26.01.2017 18:21:47 +01:00 - CRC: 
+            File: 6p_montherme.sgb - Size: 29272516 - Modified: 26.01.2017 18:21:47 +01:00 - CRC: 
+            File: 6p_montherme.tga - Size: 7682444 - Modified: 26.01.2017 18:21:48 +01:00 - CRC: 
+            File: 6p_montherme.xml - Size: 170260 - Modified: 26.01.2017 18:21:48 +01:00 - CRC: 
+            File: 6p_montherme_id.scar - Size: 2082 - Modified: 26.01.2017 18:21:48 +01:00 - CRC: 
+            File: 6p_montherme_map.tga - Size: 1916972 - Modified: 26.01.2017 18:21:48 +01:00 - CRC: 
+            File: 6p_montherme_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:48 +01:00 - CRC: 
+            File: 6p_montherme_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:48 +01:00 - CRC: 
+            File: 6p_montherme_mm.tga - Size: 1916946 - Modified: 26.01.2017 18:21:48 +01:00 - CRC: 
+            File: 6p_montherme_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:48 +01:00 - CRC: 
+            File: 6p_montherme_tml.tga - Size: 1916946 - Modified: 26.01.2017 18:21:48 +01:00 - CRC: 
+            File: 6p_montherme_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:48 +01:00 - CRC: 
+          Folder: 6p_refinery
+            File: 6p_refinery.info - Size: 291 - Modified: 26.01.2017 18:21:48 +01:00 - CRC: 
+            File: 6p_refinery.sgb - Size: 26549058 - Modified: 26.01.2017 18:21:48 +01:00 - CRC: 
+            File: 6p_refinery_id.scar - Size: 102 - Modified: 26.01.2017 18:21:48 +01:00 - CRC: 
+            File: 6p_refinery_map.psd - Size: 12441795 - Modified: 26.01.2017 18:21:49 +01:00 - CRC: 
+            File: 6p_refinery_map.tga - Size: 2021420 - Modified: 26.01.2017 18:21:49 +01:00 - CRC: 
+            File: 6p_refinery_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:49 +01:00 - CRC: 
+            File: 6p_refinery_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:49 +01:00 - CRC: 
+            File: 6p_refinery_mm.tga - Size: 2021394 - Modified: 26.01.2017 18:21:49 +01:00 - CRC: 
+            File: 6p_refinery_tml.tga - Size: 2021394 - Modified: 26.01.2017 18:21:49 +01:00 - CRC: 
+          Folder: 6p_seine_river_docks
+            File: 6p_seine_river_docks.info - Size: 293 - Modified: 26.01.2017 18:21:49 +01:00 - CRC: 
+            File: 6p_seine_river_docks.options - Size: 115 - Modified: 26.01.2017 18:21:49 +01:00 - CRC: 
+            File: 6p_seine_river_docks.sgb - Size: 31540455 - Modified: 26.01.2017 18:21:49 +01:00 - CRC: 
+            File: 6p_seine_river_docks.tga - Size: 7682444 - Modified: 26.01.2017 18:21:49 +01:00 - CRC: 
+            File: 6p_seine_river_docks.xml - Size: 180662 - Modified: 26.01.2017 18:21:49 +01:00 - CRC: 
+            File: 6p_seine_river_docks_id.scar - Size: 1945 - Modified: 26.01.2017 18:21:49 +01:00 - CRC: 
+            File: 6p_seine_river_docks_map.tga - Size: 2064428 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+            File: 6p_seine_river_docks_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+            File: 6p_seine_river_docks_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+            File: 6p_seine_river_docks_mm.tga - Size: 2064402 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+            File: 6p_seine_river_docks_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+            File: 6p_seine_river_docks_tml.tga - Size: 2064402 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+            File: 6p_seine_river_docks_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+          Folder: 6p_villers_bocage
+            File: 6p_villers_bocage.info - Size: 291 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+            File: 6p_villers_bocage.sgb - Size: 24472056 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+            File: 6p_villers_bocage.tga - Size: 7682444 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+            File: 6p_villers_bocage_id.scar - Size: 102 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+            File: 6p_villers_bocage_map.tga - Size: 1622060 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+            File: 6p_villers_bocage_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+            File: 6p_villers_bocage_map_slots.tga - Size: 1622060 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+            File: 6p_villers_bocage_mm.tga - Size: 1622034 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+            File: 6p_villers_bocage_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:50 +01:00 - CRC: 
+            File: 6p_villers_bocage_tml.psd - Size: 10677916 - Modified: 26.01.2017 18:21:51 +01:00 - CRC: 
+            File: 6p_villers_bocage_tml.tga - Size: 1622034 - Modified: 26.01.2017 18:21:51 +01:00 - CRC: 
+          Folder: 8p_best
+            File: 8p_best.info - Size: 290 - Modified: 26.01.2017 18:21:51 +01:00 - CRC: 
+            File: 8p_best.options - Size: 99 - Modified: 26.01.2017 18:21:51 +01:00 - CRC: 
+            File: 8p_best.sgb - Size: 21792089 - Modified: 26.01.2017 18:21:51 +01:00 - CRC: 
+            File: 8p_best.tga - Size: 7682444 - Modified: 26.01.2017 18:21:51 +01:00 - CRC: 
+            File: 8p_best_id.scar - Size: 1935 - Modified: 26.01.2017 18:21:51 +01:00 - CRC: 
+            File: 8p_best_map.tga - Size: 2162732 - Modified: 26.01.2017 18:21:51 +01:00 - CRC: 
+            File: 8p_best_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:52 +01:00 - CRC: 
+            File: 8p_best_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:52 +01:00 - CRC: 
+            File: 8p_best_mm.tga - Size: 2162706 - Modified: 26.01.2017 18:21:52 +01:00 - CRC: 
+            File: 8p_best_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:52 +01:00 - CRC: 
+            File: 8p_best_tml.tga - Size: 2162706 - Modified: 26.01.2017 18:21:52 +01:00 - CRC: 
+          Folder: 8p_king_of_the_hill
+            File: 8p_king_of_the_hill.info - Size: 291 - Modified: 26.01.2017 18:21:52 +01:00 - CRC: 
+            File: 8p_king_of_the_hill.sgb - Size: 34350702 - Modified: 26.01.2017 18:21:52 +01:00 - CRC: 
+            File: 8p_king_of_the_hill.tga - Size: 7682444 - Modified: 26.01.2017 18:21:53 +01:00 - CRC: 
+            File: 8p_king_of_the_hill_id.scar - Size: 102 - Modified: 26.01.2017 18:21:53 +01:00 - CRC: 
+            File: 8p_king_of_the_hill_map.psd - Size: 12957447 - Modified: 26.01.2017 18:21:54 +01:00 - CRC: 
+            File: 8p_king_of_the_hill_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:54 +01:00 - CRC: 
+            File: 8p_king_of_the_hill_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:54 +01:00 - CRC: 
+            File: 8p_king_of_the_hill_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:54 +01:00 - CRC: 
+            File: 8p_king_of_the_hill_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:54 +01:00 - CRC: 
+            File: 8p_king_of_the_hill_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:54 +01:00 - CRC: 
+            File: 8p_king_of_the_hill_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:54 +01:00 - CRC: 
+          Folder: 8p_montargis region
+            File: 8p_montargis region.info - Size: 292 - Modified: 26.01.2017 18:21:54 +01:00 - CRC: 
+            File: 8p_montargis region.options - Size: 120 - Modified: 26.01.2017 18:21:54 +01:00 - CRC: 
+            File: 8p_montargis region.sgb - Size: 33490575 - Modified: 26.01.2017 18:21:54 +01:00 - CRC: 
+            File: 8p_montargis region.tga - Size: 7682444 - Modified: 26.01.2017 18:21:55 +01:00 - CRC: 
+            File: 8p_montargis region.xml - Size: 238820 - Modified: 26.01.2017 18:21:55 +01:00 - CRC: 
+            File: 8p_montargis region_id.scar - Size: 1917 - Modified: 26.01.2017 18:21:55 +01:00 - CRC: 
+            File: 8p_montargis region_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:55 +01:00 - CRC: 
+            File: 8p_montargis region_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:55 +01:00 - CRC: 
+            File: 8p_montargis region_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:55 +01:00 - CRC: 
+            File: 8p_montargis region_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:55 +01:00 - CRC: 
+            File: 8p_montargis region_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:55 +01:00 - CRC: 
+            File: 8p_montargis region_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:55 +01:00 - CRC: 
+            File: 8p_montargis region_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:55 +01:00 - CRC: 
+          Folder: 8p_route_n13
+            File: 8p_route_n13.info - Size: 292 - Modified: 26.01.2017 18:21:55 +01:00 - CRC: 
+            File: 8p_route_n13.options - Size: 93 - Modified: 26.01.2017 18:21:55 +01:00 - CRC: 
+            File: 8p_route_n13.sgb - Size: 31509316 - Modified: 26.01.2017 18:21:56 +01:00 - CRC: 
+            File: 8p_route_n13.tga - Size: 7682444 - Modified: 26.01.2017 18:21:56 +01:00 - CRC: 
+            File: 8p_route_n13.xml - Size: 161842 - Modified: 26.01.2017 18:21:56 +01:00 - CRC: 
+            File: 8p_route_n13_id.scar - Size: 3219 - Modified: 26.01.2017 18:21:56 +01:00 - CRC: 
+            File: 8p_route_n13_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:56 +01:00 - CRC: 
+            File: 8p_route_n13_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:56 +01:00 - CRC: 
+            File: 8p_route_n13_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:56 +01:00 - CRC: 
+            File: 8p_route_n13_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:56 +01:00 - CRC: 
+            File: 8p_route_n13_ss.tga - Size: 147500 - Modified: 26.01.2017 18:21:56 +01:00 - CRC: 
+            File: 8p_route_n13_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:56 +01:00 - CRC: 
+            File: 8p_route_n13_tty.tga - Size: 262162 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+          Folder: 8p_steel_pact
+            File: 8p_steel pact.info - Size: 298 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+            File: 8p_steel pact.options - Size: 99 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+            File: 8p_steel pact.sgb - Size: 18604762 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+            File: 8p_steel pact_id.scar - Size: 102 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+            File: 8p_steel pact_map.rgt - Size: 2184770 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+            File: 8p_steel pact_map_anih_base.rgt - Size: 212620 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+            File: 8p_steel pact_map_anih_slots.rgt - Size: 213043 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+            File: 8p_steel pact_map_base.rgt - Size: 200731 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+            File: 8p_steel pact_map_slots.rgt - Size: 201257 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+            File: 8p_steel pact_map_vic_base.rgt - Size: 212865 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+            File: 8p_steel pact_map_vic_slots.rgt - Size: 213269 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+            File: 8p_steel pact_mm.tga - Size: 2144274 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+            File: 8p_steel pact_tml.tga - Size: 2144274 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+          Folder: community
+            Folder: 2p_duclair
+              File: 2p_duclair v1-3.info - Size: 314 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+              File: 2p_duclair v1-3.sgb - Size: 10419138 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+              File: 2p_duclair v1-3.tga - Size: 7538444 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+              File: 2p_duclair v1-3_id.scar - Size: 102 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+              File: 2p_duclair v1-3_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+              File: 2p_duclair v1-3_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+              File: 2p_duclair v1-3_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:57 +01:00 - CRC: 
+              File: 2p_duclair v1-3_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:58 +01:00 - CRC: 
+              File: 2p_duclair v1-3_ss.tga - Size: 125780 - Modified: 26.01.2017 18:21:58 +01:00 - CRC: 
+              File: 2p_duclair v1-3_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:58 +01:00 - CRC: 
+            Folder: 2p_egletons
+              File: 2p_egletons.info - Size: 300 - Modified: 26.01.2017 18:21:58 +01:00 - CRC: 
+              File: 2p_egletons.options - Size: 94 - Modified: 26.01.2017 18:21:58 +01:00 - CRC: 
+              File: 2p_egletons.sgb - Size: 11672354 - Modified: 26.01.2017 18:21:58 +01:00 - CRC: 
+              File: 2p_egletons.tga - Size: 8294444 - Modified: 26.01.2017 18:21:58 +01:00 - CRC: 
+              File: 2p_egletons_id.scar - Size: 102 - Modified: 26.01.2017 18:21:58 +01:00 - CRC: 
+              File: 2p_egletons_map_base.tga - Size: 1048621 - Modified: 26.01.2017 18:21:58 +01:00 - CRC: 
+              File: 2p_egletons_map_slots.tga - Size: 1048622 - Modified: 26.01.2017 18:21:58 +01:00 - CRC: 
+              File: 2p_egletons_mm.tga - Size: 2534503 - Modified: 26.01.2017 18:21:58 +01:00 - CRC: 
+              File: 2p_egletons_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:58 +01:00 - CRC: 
+            Folder: 2p_industrial riverbed
+              File: 2p_industrial riverbed.info - Size: 291 - Modified: 26.01.2017 18:21:58 +01:00 - CRC: 
+              File: 2p_industrial riverbed.sgb - Size: 10982717 - Modified: 26.01.2017 18:21:58 +01:00 - CRC: 
+              File: 2p_industrial riverbed.tga - Size: 10243244 - Modified: 26.01.2017 18:21:58 +01:00 - CRC: 
+              File: 2p_industrial riverbed_id.scar - Size: 102 - Modified: 26.01.2017 18:21:59 +01:00 - CRC: 
+              File: 2p_industrial riverbed_map.tga - Size: 2359340 - Modified: 26.01.2017 18:21:59 +01:00 - CRC: 
+              File: 2p_industrial riverbed_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:21:59 +01:00 - CRC: 
+              File: 2p_industrial riverbed_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:21:59 +01:00 - CRC: 
+              File: 2p_industrial riverbed_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:21:59 +01:00 - CRC: 
+              File: 2p_industrial riverbed_ss.tga - Size: 111702 - Modified: 26.01.2017 18:21:59 +01:00 - CRC: 
+              File: 2p_industrial riverbed_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:21:59 +01:00 - CRC: 
+            Folder: 2p_ruins of rouen
+              File: 2p_ruins_of_rouen.info - Size: 291 - Modified: 26.01.2017 18:21:59 +01:00 - CRC: 
+              File: 2p_ruins_of_rouen.sgb - Size: 5197179 - Modified: 26.01.2017 18:21:59 +01:00 - CRC: 
+              File: 2p_ruins_of_rouen.tga - Size: 10243244 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+              File: 2p_ruins_of_rouen_id.scar - Size: 102 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+              File: 2p_ruins_of_rouen_map.tga - Size: 2359340 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+              File: 2p_ruins_of_rouen_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+              File: 2p_ruins_of_rouen_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+              File: 2p_ruins_of_rouen_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+              File: 2p_ruins_of_rouen_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+            Folder: 4p_alsace moselle
+              File: 4p_alsace moselle.info - Size: 313 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+              File: 4p_alsace moselle.sgb - Size: 17873728 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+              File: 4p_alsace moselle.tga - Size: 4974392 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+              File: 4p_alsace moselle_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+              File: 4p_alsace moselle_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+              File: 4p_alsace moselle_mm.tga - Size: 1327148 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+              File: 4p_alsace moselle_tml.tga - Size: 1327122 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+            Folder: 4p_duclair
+              File: 4p_duclair.info - Size: 305 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+              File: 4p_duclair.sgb - Size: 16017843 - Modified: 26.01.2017 18:22:00 +01:00 - CRC: 
+              File: 4p_duclair.tga - Size: 10243244 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_duclair_id.scar - Size: 102 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_duclair_map.tga - Size: 1465388 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_duclair_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_duclair_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_duclair_mm.tga - Size: 1450002 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_duclair_ss.tga - Size: 168712 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_duclair_tml.tga - Size: 1450002 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+            Folder: 4p_road to montherme
+              File: 4p_road_to_montherme.info - Size: 291 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_road_to_montherme.sgb - Size: 16861759 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_road_to_montherme.tga - Size: 10243244 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_road_to_montherme_id.scar - Size: 102 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_road_to_montherme_map.tga - Size: 1204268 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_road_to_montherme_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_road_to_montherme_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_road_to_montherme_mm.tga - Size: 1179666 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_road_to_montherme_tml.tga - Size: 1179666 - Modified: 26.01.2017 18:22:01 +01:00 - CRC: 
+              File: 4p_road_to_montherme_tty.tga - Size: 262162 - Modified: 26.01.2017 18:22:02 +01:00 - CRC: 
+            Folder: 6p_red ball express
+              File: 6p_red_ball_express.info - Size: 292 - Modified: 26.01.2017 18:22:02 +01:00 - CRC: 
+              File: 6p_red_ball_express.sgb - Size: 23363625 - Modified: 26.01.2017 18:22:02 +01:00 - CRC: 
+              File: 6p_red_ball_express.tga - Size: 10243244 - Modified: 26.01.2017 18:22:02 +01:00 - CRC: 
+              File: 6p_red_ball_express_id.scar - Size: 102 - Modified: 26.01.2017 18:22:02 +01:00 - CRC: 
+              File: 6p_red_ball_express_map.tga - Size: 1572908 - Modified: 26.01.2017 18:22:02 +01:00 - CRC: 
+              File: 6p_red_ball_express_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:22:02 +01:00 - CRC: 
+              File: 6p_red_ball_express_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:22:02 +01:00 - CRC: 
+              File: 6p_red_ball_express_mm.tga - Size: 1572882 - Modified: 26.01.2017 18:22:02 +01:00 - CRC: 
+              File: 6p_red_ball_express_ss.tga - Size: 147500 - Modified: 26.01.2017 18:22:02 +01:00 - CRC: 
+              File: 6p_red_ball_express_tml.tga - Size: 1572882 - Modified: 26.01.2017 18:22:02 +01:00 - CRC: 
+            Folder: 6p_vimoutiers
+              File: 6p_vimoutiers.info - Size: 327 - Modified: 26.01.2017 18:22:02 +01:00 - CRC: 
+              File: 6p_vimoutiers.sgb - Size: 12386401 - Modified: 26.01.2017 18:22:03 +01:00 - CRC: 
+              File: 6p_vimoutiers.tga - Size: 10243244 - Modified: 26.01.2017 18:22:03 +01:00 - CRC: 
+              File: 6p_vimoutiers_id.scar - Size: 102 - Modified: 26.01.2017 18:22:03 +01:00 - CRC: 
+              File: 6p_vimoutiers_map.tga - Size: 2359340 - Modified: 26.01.2017 18:22:03 +01:00 - CRC: 
+              File: 6p_vimoutiers_map_base.tga - Size: 2359340 - Modified: 26.01.2017 18:22:03 +01:00 - CRC: 
+              File: 6p_vimoutiers_map_slots.tga - Size: 2359340 - Modified: 26.01.2017 18:22:03 +01:00 - CRC: 
+              File: 6p_vimoutiers_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:22:03 +01:00 - CRC: 
+              File: 6p_vimoutiers_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:22:03 +01:00 - CRC: 
+      Folder: sp
+        File: ambientaudiodefaultpresets.scar - Size: 530 - Modified: 26.01.2017 18:22:37 +01:00 - CRC: 
+        File: coh.camp - Size: 3349 - Modified: 26.01.2017 18:22:37 +01:00 - CRC: 
+        Folder: demo
+          File: 2p_bernieres-sur-mer_demo.info - Size: 379 - Modified: 26.01.2017 18:22:57 +01:00 - CRC: 
+          File: 2p_bernieres-sur-mer_demo.scar - Size: 37489 - Modified: 26.01.2017 18:22:57 +01:00 - CRC: 
+          File: 2p_bernieres-sur-mer_demo.sgb - Size: 21669535 - Modified: 26.01.2017 18:22:58 +01:00 - CRC: 
+          File: 2p_bernieres-sur-mer_demo.tga - Size: 7682444 - Modified: 26.01.2017 18:22:58 +01:00 - CRC: 
+          File: 2p_bernieres-sur-mer_demo.xml - Size: 158059 - Modified: 26.01.2017 18:22:59 +01:00 - CRC: 
+          File: 2p_bernieres-sur-mer_demo01.nis - Size: 42879 - Modified: 26.01.2017 18:22:59 +01:00 - CRC: 
+          File: 2p_bernieres-sur-mer_demo02.nis - Size: 8871 - Modified: 26.01.2017 18:22:59 +01:00 - CRC: 
+          File: 2p_bernieres-sur-mer_demo03.nis - Size: 11235 - Modified: 26.01.2017 18:22:59 +01:00 - CRC: 
+          File: 2p_bernieres-sur-mer_demo_id.scar - Size: 6655 - Modified: 26.01.2017 18:22:59 +01:00 - CRC: 
+          File: 2p_bernieres-sur-mer_demo_mm.tga - Size: 1631250 - Modified: 26.01.2017 18:22:59 +01:00 - CRC: 
+          File: 2p_bernieres-sur-mer_demo_tml.tga - Size: 1631250 - Modified: 26.01.2017 18:23:00 +01:00 - CRC: 
+          File: 2p_bernieres-sur-mer_demo_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:00 +01:00 - CRC: 
+        Folder: encounters
+          File: arnelencounter.info - Size: 347 - Modified: 26.01.2017 18:23:00 +01:00 - CRC: 
+          File: arnelencounter.scar - Size: 24760 - Modified: 26.01.2017 18:23:00 +01:00 - CRC: 
+          File: arnelencounter.sgb - Size: 28110207 - Modified: 26.01.2017 18:23:00 +01:00 - CRC: 
+          File: arnelencounter.xml - Size: 160187 - Modified: 26.01.2017 18:23:00 +01:00 - CRC: 
+          File: arnelencounter_id.scar - Size: 4816 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: arnelencounter_mm.tga - Size: 897042 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: arnelencounter_tml.tga - Size: 897042 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: arnelencounter_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: bwoodtest.info - Size: 332 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: bwoodtest.scar - Size: 14905 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: bwoodtest.sgb - Size: 2225466 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: bwoodtest.xml - Size: 1082 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: bwoodtest_id.scar - Size: 1126 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: bwoodtest_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: bwoodtest_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: bwoodtest_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: byron_encounter.info - Size: 298 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: byron_encounter.scar - Size: 23040 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: byron_encounter.sgb - Size: 29377839 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: byron_encounter.xml - Size: 201026 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: byron_encounter_id.scar - Size: 1835 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: byron_encounter_mm.tga - Size: 1916946 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: byron_encounter_tml.tga - Size: 1916946 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: byron_encounter_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:01 +01:00 - CRC: 
+          File: catchmeifyoucan.info - Size: 319 - Modified: 26.01.2017 18:23:02 +01:00 - CRC: 
+          File: catchmeifyoucan.scar - Size: 48903 - Modified: 26.01.2017 18:23:02 +01:00 - CRC: 
+          File: catchmeifyoucan.sgb - Size: 25558439 - Modified: 26.01.2017 18:23:03 +01:00 - CRC: 
+          File: catchmeifyoucan.xml - Size: 142577 - Modified: 26.01.2017 18:23:03 +01:00 - CRC: 
+          File: catchmeifyoucan_id.scar - Size: 3468 - Modified: 26.01.2017 18:23:03 +01:00 - CRC: 
+          File: catchmeifyoucan_mm.tga - Size: 2021394 - Modified: 26.01.2017 18:23:03 +01:00 - CRC: 
+          File: catchmeifyoucan_tml.tga - Size: 2021394 - Modified: 26.01.2017 18:23:03 +01:00 - CRC: 
+          File: catchmeifyoucan_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:03 +01:00 - CRC: 
+          File: characterencounters.info - Size: 326 - Modified: 26.01.2017 18:23:04 +01:00 - CRC: 
+          File: characterencounters.scar - Size: 64757 - Modified: 26.01.2017 18:23:04 +01:00 - CRC: 
+          File: characterencounters.sgb - Size: 8672909 - Modified: 26.01.2017 18:23:04 +01:00 - CRC: 
+          File: characterencounters.xml - Size: 54100 - Modified: 26.01.2017 18:23:04 +01:00 - CRC: 
+          File: characterencounters_id.scar - Size: 1087 - Modified: 26.01.2017 18:23:04 +01:00 - CRC: 
+          File: characterencounters_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:23:04 +01:00 - CRC: 
+          File: characterencounters_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:23:04 +01:00 - CRC: 
+          File: characterencounters_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:04 +01:00 - CRC: 
+          File: cliffmortar.info - Size: 312 - Modified: 26.01.2017 18:23:04 +01:00 - CRC: 
+          File: cliffmortar.scar - Size: 17837 - Modified: 26.01.2017 18:23:04 +01:00 - CRC: 
+          File: cliffmortar.sgb - Size: 28220639 - Modified: 26.01.2017 18:23:04 +01:00 - CRC: 
+          File: cliffmortar.xml - Size: 167910 - Modified: 26.01.2017 18:23:04 +01:00 - CRC: 
+          File: cliffmortar_id.scar - Size: 1515 - Modified: 26.01.2017 18:23:04 +01:00 - CRC: 
+          File: cliffmortar_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:23:04 +01:00 - CRC: 
+          File: cliffmortar_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:23:04 +01:00 - CRC: 
+          File: cliffmortar_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:05 +01:00 - CRC: 
+          File: darwintest.info - Size: 333 - Modified: 26.01.2017 18:23:05 +01:00 - CRC: 
+          File: darwintest.scar - Size: 66631 - Modified: 26.01.2017 18:23:05 +01:00 - CRC: 
+          File: darwintest.sgb - Size: 11851940 - Modified: 26.01.2017 18:23:05 +01:00 - CRC: 
+          File: darwintest.xml - Size: 87375 - Modified: 26.01.2017 18:23:05 +01:00 - CRC: 
+          File: darwintest_id.scar - Size: 6935 - Modified: 26.01.2017 18:23:05 +01:00 - CRC: 
+          File: darwintest_mm.tga - Size: 1450002 - Modified: 26.01.2017 18:23:05 +01:00 - CRC: 
+          File: darwintest_tml.tga - Size: 1450002 - Modified: 26.01.2017 18:23:05 +01:00 - CRC: 
+          File: darwintest_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:05 +01:00 - CRC: 
+          File: hitlerontherun.info - Size: 309 - Modified: 26.01.2017 18:23:05 +01:00 - CRC: 
+          File: hitlerontherun.scar - Size: 23405 - Modified: 26.01.2017 18:23:05 +01:00 - CRC: 
+          File: hitlerontherun.sgb - Size: 30708929 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: hitlerontherun.xml - Size: 155973 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: hitlerontherun_id.scar - Size: 3459 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: hitlerontherun_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: hitlerontherun_ss.tga - Size: 110636 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: hitlerontherun_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: hitlerontherun_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: hollandmarsh.info - Size: 335 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: hollandmarsh.scar - Size: 82624 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: hollandmarsh.sgb - Size: 15244522 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: hollandmarsh.xml - Size: 84759 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: hollandmarsh_id.scar - Size: 7050 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: hollandmarsh_mm.tga - Size: 884754 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: hollandmarsh_tml.tga - Size: 884754 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: hollandmarsh_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: lyonrailstation.info - Size: 332 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: lyonrailstation.scar - Size: 96582 - Modified: 26.01.2017 18:23:06 +01:00 - CRC: 
+          File: lyonrailstation.sgb - Size: 27428545 - Modified: 26.01.2017 18:23:07 +01:00 - CRC: 
+          File: lyonrailstation.xml - Size: 196532 - Modified: 26.01.2017 18:23:07 +01:00 - CRC: 
+          File: lyonrailstation_id.scar - Size: 6569 - Modified: 26.01.2017 18:23:07 +01:00 - CRC: 
+          File: lyonrailstation_mm.tga - Size: 2021394 - Modified: 26.01.2017 18:23:07 +01:00 - CRC: 
+          File: lyonrailstation_tml.tga - Size: 2021394 - Modified: 26.01.2017 18:23:07 +01:00 - CRC: 
+          File: lyonrailstation_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:07 +01:00 - CRC: 
+          File: mcgechaensdefense.info - Size: 330 - Modified: 26.01.2017 18:23:07 +01:00 - CRC: 
+          File: mcgechaensdefense.scar - Size: 93560 - Modified: 26.01.2017 18:23:07 +01:00 - CRC: 
+          File: mcgechaensdefense.sgb - Size: 23470606 - Modified: 26.01.2017 18:23:08 +01:00 - CRC: 
+          File: mcgechaensdefense.xml - Size: 171717 - Modified: 26.01.2017 18:23:08 +01:00 - CRC: 
+          File: mcgechaensdefense_id.scar - Size: 2999 - Modified: 26.01.2017 18:23:08 +01:00 - CRC: 
+          File: mcgechaensdefense_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:23:08 +01:00 - CRC: 
+          File: mcgechaensdefense_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:23:08 +01:00 - CRC: 
+          File: mcgechaensdefense_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:08 +01:00 - CRC: 
+          File: mikotest.info - Size: 326 - Modified: 26.01.2017 18:23:08 +01:00 - CRC: 
+          File: mikotest.sgb - Size: 17927566 - Modified: 26.01.2017 18:23:08 +01:00 - CRC: 
+          File: mikotest1_killkraut.scar - Size: 5667 - Modified: 26.01.2017 18:23:08 +01:00 - CRC: 
+          File: mikotest_id.scar - Size: 2052 - Modified: 26.01.2017 18:23:08 +01:00 - CRC: 
+          File: mikotest_mm.tga - Size: 1413138 - Modified: 26.01.2017 18:23:08 +01:00 - CRC: 
+          File: mikotest_tml.tga - Size: 1413138 - Modified: 26.01.2017 18:23:08 +01:00 - CRC: 
+          File: platoontactics.info - Size: 322 - Modified: 26.01.2017 18:23:08 +01:00 - CRC: 
+          File: platoontactics.scar - Size: 21151 - Modified: 26.01.2017 18:23:08 +01:00 - CRC: 
+          File: platoontactics.sgb - Size: 28500801 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: platoontactics.xml - Size: 163828 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: platoontactics_id.scar - Size: 578 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: platoontactics_mm.tga - Size: 1916946 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: platoontactics_tml.tga - Size: 1916946 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: platoontactics_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: rivercombat.info - Size: 329 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: rivercombat.scar - Size: 49616 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: rivercombat.sgb - Size: 11356914 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: rivercombat.xml - Size: 86490 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: rivercombat_id.scar - Size: 1929 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: rivercombat_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: rivercombat_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: rivercombat_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: semoisassault.info - Size: 292 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: semoisassault.scar - Size: 21866 - Modified: 26.01.2017 18:23:09 +01:00 - CRC: 
+          File: semoisassault.sgb - Size: 18449930 - Modified: 26.01.2017 18:23:10 +01:00 - CRC: 
+          File: semoisassault.xml - Size: 121478 - Modified: 26.01.2017 18:23:10 +01:00 - CRC: 
+          File: semoisassault_id.scar - Size: 2839 - Modified: 26.01.2017 18:23:10 +01:00 - CRC: 
+          File: semoisassault_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:23:10 +01:00 - CRC: 
+          File: semoisassault_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:23:10 +01:00 - CRC: 
+          File: semoisassault_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:10 +01:00 - CRC: 
+          File: tankencounterv0.info - Size: 314 - Modified: 26.01.2017 18:23:10 +01:00 - CRC: 
+          File: tankencounterv0.scar - Size: 25070 - Modified: 26.01.2017 18:23:10 +01:00 - CRC: 
+          File: tankencounterv0.sgb - Size: 23120938 - Modified: 26.01.2017 18:23:10 +01:00 - CRC: 
+          File: tankencounterv0.xml - Size: 166550 - Modified: 26.01.2017 18:23:10 +01:00 - CRC: 
+          File: tankencounterv0_id.scar - Size: 4536 - Modified: 26.01.2017 18:23:10 +01:00 - CRC: 
+          File: tankencounterv0_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:23:11 +01:00 - CRC: 
+          File: tankencounterv0_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:23:11 +01:00 - CRC: 
+          File: tankencounterv0_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:11 +01:00 - CRC: 
+          File: tankrepair.info - Size: 322 - Modified: 26.01.2017 18:23:11 +01:00 - CRC: 
+          File: tankrepair.scar - Size: 19570 - Modified: 26.01.2017 18:23:11 +01:00 - CRC: 
+          File: tankrepair.sgb - Size: 28505457 - Modified: 26.01.2017 18:23:11 +01:00 - CRC: 
+          File: tankrepair.xml - Size: 163824 - Modified: 26.01.2017 18:23:11 +01:00 - CRC: 
+          File: tankrepair_id.scar - Size: 1735 - Modified: 26.01.2017 18:23:11 +01:00 - CRC: 
+          File: tankrepair_mm.tga - Size: 1916946 - Modified: 26.01.2017 18:23:11 +01:00 - CRC: 
+          File: tankrepair_tml.tga - Size: 1916946 - Modified: 26.01.2017 18:23:11 +01:00 - CRC: 
+          File: tankrepair_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:11 +01:00 - CRC: 
+          File: td_miko.info - Size: 300 - Modified: 26.01.2017 18:23:11 +01:00 - CRC: 
+          File: td_miko.sgb - Size: 21479265 - Modified: 26.01.2017 18:23:12 +01:00 - CRC: 
+          File: td_miko_id.scar - Size: 3554 - Modified: 26.01.2017 18:23:12 +01:00 - CRC: 
+          File: td_miko_mm.tga - Size: 589842 - Modified: 26.01.2017 18:23:12 +01:00 - CRC: 
+          File: td_miko_tml.tga - Size: 589842 - Modified: 26.01.2017 18:23:12 +01:00 - CRC: 
+          File: tigerincoming.info - Size: 325 - Modified: 26.01.2017 18:23:12 +01:00 - CRC: 
+          File: tigerincoming.scar - Size: 46682 - Modified: 26.01.2017 18:23:12 +01:00 - CRC: 
+          File: tigerincoming.sgb - Size: 28536980 - Modified: 26.01.2017 18:23:12 +01:00 - CRC: 
+          File: tigerincoming.xml - Size: 166670 - Modified: 26.01.2017 18:23:12 +01:00 - CRC: 
+          File: tigerincoming_id.scar - Size: 2927 - Modified: 26.01.2017 18:23:12 +01:00 - CRC: 
+          File: tigerincoming_mm.tga - Size: 1916946 - Modified: 26.01.2017 18:23:12 +01:00 - CRC: 
+          File: tigerincoming_tml.tga - Size: 1916946 - Modified: 26.01.2017 18:23:12 +01:00 - CRC: 
+          File: tigerincoming_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:12 +01:00 - CRC: 
+          File: wittman.info - Size: 338 - Modified: 26.01.2017 18:23:12 +01:00 - CRC: 
+          File: wittman.sgb - Size: 26127891 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: wittman_a.scar - Size: 9321 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: wittman_a.scenref - Size: 137 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: wittman_a_achievements.scar - Size: 21849 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: wittman_a_destroyatguns.scar - Size: 16811 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: wittman_a_destroyconvoy.scar - Size: 4588 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: wittman_b.scar - Size: 12951 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: wittman_b.scenref - Size: 143 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: wittman_b_achievements.scar - Size: 16061 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: wittman_b_escape.scar - Size: 11599 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: wittman_id.scar - Size: 7469 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: wittman_mm.tga - Size: 1308690 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: wittman_rpgdetectthreats.scar - Size: 4285 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: wittman_rpgtracker.scar - Size: 4124 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: wittman_tml.tga - Size: 1308690 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+        Folder: m01_d-day
+          File: m01_d-day.info - Size: 296 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: m01_d-day.scar - Size: 279926 - Modified: 26.01.2017 18:23:13 +01:00 - CRC: 
+          File: m01_d-day.sgb - Size: 21072137 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+          File: m01_d-day.tga - Size: 7682444 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+          File: m01_d-day.xml - Size: 121116 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+          File: m01_d-day_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+          File: m01_d-day_id.scar - Size: 26406 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+          File: m01_d-day_map.tga - Size: 589868 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+          File: m01_d-day_mm.tga - Size: 589842 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+          File: m01_d-day_mm_screenshot.tga - Size: 147500 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+          File: m01_d-day_mm_ss.tga - Size: 110636 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+          File: m01_d-day_precache.lua - Size: 834 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+          File: m01_d-day_tml.tga - Size: 589842 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+          File: m01_d-day_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+          Folder: nis
+            File: n01_01.nis - Size: 561744 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+            File: n01_02.nis - Size: 830856 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+            File: n01_03.nis - Size: 315613 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+            Folder: nislets
+              File: higgins_01.nis - Size: 119604 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+              File: higgins_02.nis - Size: 119604 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+              File: higgins_03.nis - Size: 119604 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+              File: higgins_04.nis - Size: 119604 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+              File: nis_01_04.nis - Size: 10126 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+        Folder: m02_paradrop
+          File: m02_paradrop.events - Size: 19817 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+          File: m02_paradrop.info - Size: 341 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+          File: m02_paradrop.scar - Size: 179529 - Modified: 26.01.2017 18:23:14 +01:00 - CRC: 
+          File: m02_paradrop.sgb - Size: 24960457 - Modified: 26.01.2017 18:23:15 +01:00 - CRC: 
+          File: m02_paradrop.tga - Size: 7682444 - Modified: 26.01.2017 18:23:16 +01:00 - CRC: 
+          File: m02_paradrop.xml - Size: 179853 - Modified: 26.01.2017 18:23:16 +01:00 - CRC: 
+          File: m02_paradrop_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:16 +01:00 - CRC: 
+          File: m02_paradrop_id.scar - Size: 20689 - Modified: 26.01.2017 18:23:16 +01:00 - CRC: 
+          File: m02_paradrop_map.tga - Size: 1179692 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+          File: m02_paradrop_mm.tga - Size: 1179666 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+          File: m02_paradrop_mm_screenshot.tga - Size: 147500 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+          File: m02_paradrop_precache.lua - Size: 4250 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+          File: m02_paradrop_presentation.tga - Size: 3932204 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+          File: m02_paradrop_tml.tga - Size: 1179666 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+          File: m02_paradrop_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+          Folder: nis
+            File: n02_01.nis - Size: 492793 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_01_02_03_performancetest.nis - Size: 1040323 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_01_backup.nis - Size: 444183 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_01_nick.nis - Size: 197786 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_02.nis - Size: 442909 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_02_davetest.nis - Size: 157400 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_02_new_nick.nis - Size: 217051 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_02_new_nick_02.nis - Size: 217516 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_02_new_nick_02_terrrain.nis - Size: 217516 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_02_new_nick_03.nis - Size: 218317 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_03.nis - Size: 110958 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_04.nis - Size: 46136 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_05.nis - Size: 47277 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_06.nis - Size: 197253 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_06_final_nick.nis - Size: 169186 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_06_nick.nis - Size: 145841 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_07.nis - Size: 170823 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_07_nick.nis - Size: 130813 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: n02_sandmap.nis - Size: 3577 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+            File: test_crash.nis - Size: 9076 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+        Folder: m03_carentan
+          File: default_veteran_squads.lua - Size: 621 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+          File: m03_carentan.events - Size: 12727 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+          File: m03_carentan.info - Size: 341 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+          File: m03_carentan.scar - Size: 160636 - Modified: 26.01.2017 18:23:17 +01:00 - CRC: 
+          File: m03_carentan.sgb - Size: 20325404 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+          File: m03_carentan.tga - Size: 7682444 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+          File: m03_carentan.xml - Size: 156818 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+          File: m03_carentan_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+          File: m03_carentan_id.scar - Size: 31573 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+          File: m03_carentan_map.tga - Size: 2162732 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+          File: m03_carentan_mm.tga - Size: 2162706 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+          File: m03_carentan_mm_screenshot.tga - Size: 147500 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+          File: m03_carentan_precache.lua - Size: 4276 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+          File: m03_carentan_tml.tga - Size: 2162706 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+          File: m03_carentan_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+          Folder: nis
+            File: n03_01.nis - Size: 414634 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+            File: n03_02.nis - Size: 439533 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+            File: n03_dubug_test.nis - Size: 221334 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+            File: n03_sandmap.nis - Size: 3577 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+            File: nick_ss_gfw.nis - Size: 181096 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+            File: pmb03_01.nis - Size: 8548 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+            File: pmb03_02.nis - Size: 7606 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+            File: pmb03_03.nis - Size: 7944 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+        Folder: m04_carentan_counterattack
+          File: default_veteran_squads.lua - Size: 799 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+          File: m04_carentan_counterattack.events - Size: 13050 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+          File: m04_carentan_counterattack.info - Size: 296 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+          File: m04_carentan_counterattack.scar - Size: 157828 - Modified: 26.01.2017 18:23:18 +01:00 - CRC: 
+          File: m04_carentan_counterattack.sgb - Size: 20019132 - Modified: 26.01.2017 18:23:19 +01:00 - CRC: 
+          File: m04_carentan_counterattack.tga - Size: 7682444 - Modified: 26.01.2017 18:23:19 +01:00 - CRC: 
+          File: m04_carentan_counterattack.xml - Size: 156846 - Modified: 26.01.2017 18:23:19 +01:00 - CRC: 
+          File: m04_carentan_counterattack_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:19 +01:00 - CRC: 
+          File: m04_carentan_counterattack_id.scar - Size: 31573 - Modified: 26.01.2017 18:23:19 +01:00 - CRC: 
+          File: m04_carentan_counterattack_map.tga - Size: 2162732 - Modified: 26.01.2017 18:23:19 +01:00 - CRC: 
+          File: m04_carentan_counterattack_mm.tga - Size: 2162706 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+          File: m04_carentan_counterattack_mm_screenshot.tga - Size: 147500 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+          File: m04_carentan_counterattack_mm_ss.tga - Size: 110636 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+          File: m04_carentan_counterattack_precache.lua - Size: 2800 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+          File: m04_carentan_counterattack_tml.tga - Size: 2162706 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+          File: m04_carentan_counterattack_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+          Folder: nis
+            File: n04_01.nis - Size: 262381 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+            File: n04_02.nis - Size: 486645 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+            File: n04_03.nis - Size: 347614 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+            File: n04_04.nis - Size: 232249 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+            File: remove-me-later.txt - Size: 0 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+        Folder: m05_redball_express
+          File: default_veteran_squads.lua - Size: 1904 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+          File: m05_redball_express.events - Size: 8911 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+          File: m05_redball_express.info - Size: 296 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+          File: m05_redball_express.scar - Size: 91886 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+          File: m05_redball_express.sgb - Size: 25379440 - Modified: 26.01.2017 18:23:20 +01:00 - CRC: 
+          File: m05_redball_express.tga - Size: 7682444 - Modified: 26.01.2017 18:23:21 +01:00 - CRC: 
+          File: m05_redball_express.xml - Size: 180128 - Modified: 26.01.2017 18:23:21 +01:00 - CRC: 
+          File: m05_redball_express_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:21 +01:00 - CRC: 
+          File: m05_redball_express_id.scar - Size: 17918 - Modified: 26.01.2017 18:23:21 +01:00 - CRC: 
+          File: m05_redball_express_idtables.scar - Size: 3276 - Modified: 26.01.2017 18:23:21 +01:00 - CRC: 
+          File: m05_redball_express_map.tga - Size: 1179692 - Modified: 26.01.2017 18:23:21 +01:00 - CRC: 
+          File: m05_redball_express_mm.tga - Size: 1179666 - Modified: 26.01.2017 18:23:21 +01:00 - CRC: 
+          File: m05_redball_express_mm_screenshot.tga - Size: 147500 - Modified: 26.01.2017 18:23:21 +01:00 - CRC: 
+          File: m05_redball_express_precache.lua - Size: 4286 - Modified: 26.01.2017 18:23:21 +01:00 - CRC: 
+          File: m05_redball_express_tml.tga - Size: 1179666 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+          File: m05_redball_express_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+          Folder: nis
+            File: n05_01.nis - Size: 375784 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+            File: n05_02.nis - Size: 55787 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+            File: n05_03.nis - Size: 267471 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+            File: n05_sandmap.nis - Size: 3577 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+            File: remove-me-later.txt - Size: 0 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+        Folder: m06_cherbourg
+          File: coverpiccamera02.nis - Size: 61934 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+          File: default_veteran_squads.lua - Size: 1736 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+          File: m06_cherbourg.events - Size: 10917 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+          File: m06_cherbourg.info - Size: 391 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+          File: m06_cherbourg.scar - Size: 120911 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+          File: m06_cherbourg.sgb - Size: 28905442 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+          File: m06_cherbourg.tga - Size: 7682444 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+          File: m06_cherbourg.xml - Size: 164694 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+          File: m06_cherbourg_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+          File: m06_cherbourg_id.scar - Size: 21714 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+          File: m06_cherbourg_idtables.scar - Size: 9701 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+          File: m06_cherbourg_map.tga - Size: 897068 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+          File: m06_cherbourg_mm.tga - Size: 897042 - Modified: 26.01.2017 18:23:22 +01:00 - CRC: 
+          File: m06_cherbourg_mm_screenshot.tga - Size: 147500 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+          File: m06_cherbourg_precache.lua - Size: 3817 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+          File: m06_cherbourg_tml.tga - Size: 897042 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+          File: m06_cherbourg_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+          File: m06_cherbourge3.scar - Size: 16259 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+          Folder: nis
+            File: n06_02.nis - Size: 331798 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+            File: n06_02_nick.nis - Size: 279546 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+            File: n06_03.nis - Size: 309849 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+            File: n06_03_nick.nis - Size: 294435 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+            File: n06_04.nis - Size: 389865 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+            File: n06_04_00.nis - Size: 615775 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+            File: n06_sandmap.nis - Size: 3577 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+            File: remove-me-later.txt - Size: 0 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+            Folder: scene
+              File: n06_03.nis - Size: 90460 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+        Folder: m07_v2_rocket
+          File: m07_v2_rocket.events - Size: 11449 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+          File: m07_v2_rocket.info - Size: 340 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+          File: m07_v2_rocket.scar - Size: 124669 - Modified: 26.01.2017 18:23:23 +01:00 - CRC: 
+          File: m07_v2_rocket.sgb - Size: 31064558 - Modified: 26.01.2017 18:23:24 +01:00 - CRC: 
+          File: m07_v2_rocket.tga - Size: 7682444 - Modified: 26.01.2017 18:23:24 +01:00 - CRC: 
+          File: m07_v2_rocket.xml - Size: 164783 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+          File: m07_v2_rocket_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+          File: m07_v2_rocket_id.scar - Size: 26283 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+          File: m07_v2_rocket_idtables.scar - Size: 7724 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+          File: m07_v2_rocket_map.tga - Size: 1683500 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+          File: m07_v2_rocket_mm.tga - Size: 1683474 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+          File: m07_v2_rocket_mm_screenshot.tga - Size: 147500 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+          File: m07_v2_rocket_precache.lua - Size: 3937 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+          File: m07_v2_rocket_tml.tga - Size: 1683474 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+          File: m07_v2_rocket_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+          Folder: nis
+            File: n07_01.nis - Size: 174999 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+            File: n07_02.nis - Size: 153686 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+            File: n07_02_backup.nis - Size: 147169 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+            File: n07_sandmap.nis - Size: 3577 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+            File: n07_v2_launch.nis - Size: 61782 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+            File: remove-me-later.txt - Size: 0 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+        Folder: m08_artillery_duel
+          File: default_veteran_squads.lua - Size: 1286 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+          File: m08_artillery_duel.events - Size: 7448 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+          File: m08_artillery_duel.info - Size: 341 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+          File: m08_artillery_duel.scar - Size: 78827 - Modified: 26.01.2017 18:23:25 +01:00 - CRC: 
+          File: m08_artillery_duel.sgb - Size: 30217806 - Modified: 26.01.2017 18:23:26 +01:00 - CRC: 
+          File: m08_artillery_duel.tga - Size: 7682444 - Modified: 26.01.2017 18:23:26 +01:00 - CRC: 
+          File: m08_artillery_duel.xml - Size: 201026 - Modified: 26.01.2017 18:23:26 +01:00 - CRC: 
+          File: m08_artillery_duel_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:26 +01:00 - CRC: 
+          File: m08_artillery_duel_id.scar - Size: 13800 - Modified: 26.01.2017 18:23:26 +01:00 - CRC: 
+          File: m08_artillery_duel_idtables.scar - Size: 5006 - Modified: 26.01.2017 18:23:26 +01:00 - CRC: 
+          File: m08_artillery_duel_map.tga - Size: 1916972 - Modified: 26.01.2017 18:23:26 +01:00 - CRC: 
+          File: m08_artillery_duel_mm.tga - Size: 1916946 - Modified: 26.01.2017 18:23:26 +01:00 - CRC: 
+          File: m08_artillery_duel_mm_screenshot.tga - Size: 147500 - Modified: 26.01.2017 18:23:26 +01:00 - CRC: 
+          File: m08_artillery_duel_precache.lua - Size: 4309 - Modified: 26.01.2017 18:23:26 +01:00 - CRC: 
+          File: m08_artillery_duel_tml.tga - Size: 1916946 - Modified: 26.01.2017 18:23:27 +01:00 - CRC: 
+          File: m08_artillery_duel_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:27 +01:00 - CRC: 
+          Folder: nis
+            File: dev_diary.nis - Size: 989869 - Modified: 26.01.2017 18:23:27 +01:00 - CRC: 
+            File: n08_01.nis - Size: 148262 - Modified: 26.01.2017 18:23:27 +01:00 - CRC: 
+            File: n08_02.nis - Size: 144219 - Modified: 26.01.2017 18:23:27 +01:00 - CRC: 
+            File: n08_sandmap.nis - Size: 3577 - Modified: 26.01.2017 18:23:27 +01:00 - CRC: 
+            File: remove-me-later.txt - Size: 0 - Modified: 26.01.2017 18:23:27 +01:00 - CRC: 
+        Folder: m09_hill_192
+          File: default_veteran_squads.lua - Size: 741 - Modified: 26.01.2017 18:23:27 +01:00 - CRC: 
+          File: m09_hill_192.events - Size: 6160 - Modified: 26.01.2017 18:23:27 +01:00 - CRC: 
+          File: m09_hill_192.info - Size: 298 - Modified: 26.01.2017 18:23:27 +01:00 - CRC: 
+          File: m09_hill_192.scar - Size: 168827 - Modified: 26.01.2017 18:23:27 +01:00 - CRC: 
+          File: m09_hill_192.sgb - Size: 33329883 - Modified: 26.01.2017 18:23:27 +01:00 - CRC: 
+          File: m09_hill_192.tga - Size: 7682444 - Modified: 26.01.2017 18:23:28 +01:00 - CRC: 
+          File: m09_hill_192.xml - Size: 161888 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m09_hill_192_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m09_hill_192_id.scar - Size: 18305 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m09_hill_192_map.tga - Size: 2359340 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m09_hill_192_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m09_hill_192_mm_screenshot.tga - Size: 147500 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m09_hill_192_precache.lua - Size: 4313 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m09_hill_192_temp.info - Size: 171 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m09_hill_192_temp.xml - Size: 152384 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m09_hill_192_temp_id.scar - Size: 15975 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m09_hill_192_temp_mm.tga - Size: 262162 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m09_hill_192_temp_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m09_hill_192_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m09_hill_192_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          Folder: nis
+            File: n09_01.nis - Size: 143430 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+            File: n09_sandmap.nis - Size: 3577 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+            File: remove-me-later.txt - Size: 0 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+            Folder: scenes
+              File: n09_01-dead_man's_gultch5.nis - Size: 59461 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+              File: n09_01-dead_man's_gultch7.nis - Size: 79098 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+        Folder: m10_st_lo_counterattack
+          File: default_veteran_squads.lua - Size: 636 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m10_st_lo_counterattack.events - Size: 6646 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m10_st_lo_counterattack.info - Size: 299 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m10_st_lo_counterattack.info.bak - Size: 198 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m10_st_lo_counterattack.scar - Size: 55385 - Modified: 26.01.2017 18:23:29 +01:00 - CRC: 
+          File: m10_st_lo_counterattack.sgb - Size: 27219691 - Modified: 26.01.2017 18:23:30 +01:00 - CRC: 
+          File: m10_st_lo_counterattack.sgb.bak - Size: 24278253 - Modified: 26.01.2017 18:23:30 +01:00 - CRC: 
+          File: m10_st_lo_counterattack.tga - Size: 7682444 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m10_st_lo_counterattack.xml - Size: 174858 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m10_st_lo_counterattack.xml.bak - Size: 110291 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m10_st_lo_counterattack_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m10_st_lo_counterattack_id.scar - Size: 22235 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m10_st_lo_counterattack_id.scar.bak - Size: 17040 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m10_st_lo_counterattack_idtables.scar - Size: 19651 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m10_st_lo_counterattack_map.tga - Size: 1474604 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m10_st_lo_counterattack_mm.tga - Size: 1474578 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m10_st_lo_counterattack_mm.tga.bak - Size: 2359314 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m10_st_lo_counterattack_mm_screenshot.tga - Size: 147500 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m10_st_lo_counterattack_precache.lua - Size: 4309 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m10_st_lo_counterattack_tml.tga - Size: 1474578 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m10_st_lo_counterattack_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m10_st_lo_counterattack_tty.tga.bak - Size: 262162 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          Folder: nis
+            File: n10_01.nis - Size: 222166 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+            File: n10_01_kc.nis - Size: 215959 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+            File: n10_01a.nis - Size: 215843 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+            File: n10_01april11.nis - Size: 97580 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+            File: n10_01april12.nis - Size: 96009 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+            File: n10_01b.nis - Size: 84224 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+            File: n10_02.nis - Size: 179575 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+            File: n10_02_kc.nis - Size: 235772 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+            File: n10_sandmap.nis - Size: 3578 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+            File: remove-me-later.txt - Size: 0 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+        Folder: m12_death_of_a_division
+          File: m12_death_of_a_division.events - Size: 6897 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m12_death_of_a_division.info - Size: 297 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m12_death_of_a_division.info.bak - Size: 196 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m12_death_of_a_division.scar - Size: 99440 - Modified: 26.01.2017 18:23:31 +01:00 - CRC: 
+          File: m12_death_of_a_division.sgb - Size: 22723864 - Modified: 26.01.2017 18:23:32 +01:00 - CRC: 
+          File: m12_death_of_a_division.sgb.bak - Size: 23658314 - Modified: 26.01.2017 18:23:32 +01:00 - CRC: 
+          File: m12_death_of_a_division.tga - Size: 7682444 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m12_death_of_a_division.xml - Size: 183984 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m12_death_of_a_division.xml.bak - Size: 201327 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m12_death_of_a_division_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m12_death_of_a_division_id.scar - Size: 11888 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m12_death_of_a_division_id.scar.bak - Size: 11809 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m12_death_of_a_division_idtables.scar - Size: 6352 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m12_death_of_a_division_map.tga - Size: 2359340 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m12_death_of_a_division_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m12_death_of_a_division_mm.tga.bak - Size: 2359314 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m12_death_of_a_division_mm_screenshot.tga - Size: 147500 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m12_death_of_a_division_precache.lua - Size: 4312 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m12_death_of_a_division_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m12_death_of_a_division_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m12_death_of_a_division_tty.tga.bak - Size: 262162 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          Folder: nis
+            File: n12_01.nis - Size: 143549 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+            File: n12_01_kc.nis - Size: 161398 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+            File: n12_01_nick.nis - Size: 96488 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+            File: n12_02.nis - Size: 305919 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+            File: n12_02_nick.nis - Size: 303421 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+            File: n12_sandmap.nis - Size: 2915 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+            File: remove-me-later.txt - Size: 0 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+        Folder: m13_mortain
+          File: default_veteran_squads.lua - Size: 636 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m13_mortain.events - Size: 4259 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m13_mortain.info - Size: 297 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m13_mortain.scar - Size: 54463 - Modified: 26.01.2017 18:23:33 +01:00 - CRC: 
+          File: m13_mortain.sgb - Size: 30112853 - Modified: 26.01.2017 18:23:34 +01:00 - CRC: 
+          File: m13_mortain.tga - Size: 7682444 - Modified: 26.01.2017 18:23:34 +01:00 - CRC: 
+          File: m13_mortain.xml - Size: 187832 - Modified: 26.01.2017 18:23:34 +01:00 - CRC: 
+          File: m13_mortain_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:34 +01:00 - CRC: 
+          File: m13_mortain_id.scar - Size: 12170 - Modified: 26.01.2017 18:23:34 +01:00 - CRC: 
+          File: m13_mortain_map.tga - Size: 2359340 - Modified: 26.01.2017 18:23:34 +01:00 - CRC: 
+          File: m13_mortain_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:23:34 +01:00 - CRC: 
+          File: m13_mortain_mm_screenshot.tga - Size: 147500 - Modified: 26.01.2017 18:23:34 +01:00 - CRC: 
+          File: m13_mortain_precache.lua - Size: 1511 - Modified: 26.01.2017 18:23:34 +01:00 - CRC: 
+          File: m13_mortain_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:23:34 +01:00 - CRC: 
+          File: m13_mortain_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:35 +01:00 - CRC: 
+          Folder: nis
+            File: n13_01.nis - Size: 425054 - Modified: 26.01.2017 18:23:35 +01:00 - CRC: 
+            File: n13_02.nis - Size: 191509 - Modified: 26.01.2017 18:23:35 +01:00 - CRC: 
+            File: n13_sandmap.nis - Size: 3578 - Modified: 26.01.2017 18:23:35 +01:00 - CRC: 
+            File: remove-me-later.txt - Size: 0 - Modified: 26.01.2017 18:23:35 +01:00 - CRC: 
+            Folder: anim
+              File: n13_02_2.nis - Size: 110004 - Modified: 26.01.2017 18:23:35 +01:00 - CRC: 
+              File: n13_02_3.nis - Size: 110866 - Modified: 26.01.2017 18:23:35 +01:00 - CRC: 
+        Folder: m14_mortain_counterattack
+          File: default_veteran_squads.lua - Size: 357 - Modified: 26.01.2017 18:23:35 +01:00 - CRC: 
+          File: m14_mortain ca.tga - Size: 7682444 - Modified: 26.01.2017 18:23:35 +01:00 - CRC: 
+          File: m14_mortain.events - Size: 2736 - Modified: 26.01.2017 18:23:35 +01:00 - CRC: 
+          File: m14_mortain.info - Size: 297 - Modified: 26.01.2017 18:23:35 +01:00 - CRC: 
+          File: m14_mortain.scar - Size: 27902 - Modified: 26.01.2017 18:23:35 +01:00 - CRC: 
+          File: m14_mortain.sgb - Size: 30113610 - Modified: 26.01.2017 18:23:36 +01:00 - CRC: 
+          File: m14_mortain.tga - Size: 7682444 - Modified: 26.01.2017 18:23:37 +01:00 - CRC: 
+          File: m14_mortain.xml - Size: 187846 - Modified: 26.01.2017 18:23:37 +01:00 - CRC: 
+          File: m14_mortain_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:37 +01:00 - CRC: 
+          File: m14_mortain_counterattack - Size: 7682444 - Modified: 26.01.2017 18:23:37 +01:00 - CRC: 
+          File: m14_mortain_id.scar - Size: 12170 - Modified: 26.01.2017 18:23:37 +01:00 - CRC: 
+          File: m14_mortain_map.tga - Size: 2359340 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+          File: m14_mortain_mm.tga - Size: 2359314 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+          File: m14_mortain_mm_screenshot.tga - Size: 147500 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+          File: m14_mortain_precache.lua - Size: 949 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+          File: m14_mortain_tml.tga - Size: 2359314 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+          File: m14_mortain_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+          Folder: nis
+            File: n14_01.nis - Size: 284027 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+            File: n14_01_alt.nis - Size: 171930 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+            File: n14_01_kc_a.nis - Size: 271699 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+            File: remove-me-later.txt - Size: 0 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+        Folder: m15_cornered_tiger
+          File: m15_cornered_tiger.events - Size: 1940 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+          File: m15_cornered_tiger.info - Size: 296 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+          File: m15_cornered_tiger.scar - Size: 84009 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+          File: m15_cornered_tiger.sgb - Size: 16932779 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+          File: m15_cornered_tiger.tga - Size: 7682444 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+          File: m15_cornered_tiger.xml - Size: 128474 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+          File: m15_cornered_tiger_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+          File: m15_cornered_tiger_id.scar - Size: 9214 - Modified: 26.01.2017 18:23:38 +01:00 - CRC: 
+          File: m15_cornered_tiger_map.tga - Size: 1256492 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+          File: m15_cornered_tiger_mm.tga - Size: 1256466 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+          File: m15_cornered_tiger_mm_screenshot.tga - Size: 147500 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+          File: m15_cornered_tiger_precache.lua - Size: 4294 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+          File: m15_cornered_tiger_tml.tga - Size: 1256466 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+          File: m15_cornered_tiger_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+          Folder: nis
+            File: n15_01.nis - Size: 279337 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+            File: n15_01_kc.nis - Size: 230457 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+            File: n15_02.nis - Size: 109761 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+            File: n15_02_temp.nis - Size: 50597 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+            File: n15_sandmap.nis - Size: 3578 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+            File: remove-me-later.txt - Size: 0 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+        Folder: m16_chambois
+          File: default_veteran_squads.lua - Size: 351 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+          File: m16_chambois.events - Size: 4620 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+          File: m16_chambois.info - Size: 340 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+          File: m16_chambois.scar - Size: 42870 - Modified: 26.01.2017 18:23:39 +01:00 - CRC: 
+          File: m16_chambois.sgb - Size: 26310986 - Modified: 26.01.2017 18:23:40 +01:00 - CRC: 
+          File: m16_chambois.tga - Size: 7682444 - Modified: 26.01.2017 18:23:40 +01:00 - CRC: 
+          File: m16_chambois.xml - Size: 167617 - Modified: 26.01.2017 18:23:40 +01:00 - CRC: 
+          File: m16_chambois_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:40 +01:00 - CRC: 
+          File: m16_chambois_id.scar - Size: 6994 - Modified: 26.01.2017 18:23:40 +01:00 - CRC: 
+          File: m16_chambois_map.tga - Size: 2021420 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+          File: m16_chambois_mm.tga - Size: 2021394 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+          File: m16_chambois_mm_screenshot.tga - Size: 147500 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+          File: m16_chambois_precache.lua - Size: 4306 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+          File: m16_chambois_tml.tga - Size: 2021394 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+          File: m16_chambois_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+          Folder: nis
+            File: 16_01.nis - Size: 486441 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+            File: n16_02.nis - Size: 530130 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+            File: n16_sandmap.nis - Size: 3578 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+            File: remove-me-later.txt - Size: 0 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+        Folder: missiontemplate
+          File: name.scar - Size: 6892 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+          File: objectivetitle.scar - Size: 5890 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+          File: readme.txt - Size: 1582 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+        Folder: performancet
+          File: performancet.events - Size: 1043 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+          File: performancet.info - Size: 278 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+          File: performancet.scar - Size: 1426 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+          File: performancet.sgb - Size: 24350968 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+          File: performancet.tga - Size: 7682444 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+          File: performancet.xml - Size: 180805 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+          File: performancet_cmp.tga - Size: 2359340 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+          File: performancet_id.scar - Size: 20341 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+          File: performancet_map.tga - Size: 1179692 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+          File: performancet_mm.tga - Size: 1179666 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+          File: performancet_mm_screenshot.tga - Size: 110636 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+          File: performancet_precache.lua - Size: 324 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+          File: performancet_presentation.tga - Size: 3932204 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+          File: performancet_tml.tga - Size: 1179666 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+          File: performancet_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+          Folder: nis
+            File: n02_01_02_03_performancetest.nis - Size: 1040329 - Modified: 26.01.2017 18:23:41 +01:00 - CRC: 
+        Folder: sp_tutorial
+          File: tutorial-armour.scar - Size: 46804 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+          File: tutorial-basic.scar - Size: 46531 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+          File: tutorial-building.scar - Size: 97870 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+          File: tutorial-cw.scar - Size: 61369 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+          File: tutorial-infantry.scar - Size: 55321 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+          File: tutorial-pe.scar - Size: 69341 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+          File: tutorial.events - Size: 119012 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+          File: tutorial.info - Size: 285 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+          File: tutorial.scar - Size: 41844 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+          File: tutorial.sgb - Size: 19472483 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+          File: tutorial.tga - Size: 7682444 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+          File: tutorial.xml - Size: 152630 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+          File: tutorial_id.scar - Size: 23099 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+          File: tutorial_map.tga - Size: 2175020 - Modified: 26.01.2017 18:23:44 +01:00 - CRC: 
+          File: tutorial_mm.tga - Size: 2174994 - Modified: 26.01.2017 18:23:44 +01:00 - CRC: 
+          File: tutorial_precache.lua - Size: 9267 - Modified: 26.01.2017 18:23:44 +01:00 - CRC: 
+          File: tutorial_tml.tga - Size: 2174994 - Modified: 26.01.2017 18:23:44 +01:00 - CRC: 
+          File: tutorial_tty.tga - Size: 262162 - Modified: 26.01.2017 18:23:44 +01:00 - CRC: 
+          Folder: images
+            File: camera-default.tga - Size: 3145772 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+            File: camera-pan.tga - Size: 3145772 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+            File: camera-rotate.tga - Size: 3145772 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+            File: camera-zoom.tga - Size: 3145772 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+            File: lieutenant-link.tga - Size: 3145772 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+            File: lieutenant-star.tga - Size: 3145772 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+            File: panzerelite-munitions.tga - Size: 3145772 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+            File: panzerelite-veteran.tga - Size: 3145772 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+            File: red-shield.tga - Size: 3145772 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+            File: rifleman.tga - Size: 3145772 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+            File: rifleman_health.tga - Size: 3145772 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+            File: veteran.tga - Size: 3145772 - Modified: 26.01.2017 18:23:42 +01:00 - CRC: 
+            File: weapon-upgrade.tga - Size: 3145772 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+          Folder: nis
+            File: cxp_n00_01.nis - Size: 138387 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+            File: n00_01.nis - Size: 138210 - Modified: 26.01.2017 18:23:43 +01:00 - CRC: 
+    Folder: scar
+      File: actor.scar - Size: 3223 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: balancetool.scar - Size: 11771 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: battle_simulator.scar - Size: 5898 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: camera.scar - Size: 6905 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: closeinmanager.scar - Size: 5933 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: command.scar - Size: 57712 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: cpuplayerutil.scar - Size: 2226 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: debugger.scar - Size: 2719 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: designerlib.scar - Size: 65874 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: entity.scar - Size: 3164 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: fallback.scar - Size: 6401 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: garrisonbuilding.scar - Size: 6575 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: groupcallers.scar - Size: 13288 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: groups.scar - Size: 90975 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: luaconsts.scar - Size: 90536 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: luaconstsbuilder.scar - Size: 2261 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: missionpresets.scar - Size: 33775 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: modifiers.scar - Size: 39447 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: moreutils.scar - Size: 5935 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: nis.scar - Size: 6568 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: nis_framedump.scar - Size: 1281 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: objectives.scar - Size: 45570 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: player.scar - Size: 29968 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: printonscreen.scar - Size: 1847 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: proximity.scar - Size: 24127 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: rulesystem.scar - Size: 8847 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: scarutil.scar - Size: 85803 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: screensaver.scar - Size: 40534 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: setup.scar - Size: 24981 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      File: simtest.scar - Size: 1542 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      File: sp_cheatscript.scar - Size: 2807 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      File: squad.scar - Size: 6129 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      File: statemachine.scar - Size: 5127 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      File: stingers.scar - Size: 3081 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      File: syncweapons.scar - Size: 6018 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      File: tanks.scar - Size: 46757 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      File: team.scar - Size: 6511 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      File: techtreesetup.scar - Size: 29453 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      File: timer.scar - Size: 6746 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      File: ui.scar - Size: 24863 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      File: uid.scar - Size: 4793 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      File: view.scar - Size: 11727 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      File: wcutil.scar - Size: 10265 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+      Folder: examples
+        File: capturing_toggleui.scar - Size: 1309 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+        File: mob_useage.scar - Size: 1537 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+        File: outfit_style_objectives.scar - Size: 3565 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+        File: underattack.scar - Size: 3412 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      Folder: winconditions
+        File: vptickerwin-annihilate.scar - Size: 50884 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+        File: vptickerwin-annihilate_local.lua - Size: 218 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+        File: zannihilate.scar - Size: 380 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+        File: zannihilate_local.lua - Size: 218 - Modified: 26.01.2017 18:20:10 +01:00 - CRC: 
+    Folder: game
+      File: bannedusers.lua - Size: 142 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: chatrooms.lua - Size: 1847 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: cheatmenu.lua - Size: 56148 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: credit.lua - Size: 3086 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: deffesounds.lua - Size: 1265 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: defterraintypes.lua - Size: 997 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: destination_formation.lua - Size: 2490 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: keydefaults.lua - Size: 28999 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: musictuning.lua - Size: 1087 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: onlinenews.lua - Size: 2416 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: onlinenews_chineseenglish.lua - Size: 2416 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: onlinenews_chinesesimplified.lua - Size: 2416 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: onlinenews_chinesetrad.lua - Size: 2416 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: onlinenews_czech.lua - Size: 2416 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: onlinenews_english.lua - Size: 2416 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: onlinenews_french.lua - Size: 2416 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: onlinenews_german.lua - Size: 2416 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: onlinenews_italian.lua - Size: 2416 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: onlinenews_japanese.lua - Size: 2416 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: onlinenews_korean.lua - Size: 2416 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: onlinenews_polish.lua - Size: 2416 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: onlinenews_russian.lua - Size: 2416 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: onlinenews_spanish.lua - Size: 2416 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: physics_globals.lua - Size: 3545 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: precache.lua - Size: 1599 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: quickmatch.lua - Size: 7295 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: rain_surface_sounds.lua - Size: 3291 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: speechtuning.lua - Size: 28255 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      File: taskbar.lua - Size: 67143 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+      Folder: events
+        File: teamcolourband1.events - Size: 163 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+        File: teamcolourband2.events - Size: 161 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+        File: teamcolourband3.events - Size: 162 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+        File: teamcolourband4.events - Size: 162 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+        File: teamcolourband5.events - Size: 164 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+        File: teamcolourband6.events - Size: 164 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 
+    Folder: ai
+      File: ai-view.ai - Size: 217 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: cache.ai - Size: 5274 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: default.ai - Size: 18491 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: personality.ai - Size: 14324 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: player_abilities.ai - Size: 10492 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: rules_addon_purchase.ai - Size: 2467 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: rules_tech_purchase.ai - Size: 23928 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: rules_unit_purchase.ai - Size: 17150 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: state_analysis.ai - Size: 14485 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: strategy_addon_purchase.ai - Size: 5908 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: strategy_buildorder.ai - Size: 6999 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: strategy_command_tree.ai - Size: 5698 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: strategy_defence_purchase.ai - Size: 13099 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: strategy_designer.ai - Size: 3419 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: strategy_military.ai - Size: 7748 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: strategy_resourcing.ai - Size: 5741 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: strategy_tech_purchase.ai - Size: 20149 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      File: strategy_unit_purchase.ai - Size: 28536 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      Folder: mod
+        File: mod_ai_data.ai - Size: 279 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      Folder: personality
+        File: base_easy.ai - Size: 1524 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: base_hard.ai - Size: 1732 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: base_hardest.ai - Size: 1842 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: base_standard.ai - Size: 1480 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: buildorder_conditions_lib.ai - Size: 1407 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: command_tree_prefs_lib.ai - Size: 8132 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: player_ability_defs_coh.ai - Size: 5098 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: player_ability_defs_coho.ai - Size: 4579 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        Folder: allies
+          File: ai_human_takeover.ai - Size: 410 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: buildorder_lib.ai - Size: 8391 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: easy.ai - Size: 485 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: hard.ai - Size: 407 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: hardest.ai - Size: 410 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: standard.ai - Size: 409 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        Folder: allies_cw
+          File: ai_human_takeover.ai - Size: 419 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: buildorder_lib.ai - Size: 3423 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: easy.ai - Size: 418 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: hard.ai - Size: 492 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: hardest.ai - Size: 495 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: standard.ai - Size: 494 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        Folder: axis
+          File: ai_human_takeover.ai - Size: 402 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: buildorder_lib.ai - Size: 7621 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: easy.ai - Size: 473 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: hard.ai - Size: 399 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: hardest.ai - Size: 402 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: standard.ai - Size: 403 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        Folder: axis_pe
+          File: ai_human_takeover.ai - Size: 413 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: buildorder_lib.ai - Size: 4056 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: easy.ai - Size: 412 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: hard.ai - Size: 410 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: hardest.ai - Size: 413 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+          File: standard.ai - Size: 412 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      Folder: tactics
+        File: player-tactics.ai - Size: 11942 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: tactics.ai - Size: 25542 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      Folder: targets
+        File: targets.ai - Size: 20178 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+      Folder: util
+        File: army_eval.ai - Size: 9274 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: budget.ai - Size: 11077 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: count_util.ai - Size: 1848 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: dbview.ai - Size: 5266 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: debug.ai - Size: 6421 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: demand.ai - Size: 23819 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: production_util.ai - Size: 3501 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: test_demand_system.ai - Size: 3989 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+        File: utility.ai - Size: 2532 - Modified: 26.01.2017 18:11:14 +01:00 - CRC: 
+    File: teamcolours.lua - Size: 1249 - Modified: 26.01.2017 18:24:47 +01:00 - CRC: 
+    File: mecommand.lua - Size: 2583 - Modified: 26.01.2017 18:20:09 +01:00 - CRC: 

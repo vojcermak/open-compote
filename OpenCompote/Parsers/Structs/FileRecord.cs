@@ -8,7 +8,8 @@ internal readonly struct FileRecord(
     StorageType storageType,
     uint rawDataOffset,
     uint compressSize,
-    uint decompressSize
+    uint decompressSize,
+    uint? modified = null
 
 )
 {
@@ -17,4 +18,5 @@ internal readonly struct FileRecord(
     public uint RawDataOffset { get; } = rawDataOffset;
     public uint CompressedSize { get; } = compressSize;
     public uint Size { get; } = decompressSize;
+    public uint? Modified { get; } = modified;
 }

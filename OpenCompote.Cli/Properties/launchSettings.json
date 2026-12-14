@@ -3,7 +3,7 @@
     "OpenCompote.Cli": {
       "commandName": "Project",
       "workingDirectory": "..",
-      "commandLineArgs": "\"./compressed.sga\" \"./\""
+      "commandLineArgs": "\"/home/Vojta/Dokumenty/coh2_modding/sgas/WW2ArtLow(coh1).sga\""
     }
   }
 }

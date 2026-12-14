@@ -91,9 +91,9 @@ Offsets represent the count of bytes from the start of the TOC header. (Toc star
 | ----- | ---- | ----- | ----------------- | ------------ |
 | 0     | 3    | 4     | UInt-32           | Name offset  |
 | 4     | 5    | 2     | UInt-16           | First folder |
-| 5     | 6    | 2     | UInt-16           | Last folder  |
-| 7     | 8    | 2     | UInt-16           | First file   |
-| 8     | 9    | 2     | UInt-16           | Last file    |
+| 6     | 7    | 2     | UInt-16           | Last folder  |
+| 8     | 9    | 2     | UInt-16           | First file   |
+| 10    | 11   | 2     | UInt-16           | Last file    |
 
 1. Name offset - Byte offset to the beginning of the name of this folder in the name list.
 2. First folder - Index into the folder definition list to the first subfolder in the folder.
@@ -123,8 +123,8 @@ Offsets represent the count of bytes from the start of the TOC header. (Toc star
 The storage type flag determines whether the file is compressed and, if so, which compression type was used. It can be one of three values:
 
 - 0 - Uncompress
-- 1 - Stream compress
-- 2 - Buffer compress
+- 256 - Stream compress
+- 512 - Buffer compress
 
 ### Name list
 Name list is an Array of ASCII null-terminated strings representing the names of all files and folders in the archive.

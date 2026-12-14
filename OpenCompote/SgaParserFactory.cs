@@ -9,7 +9,7 @@ static class SgaParserFactory
         return version switch
         {
             SgaVersion.V2 => new SgaV2Parser(),
-            SgaVersion.V4 => throw new NotImplementedException(),
+            SgaVersion.V4 => new SgaV4Parser(),
             SgaVersion.V5 => throw new NotImplementedException(),
             SgaVersion.V7 => throw new NotImplementedException(),
             _ => throw new InvalidDataException($"SGA version '{version}' is not supported or is invalid."),
