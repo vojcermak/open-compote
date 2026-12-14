@@ -124,8 +124,6 @@ internal class SgaV4Parser : ISgaParser
             uint modified = BinaryPrimitives.ReadUInt32LittleEndian(toc[(tocOffset + 16)..(tocOffset + 20)]);
             ushort storageType = BinaryPrimitives.ReadUInt16LittleEndian(toc[(tocOffset + 20)..(tocOffset + 22)]);
 
-            Console.WriteLine(ParserUtils.ParseStorageType(storageType));
-
             var file = new FileRecord(nameOffset, ParserUtils.ParseStorageType(storageType), rawDataOffset + dataOffset, compressSize, decompressSize, modified);
             fileList.Add(file);
             tocOffset += FILE_SIZE; // only add the 3 last reads to the offset;
@@ -241,6 +239,197 @@ internal class SgaV4Parser : ISgaParser
 
     public void Write(SgaArchive archive, Stream sgaStream)
     {
-        throw new NotImplementedException();
+        List<DriveRecord> driveList = new List<DriveRecord>();
+        List<FolderWriterRecord> folderList = new List<FolderWriterRecord>();
+        List<SgaFile> fileList = new List<SgaFile>();
+
+        // Traverse drives and append their folder trees
+        foreach (var drive in archive.Drives)
+        {
+            var stack = new Stack<FolderWriterRecord>();
+            ushort firstFolder = (ushort)folderList.Count;
+            ushort firstFile = (ushort)fileList.Count;
+
+            FolderWriterRecord folderTest = new FolderWriterRecord(null, drive);
+            stack.Push(folderTest);
+            folderList.Add(folderTest);
+
+            while (stack.Count > 0)
+            {
+                var f = stack.Pop();
+                f.FirstFolder = (ushort)folderList.Count;
+                f.FirstFile = (ushort)fileList.Count;
+                
+                IReadOnlyCollection<SgaEntry> Contents;
+                if(f.Drive != null)
+                    Contents = f.Drive.Contents;
+                else
+                    Contents = f.Folder!.Contents;
+
+                // Add files of this folder (collect now but add their names later)
+                foreach (var e in Contents)
+                {
+                    if (e is SgaFile sf)
+                    {
+                        // record file will be appended to fileList, but we also need to keep mapping for names
+                        fileList.Add(sf);
+                    }
+
+                    if (e is SgaFolder childFolder)
+                    {
+                        FolderWriterRecord child = new FolderWriterRecord(childFolder, null);
+                        folderList.Add(child);
+                    }
+                }
+
+                for(int i = folderList.Count-1; i >= f.FirstFolder; i--)
+                    stack.Push(folderList[i]);
+
+                f.LastFolder = (ushort)folderList.Count;
+                f.LastFile = (ushort)fileList.Count;
+                
+            }
+            driveList.Add(new DriveRecord(drive.Name, drive.Alias, firstFolder, (ushort)folderList.Count, firstFile ,(ushort)fileList.Count, 0));
+        }
+        
+        using var nameBuffer = new MemoryStream();
+        
+        uint folderOffset = (uint)(TOC_HEADER_SIZE + driveList.Count * DRIVE_SIZE);
+        uint fileOffset = folderOffset + (uint)folderList.Count * FOLDER_SIZE;
+        uint nameOffset = fileOffset + (uint)fileList.Count * FILE_SIZE;
+
+        // Create TOC buffer
+        Span<byte> toc = stackalloc byte[(int)nameOffset];
+
+        // Write TOC Header
+        BinaryPrimitives.WriteUInt32LittleEndian(toc[..4],    TOC_HEADER_SIZE);           // Drive offset
+        BinaryPrimitives.WriteUInt16LittleEndian(toc[4..6],   (ushort)driveList.Count);   // Drive count
+        BinaryPrimitives.WriteUInt32LittleEndian(toc[6..10],  folderOffset);              // Folder offset
+        BinaryPrimitives.WriteUInt16LittleEndian(toc[10..12], (ushort)folderList.Count);  // Folder count
+        BinaryPrimitives.WriteUInt32LittleEndian(toc[12..16], fileOffset);                // File offset
+        BinaryPrimitives.WriteUInt16LittleEndian(toc[16..18], (ushort)fileList.Count);    // File count
+        BinaryPrimitives.WriteUInt32LittleEndian(toc[18..22], nameOffset);                // Name offset
+        BinaryPrimitives.WriteUInt16LittleEndian(toc[22..24], (ushort)(folderList.Count + fileList.Count)); // Name count
+
+        int tocOffset = TOC_HEADER_SIZE;
+
+        // Write drives
+        foreach (var drive in driveList)
+        {
+            System.Text.Encoding.UTF8.GetBytes(drive.DriveName, toc[tocOffset..(tocOffset + 64)]);
+            System.Text.Encoding.UTF8.GetBytes(drive.DriveAlias, toc[(tocOffset + 64)..(tocOffset + 128)]);
+            BinaryPrimitives.WriteUInt16LittleEndian(toc[(tocOffset + 128)..(tocOffset + 130)], drive.FirstFolder);
+            BinaryPrimitives.WriteUInt16LittleEndian(toc[(tocOffset + 130)..(tocOffset + 132)], drive.LastFolder);
+            BinaryPrimitives.WriteUInt16LittleEndian(toc[(tocOffset + 132)..(tocOffset + 134)], drive.FirstFile);
+            BinaryPrimitives.WriteUInt16LittleEndian(toc[(tocOffset + 134)..(tocOffset + 136)], drive.LastFile);
+            BinaryPrimitives.WriteUInt16LittleEndian(toc[(tocOffset + 136)..(tocOffset + 138)], drive.FirstFolder);
+
+            tocOffset += DRIVE_SIZE;
+        }
+
+        // Write folders
+        foreach (var f in folderList)
+        {
+            uint folderNameOffset = (uint)nameBuffer.Position;
+            ParserUtils.WriteDynamicString(nameBuffer, f.Folder != null ? f.Folder.Path : "");
+
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[tocOffset..(tocOffset + 4)],   folderNameOffset);
+            BinaryPrimitives.WriteUInt16LittleEndian(toc[(tocOffset + 4)..(tocOffset + 6)],f.FirstFolder);
+            BinaryPrimitives.WriteUInt16LittleEndian(toc[(tocOffset + 6)..(tocOffset + 8)], f.LastFolder);
+            BinaryPrimitives.WriteUInt16LittleEndian(toc[(tocOffset + 8)..(tocOffset + 10)], f.FirstFile);
+            BinaryPrimitives.WriteUInt16LittleEndian(toc[(tocOffset + 10)..(tocOffset + 12)], f.LastFile);
+
+            tocOffset += FOLDER_SIZE;
+        }
+
+        uint dataOffset = 0; // Set data offset counter to 0;
+        
+        // Write Files
+        foreach (var f in fileList)
+        {
+            uint folderNameOffset = (uint)nameBuffer.Position;
+            ParserUtils.WriteDynamicString(nameBuffer, f.Name);
+
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[tocOffset..(tocOffset + 4)], folderNameOffset);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 4)..(tocOffset + 8)], dataOffset);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 8)..(tocOffset + 12)], f.CompressedSize);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 12)..(tocOffset + 16)], f.Size);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 16)..(tocOffset + 20)], 1);
+            BinaryPrimitives.WriteUInt16LittleEndian(toc[(tocOffset + 20)..(tocOffset + 22)], ParserUtils.WriteStorageType(f.StorageType));
+
+            tocOffset += FILE_SIZE;
+            dataOffset += f.CompressedSize;
+        }
+
+        uint tocSize = (uint)nameBuffer.Length + nameOffset;
+
+        // Calculate toc hash
+        nameBuffer.Seek(0, SeekOrigin.Begin);
+
+        using var tocHash = IncrementalHash.CreateHash(HashAlgorithmName.MD5);
+        tocHash.AppendData("DFC9AF62-FC1B-4180-BC27-11CCE87D3EFF"u8);
+
+        tocHash.AppendData(toc);
+        tocHash.AppendData(nameBuffer.ToArray());
+
+        // Create file header:
+        Span<byte> fileHeader = stackalloc byte[FILE_HEADER_SIZE];
+
+        "_ARCHIVE"u8.CopyTo(fileHeader);                                                    // Magic word
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[8..12], (uint)archive.Version); // SGA version
+
+        // File hash is skipped, because it does not exist yet.
+
+        System.Text.Encoding.Unicode.GetBytes(archive.ArchiveName, fileHeader[28..156]);    // Archive name
+        tocHash.GetHashAndReset(fileHeader[156..172]);                                      // TOC hash
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[172..176], tocSize);            // TOC size
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[176..180], tocSize + FILE_HEADER_SIZE); // Data Offset
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[180..184], 1);                  // Platform
+
+        // Setup file hashing function
+        using var fileHash = IncrementalHash.CreateHash(HashAlgorithmName.MD5);
+        fileHash.AppendData("E01519D6-2DB7-4640-AF54-0A23319C56C3"u8);
+
+        // Write the file header to the fileStream:
+        sgaStream.Write(fileHeader);
+
+        // Write the TOC to both the hash function and the output stream
+        sgaStream.Write(toc);
+        fileHash.AppendData(toc);
+        nameBuffer.CopyTo(sgaStream);
+        fileHash.AppendData(nameBuffer.ToArray());
+
+        byte[] buffer = GC.AllocateUninitializedArray<byte>(32 * 1024);
+
+        // Write the actual content of the files.
+        foreach(var file in fileList)
+        {
+            WriteFileContents(file, sgaStream, fileHash, buffer);
+        }
+        
+        // Write the file hash
+        sgaStream.Position = 12;
+        sgaStream.Write(fileHash.GetHashAndReset());
+    }
+
+    /// <summary>
+    /// Writes the file contents to the archiveStream and the fileHash
+    /// </summary>
+    private static void WriteFileContents(SgaFile file, Stream archiveStream, IncrementalHash fileHash, byte[] buffer)
+    {
+        using Stream fileContents = file.GetResultStream();
+
+        long remaining = fileContents.Length;
+
+        while (remaining > 0)
+        {
+            int readSize = (int)Math.Min(buffer.Length, remaining);
+            int bytesRead = fileContents.Read(buffer, 0, readSize);
+
+            fileHash.AppendData(buffer.AsSpan(0, bytesRead));
+            archiveStream.Write(buffer.AsSpan(0, bytesRead));
+            
+            remaining -= bytesRead;
+        }
     }
 }

@@ -73,9 +73,20 @@ internal static class ParserUtils
         return storageType switch
         {
             0 => StorageType.Uncompress,
-            256 => StorageType.BufferCompress,
-            512 => StorageType.StreamCompress,
+            256 => StorageType.StreamCompress,
+            512 => StorageType.BufferCompress,
             _ => throw new InvalidDataException("File Storage flag invalid."),
+        };
+    }
+
+    public static ushort WriteStorageType(StorageType storageType)
+    {
+        return storageType switch
+        {
+            StorageType.Uncompress => 0,
+            StorageType.StreamCompress => 256,
+            StorageType.BufferCompress => 512,
+            _ => throw new InvalidDataException("File storage flag invalid.")
         };
     }
 }
