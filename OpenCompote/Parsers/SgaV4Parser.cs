@@ -13,10 +13,13 @@ internal class SgaV4Parser : ISgaParser
     private const int FOLDER_SIZE = 12;
     private const int FILE_SIZE = 22;
 
+    // Available platform values:
+    // Currently only platform 1, aka X86 little endian is supported.
+    private const int X86_PLATFORM = 1;
 
     public void Parse(SgaArchive archive, Stream sgaStream)
     {
-         List<DriveRecord> driveList = new List<DriveRecord>();
+        List<DriveRecord> driveList = new List<DriveRecord>();
         List<FolderRecord> folderList = new List<FolderRecord>();
         List<FileRecord> fileList = new List<FileRecord>();
 
@@ -33,6 +36,9 @@ internal class SgaV4Parser : ISgaParser
         uint tocSize = BinaryPrimitives.ReadUInt32LittleEndian(fileHeader[172..176]);
         uint dataOffset = BinaryPrimitives.ReadUInt32LittleEndian(fileHeader[176..180]);
         uint platform = BinaryPrimitives.ReadUInt32LittleEndian(fileHeader[180..184]);
+
+        if(platform != X86_PLATFORM)
+            throw new InvalidDataException($"Invalid or unsupported SGA platform value '{platform}'.");
 
         byte[]? generatedFileHash = ParserUtils.HashMD5(sgaStream, sgaStream.Length-sgaStream.Position, "E01519D6-2DB7-4640-AF54-0A23319C56C3"u8);
         if(generatedFileHash == null || !fileHash.SequenceEqual(generatedFileHash))
@@ -354,7 +360,7 @@ internal class SgaV4Parser : ISgaParser
             BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 4)..(tocOffset + 8)], dataOffset);
             BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 8)..(tocOffset + 12)], f.CompressedSize);
             BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 12)..(tocOffset + 16)], f.Size);
-            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 16)..(tocOffset + 20)], 1);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 16)..(tocOffset + 20)], ParserUtils.ConvertToSgaTimestamp(f.Modified));
             BinaryPrimitives.WriteUInt16LittleEndian(toc[(tocOffset + 20)..(tocOffset + 22)], ParserUtils.WriteStorageType(f.StorageType));
 
             tocOffset += FILE_SIZE;
@@ -384,7 +390,7 @@ internal class SgaV4Parser : ISgaParser
         tocHash.GetHashAndReset(fileHeader[156..172]);                                      // TOC hash
         BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[172..176], tocSize);            // TOC size
         BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[176..180], tocSize + FILE_HEADER_SIZE); // Data Offset
-        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[180..184], 1);                  // Platform
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[180..184], X86_PLATFORM);       // Platform
 
         // Setup file hashing function
         using var fileHash = IncrementalHash.CreateHash(HashAlgorithmName.MD5);
@@ -404,32 +410,11 @@ internal class SgaV4Parser : ISgaParser
         // Write the actual content of the files.
         foreach(var file in fileList)
         {
-            WriteFileContents(file, sgaStream, fileHash, buffer);
+            ParserUtils.WriteFileContents(file, sgaStream, fileHash, buffer);
         }
         
         // Write the file hash
         sgaStream.Position = 12;
         sgaStream.Write(fileHash.GetHashAndReset());
-    }
-
-    /// <summary>
-    /// Writes the file contents to the archiveStream and the fileHash
-    /// </summary>
-    private static void WriteFileContents(SgaFile file, Stream archiveStream, IncrementalHash fileHash, byte[] buffer)
-    {
-        using Stream fileContents = file.GetResultStream();
-
-        long remaining = fileContents.Length;
-
-        while (remaining > 0)
-        {
-            int readSize = (int)Math.Min(buffer.Length, remaining);
-            int bytesRead = fileContents.Read(buffer, 0, readSize);
-
-            fileHash.AppendData(buffer.AsSpan(0, bytesRead));
-            archiveStream.Write(buffer.AsSpan(0, bytesRead));
-            
-            remaining -= bytesRead;
-        }
     }
 }

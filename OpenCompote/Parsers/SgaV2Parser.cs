@@ -437,7 +437,7 @@ internal class SgaV2Parser : ISgaParser
                 fileHash.AppendData(fileMetaData);
             }
 
-            WriteFileContents(file, sgaStream, fileHash, buffer);
+            ParserUtils.WriteFileContents(file, sgaStream, fileHash, buffer);
         }
         
         // Write the file hash
@@ -512,27 +512,6 @@ internal class SgaV2Parser : ISgaParser
 
         _metadataState = MetadataState.Present;
         return new V2FileMetadata(metaFileName, modifiedDate, crc);
-    }
-
-    /// <summary>
-    /// Writes the file contents to the archiveStream and the fileHash
-    /// </summary>
-    private static void WriteFileContents(SgaFile file, Stream archiveStream, IncrementalHash fileHash, byte[] buffer)
-    {
-        using Stream fileContents = file.GetResultStream();
-
-        long remaining = fileContents.Length;
-
-        while (remaining > 0)
-        {
-            int readSize = (int)Math.Min(buffer.Length, remaining);
-            int bytesRead = fileContents.Read(buffer, 0, readSize);
-
-            fileHash.AppendData(buffer.AsSpan(0, bytesRead));
-            archiveStream.Write(buffer.AsSpan(0, bytesRead));
-            
-            remaining -= bytesRead;
-        }
     }
 
     enum MetadataState
