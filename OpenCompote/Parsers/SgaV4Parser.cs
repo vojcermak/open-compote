@@ -12,10 +12,22 @@ internal class SgaV4Parser : ISgaParser
     private const int DRIVE_SIZE = 138;
     private const int FOLDER_SIZE = 12;
     private const int FILE_SIZE = 22;
+    private const int FILE_METADATA_SIZE = 260;
 
     // Available platform values:
     // Currently only platform 1, aka X86 little endian is supported.
     private const int X86_PLATFORM = 1;
+
+    /// <summary>
+    /// Specifies whether SGA file metadata are present in the archive.
+    /// </summary>
+    /// <remarks>
+    /// This value is determined during parsing and is consistent for the entire archive. During writing is behaves like this:
+    /// - <see cref="MetadataState.Present"/> - metadata blocks are written for all files
+    /// - <see cref="MetadataState.Missing"/> - no metadata blocks are written
+    /// - <c>null</c> → treated as <see cref="MetadataState.Present"/>
+    /// </remarks>
+    private MetadataState? _metadataState = null;
 
     public void Parse(SgaArchive archive, Stream sgaStream)
     {
@@ -225,13 +237,15 @@ internal class SgaV4Parser : ISgaParser
 
                     DateTimeOffset modifiedDate = DateTimeOffset.FromUnixTimeSeconds((long)fileRecord.Modified!);
 
+                    V4FileMetadata metadata = ReadFileMetadata(fileRecord, fileName, sgaStream);
+
                     SgaFile currentFile = new SgaFile(fileName,
                                                       fileRecord.StorageType,
                                                       fileRecord.RawDataOffset,
                                                       fileRecord.CompressedSize,
                                                       fileRecord.Size,
                                                       modifiedDate,
-                                                      null,
+                                                      metadata.CRC,
                                                       newDrive,
                                                       currentFolder);
                     if(currentFolder == null)
@@ -416,5 +430,44 @@ internal class SgaV4Parser : ISgaParser
         // Write the file hash
         sgaStream.Position = 12;
         sgaStream.Write(fileHash.GetHashAndReset());
+    }
+
+    /// <summary>
+    /// Retrieves file metadata for the specified file.
+    /// </summary>
+    private V4FileMetadata ReadFileMetadata(FileRecord file, string headerName, Stream sgaStream)
+    {   
+        // If whe know that archive does not contain any metadata return empty directly.
+        if(_metadataState == MetadataState.Missing)
+            return new V4FileMetadata();
+
+        long currentPosition = sgaStream.Position;
+        sgaStream.Position = file.RawDataOffset - FILE_METADATA_SIZE;
+
+        // Read file metadata into stack buffer.
+        Span<byte> buffer = stackalloc byte[FILE_METADATA_SIZE];
+        sgaStream.ReadExactly(buffer);
+
+        // Parser the file metadata into usable data.
+        string metaFileName = System.Text.Encoding.UTF8.GetString(buffer[..256]).TrimEnd('\0');
+        uint crc = BinaryPrimitives.ReadUInt32LittleEndian(buffer[256..260]);
+
+        sgaStream.Position = currentPosition;
+
+        // If _metadataState is not known test if the metadata are valid. if yes return metadata if not return empty.
+        if(_metadataState == null && metaFileName != headerName)
+        {
+            _metadataState = MetadataState.Missing;
+            return new V4FileMetadata();   
+        }
+
+        _metadataState = MetadataState.Present;
+        return new V4FileMetadata(metaFileName, crc);
+    }
+
+    enum MetadataState
+    {
+        Present,
+        Missing
     }
 }
