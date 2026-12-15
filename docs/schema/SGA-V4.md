@@ -131,3 +131,16 @@ Name list is an Array of ASCII null-terminated strings representing the names of
 
 ## Data Block
 The Data block remains the same between all SGA versions. For more info, see [Data block](index.md#data-block).
+
+### File Metadata
+File metadata is a block of information about a file directly **before** the file contents of a file. It is 260 bytes long and contains the name of the file and his crc.
+
+| Start | Stop | Size  | Type              | Name              |
+| ----- | ---- | ----- | ----------------- | ----------------- |
+| 0     | 255  | 256   | String (UTF-8)    | File name         |
+| 256   | 260  | 4     | UInt-32           | CRC               |
+
+1. File name - Name of the file. Same as the name from the Name list for this file. 
+3. CRC - CRC-32 hash, calculated from the uncompressed file contents.
+
+> From my research, the file metadata function similarly to [file metadata](./SGA-V2.md) in sga V2 for Dawn of war. So they are not required by the games it self, but, they can be used by mod tools, in this case to contain the CRC of the specific file. As you might noticed the Modified was moved in this version to the toc file definition and in V7 the crc was also moved to the toc file header and the entire metadata block has ben removed.
