@@ -362,7 +362,10 @@ internal class SgaV4Parser : ISgaParser
             tocOffset += FOLDER_SIZE;
         }
 
-        uint dataOffset = 0; // Set data offset counter to 0;
+        uint dataOffset = 0; // Set data offset counter to 0.
+        // If resulting archive will contain file metadata add the offset for the first file metadata
+        if(_metadataState != MetadataState.Missing)
+            dataOffset = FILE_METADATA_SIZE;
         
         // Write Files
         foreach (var f in fileList)
@@ -378,7 +381,12 @@ internal class SgaV4Parser : ISgaParser
             BinaryPrimitives.WriteUInt16LittleEndian(toc[(tocOffset + 20)..(tocOffset + 22)], ParserUtils.WriteStorageType(f.StorageType));
 
             tocOffset += FILE_SIZE;
-            dataOffset += f.CompressedSize;
+
+            // If new archive file will contain metadata add their size as well, else only add the file size.
+            if(_metadataState != MetadataState.Missing)
+                dataOffset += f.CompressedSize + FILE_METADATA_SIZE;
+            else
+                dataOffset += f.CompressedSize;
         }
 
         uint tocSize = (uint)nameBuffer.Length + nameOffset;
@@ -419,11 +427,22 @@ internal class SgaV4Parser : ISgaParser
         nameBuffer.CopyTo(sgaStream);
         fileHash.AppendData(nameBuffer.ToArray());
 
+        Span<byte> fileMetaData = stackalloc byte[FILE_METADATA_SIZE];
         byte[] buffer = GC.AllocateUninitializedArray<byte>(32 * 1024);
 
         // Write the actual content of the files.
         foreach(var file in fileList)
         {
+            // Do not write file metadata if they were not present in the original file.
+            if(_metadataState != MetadataState.Missing)
+            {   
+                System.Text.Encoding.UTF8.GetBytes(file.Name, fileMetaData[..256]);
+                BinaryPrimitives.WriteUInt32LittleEndian(fileMetaData[256..260], file.Crc ?? 0 );
+
+                sgaStream.Write(fileMetaData);
+                fileHash.AppendData(fileMetaData);
+            }
+
             ParserUtils.WriteFileContents(file, sgaStream, fileHash, buffer);
         }
         
