@@ -29,7 +29,7 @@
     - **1** - Intel X86 - Used in archives for PC games. The archive is formatted in Little-endian.
     - **2** - [Xenon32](https://en.wikipedia.org/wiki/Xenon_(processor)) - Used in archives for Xbox 360 games. The archive is formatted in Big-endian.
 
-> There is probably no sga v4 archive with platform set to anything different then 1, but SGA V3 for The Outfit which is a Xbox 360 game has platform set to 2 and archive.exe for company of Heroes 2 can pack Xenon32 archives.
+> There is probably no sga v4 archive with platform set to anything different then 1, but SGA V3 for The Outfit which is a Xbox 360 game has platform set to 2 and archive.exe for both Company of Heroes and Company of Heroes 2 can pack Xenon32 archives.
 
 > Open Compote only supports working with platform 1 Little-endian archives.
 
@@ -72,8 +72,8 @@ Offsets represent the count of bytes from the start of the TOC header. (Toc star
 | 134   | 135  | 2     | UInt-16           | Last file    |
 | 136   | 137  | 2     | UInt-16           | Root folder  |
 
-1. Alias - 64 characters long ASCII string representing the name of the drive.
-2. Name - 64 characters long ASCII string working as a name alias.
+1. Alias - 64 characters long UTF-8 encoded string working as a drive name alias.
+2. Name - 64 characters long UTF-8 encoded string representing the name of the drive.
 
 > I'm not sure what the difference is between the Name and Alias fields. Some archives have these values the same, some have different values.
 
