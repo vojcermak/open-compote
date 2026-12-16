@@ -304,7 +304,7 @@ internal class SgaV2Parser : ISgaParser
                 f.LastFile = (ushort)fileList.Count;
                 
             }
-            driveList.Add(new DriveRecord(drive.Name, drive.Alias, firstFolder, (ushort)folderList.Count, firstFile ,(ushort)fileList.Count, 0));
+            driveList.Add(new DriveRecord(drive.Alias, drive.Name, firstFolder, (ushort)folderList.Count, firstFile ,(ushort)fileList.Count, 0));
         }
         
         using var nameBuffer = new MemoryStream();
@@ -331,8 +331,8 @@ internal class SgaV2Parser : ISgaParser
         // Write drives
         foreach (var drive in driveList)
         {
-            System.Text.Encoding.UTF8.GetBytes(drive.DriveName, toc[tocOffset..(tocOffset + 64)]);
-            System.Text.Encoding.UTF8.GetBytes(drive.DriveAlias, toc[(tocOffset + 64)..(tocOffset + 128)]);
+            System.Text.Encoding.UTF8.GetBytes(drive.DriveAlias, toc[tocOffset..(tocOffset + 64)]);
+            System.Text.Encoding.UTF8.GetBytes(drive.DriveName, toc[(tocOffset + 64)..(tocOffset + 128)]);
             BinaryPrimitives.WriteUInt16LittleEndian(toc[(tocOffset + 128)..(tocOffset + 130)], drive.FirstFolder);
             BinaryPrimitives.WriteUInt16LittleEndian(toc[(tocOffset + 130)..(tocOffset + 132)], drive.LastFolder);
             BinaryPrimitives.WriteUInt16LittleEndian(toc[(tocOffset + 132)..(tocOffset + 134)], drive.FirstFile);
