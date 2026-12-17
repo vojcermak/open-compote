@@ -15,8 +15,13 @@ internal class SgaV4Parser : ISgaParser
     private const int FILE_METADATA_SIZE = 260;
 
     // Available platform values:
-    // Currently only platform 1, aka X86 little endian is supported.
-    private const int X86_PLATFORM = 1;
+    // Currently only platform 1, aka Intel32 little endian is supported.
+    private const int I32_PLATFORM = 1;
+    
+    // Platform 2, aka Xenon32 big endian is not supported.
+    // The value it self is stored as big endian so i need to check it as inverted value.
+    // Currently only used to show different exception.
+    private const int X32_PLATFORM = 0x02000000;
 
     /// <summary>
     /// Specifies whether SGA file metadata are present in the archive.
@@ -49,8 +54,10 @@ internal class SgaV4Parser : ISgaParser
         uint dataOffset = BinaryPrimitives.ReadUInt32LittleEndian(fileHeader[176..180]);
         uint platform = BinaryPrimitives.ReadUInt32LittleEndian(fileHeader[180..184]);
 
-        if(platform != X86_PLATFORM)
-            throw new InvalidDataException($"Invalid or unsupported SGA platform value '{platform}'.");
+        if(platform == X32_PLATFORM)
+            throw new NotImplementedException("Archives targeting Xenon-32(X32) platform are not supported.");
+        if(platform != I32_PLATFORM)
+            throw new InvalidDataException($"Invalid SGA platform value '{platform}'.");
 
         byte[]? generatedFileHash = ParserUtils.HashMD5(sgaStream, sgaStream.Length-sgaStream.Position, "E01519D6-2DB7-4640-AF54-0A23319C56C3"u8);
         if(generatedFileHash == null || !fileHash.SequenceEqual(generatedFileHash))
@@ -412,7 +419,7 @@ internal class SgaV4Parser : ISgaParser
         tocHash.GetHashAndReset(fileHeader[156..172]);                                      // TOC hash
         BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[172..176], tocSize);            // TOC size
         BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[176..180], tocSize + FILE_HEADER_SIZE); // Data Offset
-        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[180..184], X86_PLATFORM);       // Platform
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[180..184], I32_PLATFORM);       // Platform
 
         // Setup file hashing function
         using var fileHash = IncrementalHash.CreateHash(HashAlgorithmName.MD5);

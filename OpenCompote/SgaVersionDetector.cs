@@ -34,24 +34,40 @@ internal static class SgaVersionDetector
                 throw new InvalidDataException("File is not a valid SGA Archive. (invalid magic byte)");
             
 
-            // Parser SGA version
+            // Read the sga version from the file
             Span<byte> versionBuffer = stackalloc byte[4];
             stream.ReadExactly(versionBuffer);
 
-            int version = BinaryPrimitives.ReadInt32LittleEndian(versionBuffer);
+            // Test if the version is valid version using little endian encoding.
+            uint versionLittleEndian = BinaryPrimitives.ReadUInt32LittleEndian(versionBuffer);
+            SgaVersion? version = TryGetVersion(versionLittleEndian);
+            if(version != null)
+                return (SgaVersion)version;
+            
+            // Test if the version is valid version using big endian encoding.
+            uint versionBigEndian = BinaryPrimitives.ReadUInt32BigEndian(versionBuffer);
+            version = TryGetVersion(versionBigEndian);
+            if(version != null)
+                return (SgaVersion)version;
 
-            return version switch
-            {
-                2 => SgaVersion.V2,
-                4 => SgaVersion.V4,
-                5 => SgaVersion.V5,
-                7 => SgaVersion.V7,
-                _ => throw new InvalidDataException($"SGA version '{version}' is not supported or is invalid.")
-            };
+            throw new InvalidDataException($"SGA version '{versionLittleEndian}' is not supported or is invalid.");
         }
         finally
         {
             stream.Position = originalPosition;
         }
+    }
+
+    // Parse the read value into the valid options of SgaVersion enum. 
+    private static SgaVersion? TryGetVersion(uint version)
+    {
+        return version switch
+        {
+            2 => SgaVersion.V2,
+            4 => SgaVersion.V4,
+            5 => SgaVersion.V5,
+            7 => SgaVersion.V7,
+            _ => null
+        };
     }
 }
