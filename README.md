@@ -13,7 +13,7 @@ A modern C# library for working with Relic Entertainment's `.sga` archive format
 
 > [!NOTE]
 > **Current Status:**
-> **Beta-stage development**. Only SGA V2 is implemented and the package is available on [NuGet](https://www.nuget.org/packages/OpenCompote.SGA). If you want support for additional versions early, you can contribute with issues, feature requests, or pull requests. Community contributions are welcome.
+> **Beta-stage development**. Only SGA V2 and V4 are implemented. The library is available on [NuGet](https://www.nuget.org/packages/OpenCompote.SGA). If you want support for additional versions early, you can contribute with issues, feature requests, or pull requests. Community contributions are welcome.
 
 ## Quick start
 > [!NOTE] For more detailed examples, API reference, and schema specifications, visit our [documentation page](https://vojcermak.github.io/open-compote/).
@@ -60,7 +60,7 @@ If you need more granular manipulation of the archive, you can use the main API.
 |---------|-------|--------|---|
 | **V2**  | Impossible Creatures,<br> Warhammer 40,000: Dawn of War | ![](https://raw.githubusercontent.com/vojcermak/open-compote/refs/heads/main/docs/images/check-circle.svg) Supported | [SGA-V2.md](https://vojcermak.github.io/open-compote/schema/SGA-V2.html) |
 | **V3**  | The Outfit                                       | ![](https://raw.githubusercontent.com/vojcermak/open-compote/refs/heads/main/docs/images/close-circle.svg) Planned | |
-| **V4**  | Company of Heroes 1                              | ![](https://raw.githubusercontent.com/vojcermak/open-compote/refs/heads/main/docs/images/close-circle.svg) Planned | [SGA-V4.md](https://vojcermak.github.io/open-compote/schema/SGA-V4.html) |
+| **V4**  | Company of Heroes 1                              | ![](https://raw.githubusercontent.com/vojcermak/open-compote/refs/heads/main/docs/images/check-circle.svg) Supported | [SGA-V4.md](https://vojcermak.github.io/open-compote/schema/SGA-V4.html) |
 | **V5**  | Warhammer 40,000: Dawn of War 2                  | ![](https://raw.githubusercontent.com/vojcermak/open-compote/refs/heads/main/docs/images/close-circle.svg) Planned | [SGA-V5.md](https://vojcermak.github.io/open-compote/schema/SGA-V5.html) |
 | **V6**  | Can be created using Company of Heroes 2 archive.exe.| ![](https://raw.githubusercontent.com/vojcermak/open-compote/refs/heads/main/docs/images/close-circle.svg) Planned
 | **V7**  | Company of Heroes 2                              | ![](https://raw.githubusercontent.com/vojcermak/open-compote/refs/heads/main/docs/images/close-circle.svg) Planned | [SGA-V7.md](https://vojcermak.github.io/open-compote/schema/SGA-V7.html) |

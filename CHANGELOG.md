@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.4.0] - 2026-12-18
+
+### Added
+- Added full support for working with **SGA V4** archives.
+- Updated the Version detector to correctly detect archive version for both Little and Big endian encoded archives.
+
+### Changed
+- Updated `SGA-V4` schema to be more detailed and accurate.
+- Added filemetadata information to the `SGA-V4` schema.
+- Updated version detector tests to also contain test for little-endian encoded archives.
+
+### Fixed
+- Fixed an issue with `SGA-V2` parser where drive Name and Alias were switched.
+
 ## [0.3.0] - 2026-11-22
 
 ### Added

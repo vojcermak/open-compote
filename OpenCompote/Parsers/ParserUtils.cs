@@ -28,7 +28,7 @@ internal static class ParserUtils
         sgaFile.Write(bytes);
     }
 
-        public static byte[] HashMD5(Stream fileStream, long dataLength, ReadOnlySpan<byte> initialValue)
+    public static byte[] HashMD5(Stream fileStream, long dataLength, ReadOnlySpan<byte> initialValue)
     {
         long originalPosition = fileStream.Position;
 
@@ -64,5 +64,50 @@ internal static class ParserUtils
                 $"Modification time '{value}' cannot be represented in SGA (UInt32 Unix timestamp).");
 
         return (uint)seconds;
+    }
+
+    // This function is used should be used for reading StorageType in all sga version except
+    // for version 2 where the storage type is encoded differently
+    public static StorageType ParseStorageType(ushort storageType)
+    {
+        return storageType switch
+        {
+            0 => StorageType.Uncompress,
+            256 => StorageType.StreamCompress,
+            512 => StorageType.BufferCompress,
+            _ => throw new InvalidDataException("File Storage flag invalid."),
+        };
+    }
+
+    public static ushort WriteStorageType(StorageType storageType)
+    {
+        return storageType switch
+        {
+            StorageType.Uncompress => 0,
+            StorageType.StreamCompress => 256,
+            StorageType.BufferCompress => 512,
+            _ => throw new InvalidDataException("File storage flag invalid.")
+        };
+    }
+
+    /// <summary>
+    /// Writes the file contents to the archiveStream and the fileHash
+    /// </summary>
+    public static void WriteFileContents(SgaFile file, Stream archiveStream, IncrementalHash fileHash, byte[] buffer)
+    {
+        using Stream fileContents = file.GetResultStream();
+
+        long remaining = fileContents.Length;
+
+        while (remaining > 0)
+        {
+            int readSize = (int)Math.Min(buffer.Length, remaining);
+            int bytesRead = fileContents.Read(buffer, 0, readSize);
+
+            fileHash.AppendData(buffer.AsSpan(0, bytesRead));
+            archiveStream.Write(buffer.AsSpan(0, bytesRead));
+            
+            remaining -= bytesRead;
+        }
     }
 }

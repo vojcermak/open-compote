@@ -2,7 +2,7 @@
 
 This guide covers opening an SGA archive, browsing its entries, finding entries by path, and reading file contents.
 
-> **Supported versions:** SGA V2 is currently implemented. See the [schema documentation](../schema/index.md) for format details.
+> **Supported versions:** SGA V2 and V4 are currently implemented. See the [schema documentation](../schema/index.md) for format details.
 
 ## Open an archive
 

@@ -10,8 +10,6 @@ using OpenCompote.SGA;
 - remove specific file/folder/drive
 */
 
-SgaArchiveFile.CreateFromDirectory("./source", "destination.sga", SgaVersion.V2, StorageType.StreamCompress);
-
 if (args.Length == 0)
 {
     Console.WriteLine("Usage: dotnet run -- <path-to-sga-file> [extract-folder]");
@@ -55,7 +53,7 @@ using (SgaArchive archive = SgaArchiveFile.Open(sgaPath, SgaMode.Read))
 
             if (entry is SgaFile file)
             {
-                Console.WriteLine(new string(' ', item.Item2 *2) + $"    File: {file.Name} - Size: {file.Size} - Modified: {file.Modified?.ToLocalTime()} - CRC: {file.Crc:X8}");
+                Console.WriteLine(new string(' ', item.Item2 *2) + $"    File: {file.Name} - Type: {file.StorageType} - Size: {file.Size} - Modified: {file.Modified?.ToLocalTime()} - CRC: {file.Crc:X8}");
                 // if dump folder is specified export all files to there.
             }
             else if (entry is SgaFolder folder)

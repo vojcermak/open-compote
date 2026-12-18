@@ -36,6 +36,8 @@ It is always at the beginning of the file. It starts with the ASCII string "_ARC
 The table of contents always contains metadata about files and folders in the archive, like their names, structure and sizes. It is usually positioned directly after the archive header, but in some versions(v5.0) of SGA format can also be positioned at the end of the file.
 
 ### Data block
-The data block contains the actual content of archived files. In most cases, the files are compressed using ZLIB compression, but SGA also supports storing uncompressed files. All file contents are put after each other without any spacing or metadata(Except for SGA V2 which stores additional metadata in the Data block for each file.). Position, size and compression type are stored in file metadata in TOC.
+The data block contains the content of the archived files. Contents of each file is stored one after another, in some versions there is an optional metadata block containing more information about the file before each file content. Each entry is either raw or ZLIB-compressed according to its Storage type defined in TOC.
 
-Beginning of the data block does not need to be aligned with the start of the first file content.
+The archive header's Data offset field is the absolute file position at which the data block begins. The Data offset stored in each TOC file definition is relative to that position and points to the beginning of the file content.
+
+In SGA versions 2 and 4, there is an optional metadata block located immediately before each file content. The Data offset of the file always points to the start of the actual content, not to the start of the metadata. The metadata are located directly before the file content. The metadata block contains some additional information about the file, like its Name, CRC or Modification date. These fields are different between each archive version.

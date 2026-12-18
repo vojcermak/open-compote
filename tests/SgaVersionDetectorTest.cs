@@ -1,6 +1,4 @@
-using System.IO;
-using OpenCompote;
-using OpenCompote.SGA;
+using Microsoft.VisualStudio.TestPlatform.CommunicationUtilities;
 using Xunit;
 
 namespace OpenCompote.SGA.Tests;
@@ -10,33 +8,52 @@ namespace OpenCompote.SGA.Tests;
 /// </summary>
 public class SgaVersionDetectorTest
 {
-    [Fact] // Valid SGA version detection test
-    public void Detect_ReturnsV2_ForValidSgaArchive()
+    public static TheoryData<byte[], SgaVersion> ValidHeaders => new()
     {
-        using FileStream stream = File.Open("../../../Parsers/testFiles/Ok/empty.sga", FileMode.Open, FileAccess.Read, FileShare.Read);
+        {[.. "_ARCHIVE"u8, 0, 0, 0, 2], SgaVersion.V2}, // SGA V2
+        {[.. "_ARCHIVE"u8, 0, 0, 0, 4], SgaVersion.V4}, // SGA V4 - Little endian (I32)
+        {[.. "_ARCHIVE"u8, 4, 0, 0, 0], SgaVersion.V4}, // SGA V4 - Big endian (X32)
+        {[.. "_ARCHIVE"u8, 0, 0, 0, 5], SgaVersion.V5}, // SGA V5 - Little endian (I32)
+        {[.. "_ARCHIVE"u8, 5, 0, 0, 0], SgaVersion.V5}, // SGA V5 - Big endian (X32)
+        {[.. "_ARCHIVE"u8, 0, 0, 0, 7], SgaVersion.V7}, // SGA V7 - Little endian (I32)
+        {[.. "_ARCHIVE"u8, 7, 0, 0, 0], SgaVersion.V7}  // SGA V7 - Big endian (X32)
+    };
 
-        SgaVersion version = SgaVersionDetector.Detect(stream);
-
-        Assert.Equal(SgaVersion.V2, version);
+    [Theory]
+    [MemberData(nameof(ValidHeaders))]
+    public void Detect_ReturnsCorrectValue_ForValidInput(byte[] headerBuffer, SgaVersion expectedVersion)
+    {
+        MemoryStream testStream = new MemoryStream(headerBuffer);
+        Assert.Equal(expectedVersion, SgaVersionDetector.Detect(testStream));
     }
 
-    [Fact] // Magic word is invalid. (Opened file is not sga file.)
-    public void Detect_ThrowsInvalidDataException_ForInvalidMagic()
+    [Fact]
+    public void Detect_ThrowsException_ForInvalidStream()
     {
-        using FileStream stream = File.Open("../../../Parsers/testFiles/Nok/header-magic.sga", FileMode.Open, FileAccess.Read, FileShare.Read);
+        Stream unreadableStream = new MockStream(new MemoryStream(), false);
+        Stream unseekableStream = new MockStream(new MemoryStream(), true, false);
 
-        var exception = Assert.Throws<InvalidDataException>(() => SgaVersionDetector.Detect(stream));
-
-        Assert.Equal("File is not a valid SGA Archive. (invalid magic byte)", exception.Message);
+        Assert.Throws<ArgumentException>(()=>SgaVersionDetector.Detect(unreadableStream));
+        Assert.Throws<ArgumentException>(()=>SgaVersionDetector.Detect(unseekableStream));
+        Assert.Throws<ArgumentNullException>(()=>SgaVersionDetector.Detect(null));
     }
 
-    [Fact] // Version is incorrect (Sga version attribute is set to value that does not corresponds to any existing sga version.)
-    public void Detect_ThrowsInvalidDataException_ForMalformedVersion()
+    public static TheoryData<byte[], Type, string> InvalidHeaders => new()
     {
-        using FileStream stream = File.Open("../../../Parsers/testFiles/Nok/header-version-malformed.sga", FileMode.Open, FileAccess.Read, FileShare.Read);
+        {[], typeof(EndOfStreamException), "Unable to read beyond the end of the stream."},                           // Steam is empty
+        {[.."_invalid"u8], typeof(InvalidDataException), "File is not a valid SGA Archive. (invalid magic byte)"},    // Magic is invalid
+        {[.."_ARCHIV"u8], typeof(EndOfStreamException), "Unable to read beyond the end of the stream."},              // Magic is too short
+        {[.."_ARCHIVE"u8, 45, 20, 21, 17], typeof(InvalidDataException), "SGA version '286594093' is not supported or is invalid."} , // Version is invalid 
+        {[.."_ARCHIVE"u8, 45, 20, 21], typeof(EndOfStreamException), "Unable to read beyond the end of the stream."}, // Version is too short
+    };
 
-        var exception = Assert.Throws<InvalidDataException>(() => SgaVersionDetector.Detect(stream));
+    [Theory]
+    [MemberData(nameof(InvalidHeaders))]
+    public void Detect_ThrowException_ForInvalidInput(byte[] headerBuffer, Type exception, string exceptionMessage)
+    {
+        MemoryStream testStream = new MemoryStream(headerBuffer);
+        Exception resultException = Assert.Throws(exception, () => SgaVersionDetector.Detect(testStream));
+        Assert.Equal(exceptionMessage, resultException.Message);
 
-        Assert.Equal("SGA version '165' is not supported or is invalid.", exception.Message);
     }
 }

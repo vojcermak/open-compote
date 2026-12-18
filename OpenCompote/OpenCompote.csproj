@@ -8,7 +8,7 @@
     <NoWarn>$(NoWarn);1591</NoWarn> 
 
     <PackageId>OpenCompote.SGA</PackageId>
-    <Version>0.3.0</Version>
+    <Version>0.4.0</Version>
     <description>OpenCompote.SGA is a C# library for working with Relics .sga archive files.</description>
     <Authors>vojcermak</Authors>
     <Product>OpenCompote.SGA</Product>
@@ -18,7 +18,7 @@
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageReleaseNotes>(Package release notes are in CHANGELOG.md)</PackageReleaseNotes>
-    <PackageTags>sga;relic-sga;relic-entertainment;essence-engine;dawn-of-war;library;archive;modding</PackageTags>
+    <PackageTags>sga;relic-sga;relic-entertainment;essence-engine;dawn-of-war;company-of-heroes;library;archive;modding</PackageTags>
   </PropertyGroup>
 
   <ItemGroup Condition="'$(Configuration)' == 'Debug'">
@@ -30,7 +30,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="System.IO.Hashing" Version="10.0.9" />
+    <PackageReference Include="System.IO.Hashing" Version="10.0.16" />
   </ItemGroup>
 
   <Target Name="InjectPackageReleaseNotesFromFile" BeforeTargets="GenerateNuspec" Condition="Exists('../CHANGELOG.md')">
