@@ -2,7 +2,7 @@
 
 This guide shows how to create a new archive and how to replace a file in an existing archive.
 
-> **Supported versions:** SGA V2 is currently implemented for reading and writing. Other values in `SgaVersion` are not yet supported.
+> **Supported versions:** SGA V2 and V4 are currently implemented for reading and writing. Other values in `SgaVersion` are not yet supported.
 
 ## Create an archive
 
