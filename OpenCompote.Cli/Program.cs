@@ -24,7 +24,7 @@ if(args.Length >= 2)
 
 
 // Console.WriteLine("Writing {0}", sgaPath);
-// using (SgaArchive archive = SgaArchiveFile.Create(sgaPath, SgaVersion.V2, true))
+// using (SgaArchive archive = SgaArchiveFile.Create(sgaPath, SgaVersion.V5, true))
 // {
 //     if(outDest != null)
 //         archive.ImportDriveFromDirectory(outDest, StorageType.StreamCompress);

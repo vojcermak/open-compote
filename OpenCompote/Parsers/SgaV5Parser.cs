@@ -422,8 +422,11 @@ public class SgaV5Parser : ISgaParser
         System.Text.Encoding.Unicode.GetBytes(archive.ArchiveName, fileHeader[28..156]);    // Archive name
         tocHash.GetHashAndReset(fileHeader[156..172]);                                      // TOC hash
         BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[172..176], tocSize);            // TOC size
-        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[176..180], tocSize + FILE_HEADER_SIZE); // Data Offset
-        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[180..184], I32_PLATFORM);       // Platform
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[176..180], FILE_HEADER_SIZE);   // Data Offset
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[180..184], dataOffset - (FILE_METADATA_SIZE - FILE_HEADER_SIZE));  // TOC Offset
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[184..188], I32_PLATFORM);       // Platform
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[188..192], 0);                  // Unknown 0
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[192..196], 0);                  // Changed date. Only temporary value
 
         // Setup file hashing function
         using var fileHash = IncrementalHash.CreateHash(HashAlgorithmName.MD5);
@@ -431,12 +434,6 @@ public class SgaV5Parser : ISgaParser
 
         // Write the file header to the fileStream:
         sgaStream.Write(fileHeader);
-
-        // Write the TOC to both the hash function and the output stream
-        sgaStream.Write(toc);
-        fileHash.AppendData(toc);
-        nameBuffer.CopyTo(sgaStream);
-        fileHash.AppendData(nameBuffer.ToArray());
 
         Span<byte> fileMetaData = stackalloc byte[FILE_METADATA_SIZE];
         byte[] buffer = GC.AllocateUninitializedArray<byte>(32 * 1024);
@@ -456,6 +453,12 @@ public class SgaV5Parser : ISgaParser
 
             ParserUtils.WriteFileContents(file, sgaStream, fileHash, buffer);
         }
+
+        // Write the TOC to both the hash function and the output stream
+        sgaStream.Write(toc);
+        fileHash.AppendData(toc);
+        nameBuffer.CopyTo(sgaStream);
+        fileHash.AppendData(nameBuffer.ToArray());
         
         // Write the file hash
         sgaStream.Position = 12;
