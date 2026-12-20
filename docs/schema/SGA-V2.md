@@ -73,7 +73,7 @@ Offsets represent the count of bytes from the start of the TOC header. (Toc star
 6. Last file - Exclusive index into the file definition list to the last file in the drive.
 7. Root folder - Index into the folder definition list for this drive root folder.
 
->  File and folder definitions are indexed from 0. The root folder is generally the first folder in the folder list. The last file/folder index is the index of the first object that is not present in the folder. If the first and last indexes have the same value, that means the driver or folder does not contain any folders/files.
+>  File and folder definitions are indexed from 0. The root folder is generally the first folder in the folder list. The last file/folder index is the index of the first object that is not present in the folder. If the first and last indexes have the same value, that means the drive or folder does not contain any folders/files.
 
 ### Folders definition
 

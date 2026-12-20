@@ -64,8 +64,8 @@ Offsets represent the count of bytes from the start of the TOC header. (Toc star
 
 | Start | Stop | Size  | Type              | Name         |
 | ----- | ---- | ----- | ----------------- | ------------ |
-| 0     | 63   | 64    | String            | Alias        |
-| 64    | 127  | 64    | String            | Name         |
+| 0     | 63   | 64    | String (UTF-8)    | Alias        |
+| 64    | 127  | 64    | String (UTF-8)    | Name         |
 | 128   | 129  | 2     | UInt-16           | First folder |
 | 130   | 131  | 2     | UInt-16           | Last folder  |
 | 132   | 133  | 2     | UInt-16           | First file   |
@@ -83,7 +83,7 @@ Offsets represent the count of bytes from the start of the TOC header. (Toc star
 6. Last file - Index into the file definition list to the last file in the drive.
 7. Root folder - Index into the folder definition of this drive root folder.
 
->  File and folder definitions are indexed from 0. The root folder is generally the first folder in the folder list. The last file/folder index is the index of the first object that is not present in the folder. If the first and last indexes have the same value, that means the driver or folder does not contain any folders/files.
+>  File and folder definitions are indexed from 0. The root folder is generally the first folder in the folder list. The last file/folder index is the index of the first object that is not present in the folder. If the first and last indexes have the same value, that means the drive or folder does not contain any folders/files.
 
 ### Folders definition
 
