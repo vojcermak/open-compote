@@ -16,6 +16,7 @@ public class SgaArchive: IDisposable
     private readonly ISgaParser _parser;
     private readonly SgaMode _mode;
     internal string _archiveName;
+    internal DateTimeOffset? _lastModified = null;
     internal readonly Stream _archiveStream;
     internal readonly TimeProvider _timeProvider;
 
@@ -75,6 +76,14 @@ public class SgaArchive: IDisposable
         get {
             ThrowIfDisposed();
             return _driveCollection;
+        }
+    }
+
+    public DateTimeOffset? LastModified
+    {
+        get{
+           ThrowIfDisposed();
+           return _lastModified; 
         }
     }
 

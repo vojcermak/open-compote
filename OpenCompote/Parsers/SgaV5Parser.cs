@@ -55,7 +55,7 @@ public class SgaV5Parser : ISgaParser
         uint tocOffset = BinaryPrimitives.ReadUInt32LittleEndian(fileHeader[180..184]);
         uint platform = BinaryPrimitives.ReadUInt32LittleEndian(fileHeader[184..188]);
         BinaryPrimitives.ReadUInt32LittleEndian(fileHeader[188..192]);
-        uint lastModified = BinaryPrimitives.ReadUInt32LittleEndian(fileHeader[192..196]);
+        archive._lastModified = DateTimeOffset.FromUnixTimeSeconds(BinaryPrimitives.ReadUInt32LittleEndian(fileHeader[192..196]));
 
         if(platform == X32_PLATFORM)
             throw new NotImplementedException("Archives targeting Xenon-32(X32) platform are not supported.");
@@ -424,14 +424,14 @@ public class SgaV5Parser : ISgaParser
 
         // File hash is skipped, because it does not exist yet.
 
-        System.Text.Encoding.Unicode.GetBytes(archive.ArchiveName, fileHeader[28..156]);    // Archive name
-        tocHash.GetHashAndReset(fileHeader[156..172]);                                      // TOC hash
-        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[172..176], tocSize);            // TOC size
-        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[176..180], FILE_HEADER_SIZE);   // Data Offset
+        System.Text.Encoding.Unicode.GetBytes(archive.ArchiveName, fileHeader[28..156]);                                       // Archive name
+        tocHash.GetHashAndReset(fileHeader[156..172]);                                                                         // TOC hash
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[172..176], tocSize);                                               // TOC size
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[176..180], FILE_HEADER_SIZE);                                      // Data Offset
         BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[180..184], dataOffset - (FILE_METADATA_SIZE - FILE_HEADER_SIZE));  // TOC Offset
-        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[184..188], I32_PLATFORM);       // Platform
-        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[188..192], 0);                  // Unknown 0
-        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[192..196], 0);                  // Changed date. Only temporary value
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[184..188], I32_PLATFORM);                                          // Platform
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[188..192], 0);                                                     // Unknown 0
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[192..196], ParserUtils.ConvertToSgaTimestamp(DateTimeOffset.Now)); // Last modified
 
         // Setup file hashing function
         using var fileHash = IncrementalHash.CreateHash(HashAlgorithmName.MD5);
