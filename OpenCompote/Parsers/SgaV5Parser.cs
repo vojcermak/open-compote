@@ -62,6 +62,14 @@ public class SgaV5Parser : ISgaParser
         if(platform != I32_PLATFORM)
             throw new InvalidDataException($"Invalid SGA platform value '{platform}'.");
 
+        if(dataOffset != FILE_HEADER_SIZE)
+            throw new InvalidDataException("Data offset invalid.");
+
+        // TOC offset is invalid when the offset points before the data offset or
+        // when the offset or some kind of the toc is outside of the file stream.
+        if(tocOffset < dataOffset || tocOffset + tocSize > sgaStream.Length)
+            throw new InvalidDataException("TOC offset invalid.");
+
         byte[]? generatedFileHash = ParserUtils.HashMD5(sgaStream, sgaStream.Length-sgaStream.Position, "E01519D6-2DB7-4640-AF54-0A23319C56C3"u8);
         if(generatedFileHash == null || !fileHash.SequenceEqual(generatedFileHash))
             throw new InvalidDataException("File hash invalid.");
@@ -82,9 +90,6 @@ public class SgaV5Parser : ISgaParser
         // Validate TOC hash
         if(byteCount != 16 || !tocHash.SequenceEqual(calculatedHash))
             throw new InvalidDataException("Toc hash invalid.");
-        
-        if(dataOffset != FILE_HEADER_SIZE)
-            throw new InvalidDataException("Data offset invalid.");
 
         // Read TOC header
         uint driveOffset = BinaryPrimitives.ReadUInt32LittleEndian(toc[..4]);
