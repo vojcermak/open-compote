@@ -10,7 +10,7 @@ Install the package from [NuGet](https://www.nuget.org/packages/OpenCompote.SGA)
 dotnet add package OpenCompote.SGA
 ```
 
-> **Supported versions:** SGA V2 and V4 are currently implemented. Other values in `SgaVersion` are not yet supported for reading or writing.
+> **Supported versions:** SGA V2 V4 and V5 are currently implemented. Other values in `SgaVersion` are not yet supported for reading or writing.
 
 ## Open an archive and read a file
 

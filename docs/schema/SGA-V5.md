@@ -13,22 +13,24 @@
 | 172   | 175  | 4     | UInt-32           | TOC size     |
 | 176   | 179  | 4     | UInt-32           | Data offset  |
 | 180   | 183  | 4     | UInt-32           | TOC offset   |
-| 184   | 187  | 4     | UInt-32           | Unknown1     |
-| 188   | 191  | 4     | UInt-32           | Unknown2     |
-| 192   | 195  | 4     | raw               | Unknown3     |
+| 184   | 187  | 4     | UInt-32           | Platform     |
+| 188   | 191  | 4     | UInt-32           | Unknown      |
+| 192   | 195  | 4     | 32-bit Unix time  | Last modified|
 
 1. Magic word - Used to identify a file as an SGA archive. Always contains an ASCII string with the value "ARCHIVE_".
-2. Version Major - Used to identify the exact version of sga archive. For SGA V4, it should always be 5. 
-3. Version Minor - Sometimes called platform. Indemnify the patch version of the SGA archive.
+2. Version Major - Used to identify the exact version of sga archive. For SGA V5, it should always be 5. 
+3. Version Minor - Sometimes called product. Identify the patch version of the SGA archive.
 3. File hash - Used for [error correction](./Error-Correction.md).
 4. Archive name - UTF-16-LE string with the name of the archive. This name does not need to be the same as the name of the file itself.
 5. TOC hash - Used for [error correction](./Error-Correction.md).
 6. TOC size - Table of contents size in bytes. 
 7. Data offset - The starting position of the data block.
 8. TOC offset - The starting position of the table of contents.
-9. Unknown1 - Unknown value, but is always 1.
+9. Platform - Defines the platform for which an archive was packed for. There are 2 possible options:
+    - **1** - Intel X86 - Used in archives for PC games. The archive is formatted in Little-endian.
+    - **2** - [Xenon32](https://en.wikipedia.org/wiki/Xenon_(processor)) - Used in archives for Xbox 360 games. The archive is formatted in Big-endian.
 10. Unknown2 - Unknown value, but is always 0.
-11. Unknown3 - Unknown value, Seems to be only random padding on the end of the archive header.
+11. Last modified - 32-bit Unix timestamp containing the date and time when the archive was last changed.
 
 ## Table of Contents (TOC)
 The table of contents is located **at the end of the archive after the data block**. TOC is divided into 5 parts: TOC header, Drive definition list, Folder definition list, File definition list and name list. 
@@ -61,16 +63,16 @@ Offsets represent the count of bytes from the start of the TOC header. (Toc star
 
 | Start | Stop | Size  | Type              | Name         |
 | ----- | ---- | ----- | ----------------- | ------------ |
-| 0     | 63   | 64    | String            | Alias        |
-| 64    | 127  | 64    | String            | Name         |
+| 0     | 63   | 64    | String (UTF-8)    | Alias        |
+| 64    | 127  | 64    | String (UTF-8)    | Name         |
 | 128   | 129  | 2     | UInt-16           | First folder |
 | 130   | 131  | 2     | UInt-16           | Last folder  |
 | 132   | 133  | 2     | UInt-16           | First file   |
 | 134   | 135  | 2     | UInt-16           | Last file    |
 | 136   | 137  | 2     | UInt-16           | Root folder  |
 
-1. Alias - 64 characters long ASCII string representing the name of the drive.
-2. Name - 64 characters long ASCII string working as a name alias.
+1. Alias - 64 characters long UTF-8 encoded string working as a name alias. 
+2. Name - 64 characters long UTF-8 encoded string representing the name of the drive.
 
 > I'm not sure what the difference is between the Name and Alias fields. Some archives have these values the same, some have different values. 
 
@@ -80,7 +82,7 @@ Offsets represent the count of bytes from the start of the TOC header. (Toc star
 6. Last file - Index into the file definition list to the last file in the drive.
 7. Root folder - Index into the folder definition of this drive root folder. 
 
->  File and folder definitions are indexed from 0. The root folder is generally the first folder in the folder list. The last file/folder index is the index of the first object that is not present in the folder. If the first and last indexes have the same value, that means the driver or folder does not contain any folders/files.
+>  File and folder definitions are indexed from 0. The root folder is generally the first folder in the folder list. The last file/folder index is the index of the first object that is not present in the folder. If the first and last indexes have the same value, that means the drive or folder does not contain any folders/files.
 
 ### Folders definition
 
@@ -107,26 +109,37 @@ Offsets represent the count of bytes from the start of the TOC header. (Toc star
 | 8     | 11   | 4     | UInt-32           | Compressed Size   |
 | 12    | 15   | 4     | UInt-32           | Decompressed Size |
 | 16    | 19   | 4     | 32-bit Unix time  | Modified          |
-| 20    | 20   | 1     | UInt-8            | Unused            |
-| 21    | 21   | 1     | UInt-8            | Storage type      |
+| 20    | 21   | 2     | UInt-16           | Storage type      |
 
 1. Name offset - Byte offset to the beginning of the name of this folder in the name list. 
 3. Data Offset - Relative byte offset to the beginning of the buffer containing the file data in the data block.
 4. Compressed Size - Size of the compressed data in the data block. (bytes)
 5. Decompressed Size - Size of the decompressed file. (bytes)
-6. Modified - Linux timestamp when the file was changed.
-7. Unused - unused in this version of the SGA archive.
+6. Modified - 32-bit Unix timestamp of the time when the file was last changed.
 8. Storage type - type of compression used. 
 
 #### Storage type:
 The storage type flag determines whether the file is compressed and, if so, which compression type was used. It can be one of three values:
 
 - 0 - Uncompress
-- 1 - Stream compress
-- 2 - Buffer compress
+- 256 - Stream compress
+- 512 - Buffer compress
 
 ### Name list
 Name list is an Array of ASCII null-terminated strings representing the names of all files and folders in the archive.
 
 ## Data Block
 The Data block remains the same between all SGA versions. For more info, see [Data block](index.md#data-block).
+
+### File Metadata
+File metadata is a block of information about a file directly **before** the file contents of a file. It is 260 bytes long and contains the name of the file and his crc.
+
+| Start | Stop | Size  | Type              | Name              |
+| ----- | ---- | ----- | ----------------- | ----------------- |
+| 0     | 255  | 256   | String (UTF-8)    | File name         |
+| 256   | 260  | 4     | UInt-32           | CRC               |
+
+1. File name - Name of the file. Same as the name from the Name list for this file. 
+3. CRC - CRC-32 hash, calculated from the uncompressed file contents.
+
+> From my research, the file metadata function similarly to [file metadata](./SGA-V2.md) in sga V2 for Dawn of war. So they are not required by the games it self, but, they can be used by mod tools, in this case to contain the CRC of the specific file.

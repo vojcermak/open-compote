@@ -24,7 +24,7 @@ if(args.Length >= 2)
 
 
 // Console.WriteLine("Writing {0}", sgaPath);
-// using (SgaArchive archive = SgaArchiveFile.Create(sgaPath, SgaVersion.V2, true))
+// using (SgaArchive archive = SgaArchiveFile.Create(sgaPath, SgaVersion.V5, true))
 // {
 //     if(outDest != null)
 //         archive.ImportDriveFromDirectory(outDest, StorageType.StreamCompress);
@@ -34,6 +34,7 @@ Console.WriteLine("Reading {0}", sgaPath);
 using (SgaArchive archive = SgaArchiveFile.Open(sgaPath, SgaMode.Read))
 {
     Console.WriteLine("Archive name: {0}",archive.ArchiveName);
+    Console.WriteLine("Last modified: {0}",archive.LastModified?.ToLocalTime());
     Console.WriteLine("Drives:");
 
     foreach (var drive in archive.Drives)
