@@ -431,7 +431,7 @@ public class SgaV5Parser : ISgaParser
         BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[180..184], dataOffset - (FILE_METADATA_SIZE - FILE_HEADER_SIZE));  // TOC Offset
         BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[184..188], I32_PLATFORM);                                          // Platform
         BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[188..192], 0);                                                     // Unknown 0
-        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[192..196], ParserUtils.ConvertToSgaTimestamp(DateTimeOffset.Now)); // Last modified
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[192..196], ParserUtils.ConvertToSgaTimestamp(archive._timeProvider.GetLocalNow())); // Last modified
 
         // Setup file hashing function
         using var fileHash = IncrementalHash.CreateHash(HashAlgorithmName.MD5);

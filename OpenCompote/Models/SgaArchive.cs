@@ -79,6 +79,14 @@ public class SgaArchive: IDisposable
         }
     }
 
+    /// <summary>
+    /// Gets the UTC date and time when the archive was last modified, or <see langword="null"/> when the timestamp is unavailable.
+    /// </summary>
+    /// <exception cref="ObjectDisposedException">The archive was already closed.</exception>
+    /// <remarks>
+    /// This value is available only for SGA <see cref="SgaVersion.V5"/> archives. Other archive versions do not store 
+    /// the archive-level timestamp.
+    /// </remarks>
     public DateTimeOffset? LastModified
     {
         get{

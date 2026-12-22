@@ -34,7 +34,7 @@ Console.WriteLine("Reading {0}", sgaPath);
 using (SgaArchive archive = SgaArchiveFile.Open(sgaPath, SgaMode.Read))
 {
     Console.WriteLine("Archive name: {0}",archive.ArchiveName);
-    Console.WriteLine("Last modified: {0}",archive.LastModified);
+    Console.WriteLine("Last modified: {0}",archive.LastModified?.ToLocalTime());
     Console.WriteLine("Drives:");
 
     foreach (var drive in archive.Drives)
