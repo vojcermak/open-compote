@@ -1,6 +1,6 @@
 # open-compote
 
-A modern C# library for working with Relic Entertainment's `.sga` archive format. This project provides support for reading and writing SGA archives used in games built using the Essence engine.
+C# library for working with Relic Entertainment's `.sga` archive format. This project provides support for reading and writing SGA archives used in games built using the Essence engine.
 
 ## About
 
@@ -8,12 +8,11 @@ A modern C# library for working with Relic Entertainment's `.sga` archive format
 
 ### Key Features
 - **Easy to use API** — Simple, consistent APIs with, I hope good documentation
-- **Forward-looking** — Comprehensive schema documentation for planned versions (V4, V5, V7)
 - **Well-documented** — Detailed format specifications and examples
 
 > [!NOTE]
 > **Current Status:**
-> **Beta-stage development**. Only SGA V2 and V4 are implemented and the package is available on [NuGet](https://www.nuget.org/packages/OpenCompote.SGA). If you want support for additional versions early, you can contribute with issues, feature requests, or pull requests. Community contributions are welcome.
+> **Beta-stage development**. Only SGA V2, V4 and V5 are implemented and the package is available on [NuGet](https://www.nuget.org/packages/OpenCompote.SGA). If you want support for additional versions early, you can contribute with issues, feature requests, or pull requests. Community contributions are welcome.
 
 ## Getting Started
 
@@ -28,8 +27,8 @@ A modern C# library for working with Relic Entertainment's `.sga` archive format
 | **V2**  | Impossible Creatures,<br> Warhammer 40,000: Dawn of War | ![](./images/check-circle.svg) Supported | [SGA-V2.md](./schema/SGA-V2.md) |
 | **V3**  | The Outfit                                       | ![](./images/close-circle.svg) Planned | |
 | **V4**  | Company of Heroes 1                              | ![](./images/check-circle.svg) Supported | [SGA-V4.md](./schema/SGA-V4.md) |
-| **V5**  | Warhammer 40,000: Dawn of War 2                  | ![](./images/close-circle.svg) Planned | [SGA-V5.md](./schema/SGA-V5.md) |
-| **V6**  | Can be created using Company of Heroes 2 archive.exe. | ![](./images/close-circle.svg) Planned | |
+| **V5**  | Warhammer 40,000: Dawn of War 2                  | ![](./images/check-circle.svg) Supported | [SGA-V5.md](./schema/SGA-V5.md) |
+| **V6**  | Can be created using Company of Heroes 2 archive.exe | ![](./images/close-circle.svg) Planned | |
 | **V7**  | Company of Heroes 2                              | ![](./images/close-circle.svg) Planned | [SGA-V7.md](./schema/SGA-V7.md) |
 | **V9**  | Warhammer 40,000: Dawn of War 3                  | ![](./images/close-circle.svg) Planned | |
 | **V10** | Age of Empires 4,<br> Company of Heroes 3        | ![](./images/close-circle.svg) Planned | |
