@@ -28,7 +28,9 @@ This method applies to each file separately. You can choose between different er
 The file is not validated.
 
 ## CRC
-The entire file contents is validated using CRC-32. The resulting value is stored in the CRC attribute in the file definition. CRC is always present even when the file validation is not set to CRC.
+The compressed file contents is validated using CRC-32. The resulting value is stored in the CRC attribute in the file definition. CRC is always present even when the file validation is not set to CRC.
+
+> This is different from the earlier versions where the file metadata crc used uncompressed files.
 
 ## Blocks
 All of these options divide the contents of the compressed file into blocks. Each block has the maximum size set by the block size value in the TOC header. If the file is smaller than 1 block or does not fit into blocks, the last block will be smaller. Each block is hashed separately, and the resulting hash is stored in the hash array. The offset of the first hash in the hash array for a file is stored in the file definition hash offset value. 

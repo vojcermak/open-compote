@@ -100,10 +100,10 @@ public class SgaV7Parser : ISgaParser
         {
             V7FolderRecord folder = new V7FolderRecord(
                 BinaryPrimitives.ReadUInt32LittleEndian(toc[currentTocOffset..(currentTocOffset + 4)]),
-                BinaryPrimitives.ReadUInt16LittleEndian(toc[(currentTocOffset + 4)..(currentTocOffset + 8)]),
-                BinaryPrimitives.ReadUInt16LittleEndian(toc[(currentTocOffset + 8)..(currentTocOffset + 12)]),
-                BinaryPrimitives.ReadUInt16LittleEndian(toc[(currentTocOffset + 12)..(currentTocOffset + 16)]),
-                BinaryPrimitives.ReadUInt16LittleEndian(toc[(currentTocOffset + 16)..(currentTocOffset + 20)])
+                BinaryPrimitives.ReadUInt32LittleEndian(toc[(currentTocOffset + 4)..(currentTocOffset + 8)]),
+                BinaryPrimitives.ReadUInt32LittleEndian(toc[(currentTocOffset + 8)..(currentTocOffset + 12)]),
+                BinaryPrimitives.ReadUInt32LittleEndian(toc[(currentTocOffset + 12)..(currentTocOffset + 16)]),
+                BinaryPrimitives.ReadUInt32LittleEndian(toc[(currentTocOffset + 16)..(currentTocOffset + 20)])
             );
 
             folderList.Add(folder);
@@ -115,7 +115,7 @@ public class SgaV7Parser : ISgaParser
         {
             V7FileRecord file = new V7FileRecord(
                 BinaryPrimitives.ReadUInt32LittleEndian(toc[currentTocOffset..(currentTocOffset + 4)]),
-                BinaryPrimitives.ReadUInt32LittleEndian(toc[(currentTocOffset + 4)..(currentTocOffset + 8)]),
+                BinaryPrimitives.ReadUInt32LittleEndian(toc[(currentTocOffset + 4)..(currentTocOffset + 8)]) + dataOffset,
                 BinaryPrimitives.ReadUInt32LittleEndian(toc[(currentTocOffset + 8)..(currentTocOffset + 12)]),
                 BinaryPrimitives.ReadUInt32LittleEndian(toc[(currentTocOffset + 12)..(currentTocOffset + 16)]),
                 BinaryPrimitives.ReadUInt32LittleEndian(toc[(currentTocOffset + 16)..(currentTocOffset + 20)]),
