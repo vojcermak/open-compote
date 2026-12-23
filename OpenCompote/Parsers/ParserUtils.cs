@@ -102,6 +102,19 @@ internal static class ParserUtils
         };
     }
 
+    public static VerificationType ParseVerificationType(byte storageType)
+    {
+        return storageType switch
+        {
+            0 => VerificationType.None,
+            1 => VerificationType.Crc,
+            2 => VerificationType.CrcBlocks,
+            3 => VerificationType.Md5Blocks,
+            4 => VerificationType.Sha1Blocks,
+            _ => throw new InvalidDataException("File Storage flag invalid."),
+        };
+    }
+
     /// <summary>
     /// Writes the file contents to the archiveStream and the fileHash
     /// </summary>

@@ -35,6 +35,7 @@ using (SgaArchive archive = SgaArchiveFile.Open(sgaPath, SgaMode.Read))
 {
     Console.WriteLine("Archive name: {0}",archive.ArchiveName);
     Console.WriteLine("Last modified: {0}",archive.LastModified?.ToLocalTime());
+    Console.WriteLine("Block size: {0}",archive.BlockSize);
     Console.WriteLine("Drives:");
 
     foreach (var drive in archive.Drives)
@@ -54,7 +55,7 @@ using (SgaArchive archive = SgaArchiveFile.Open(sgaPath, SgaMode.Read))
 
             if (entry is SgaFile file)
             {
-                Console.WriteLine(new string(' ', item.Item2 *2) + $"    File: {file.Name} - Type: {file.StorageType} - Size: {file.Size} - Modified: {file.Modified?.ToLocalTime()} - CRC: {file.Crc:X8}");
+                Console.WriteLine(new string(' ', item.Item2 *2) + $"    File: {file.Name} - Type: {file.StorageType} - Verification: {file.VerificationType} - Size: {file.Size} - Modified: {file.Modified?.ToLocalTime()} - CRC: {file.Crc:X8}");
                 // if dump folder is specified export all files to there.
             }
             else if (entry is SgaFolder folder)

@@ -17,6 +17,7 @@ public class SgaArchive: IDisposable
     private readonly SgaMode _mode;
     internal string _archiveName;
     internal DateTimeOffset? _lastModified = null;
+    internal uint? _blockSize = null;
     internal readonly Stream _archiveStream;
     internal readonly TimeProvider _timeProvider;
 
@@ -92,6 +93,20 @@ public class SgaArchive: IDisposable
         get{
            ThrowIfDisposed();
            return _lastModified; 
+        }
+    }
+
+    public uint? BlockSize
+    {
+        get{
+           ThrowIfDisposed();
+           return _blockSize; 
+        }
+        set{
+            ThrowIfDisposed();
+            if(_mode == SgaMode.Read)
+                throw new InvalidOperationException("Cannot write to an archive opened in read-only mode.");
+            _blockSize = value;
         }
     }
 

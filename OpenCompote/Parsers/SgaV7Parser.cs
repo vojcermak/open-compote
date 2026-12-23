@@ -61,7 +61,7 @@ public class SgaV7Parser : ISgaParser
         uint nameListOffset = BinaryPrimitives.ReadUInt32LittleEndian(toc[24..28]);
         uint nameCount = BinaryPrimitives.ReadUInt32LittleEndian(toc[28..32]);
         uint HashOffset = BinaryPrimitives.ReadUInt32LittleEndian(toc[32..36]);
-        uint BlockSize = BinaryPrimitives.ReadUInt32LittleEndian(toc[36..40]);
+        archive._blockSize = BinaryPrimitives.ReadUInt32LittleEndian(toc[36..40]);
 
         // Validating TOC offsets.
         if(driveOffset != TOC_HEADER_SIZE)
@@ -219,6 +219,7 @@ public class SgaV7Parser : ISgaParser
 
                     DateTimeOffset modifiedDate = DateTimeOffset.FromUnixTimeSeconds(fileRecord.Modified);
                     StorageType storageType = ParserUtils.ParseStorageType(fileRecord.StorageType);
+                    VerificationType verificationType = ParserUtils.ParseVerificationType(fileRecord.VerificationType);
 
                     SgaFile currentFile = new SgaFile(fileName,
                                                       storageType,
@@ -228,7 +229,8 @@ public class SgaV7Parser : ISgaParser
                                                       modifiedDate,
                                                       fileRecord.CRC,
                                                       newDrive,
-                                                      currentFolder);
+                                                      currentFolder,
+                                                      verificationType);
                     if(currentFolder == null)
                         newDrive._entries.Add(fileName, currentFile);
                     else

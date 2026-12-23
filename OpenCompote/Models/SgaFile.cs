@@ -14,6 +14,7 @@ public class SgaFile: SgaEntry
     private Stream? _fileContents;
     private bool _isOpen;
     private StorageType _storageType;
+    private VerificationType? _verificationType;
     private uint _size;
     private uint _compressedSize;
     private DateTimeOffset? _modified;
@@ -58,6 +59,14 @@ public class SgaFile: SgaEntry
 
             _compressedSize = (uint)_fileContents!.Length;
             _storageType = value;
+        }
+    }
+
+    public VerificationType? VerificationType
+    {
+        get{
+            ThrowIfDeleted();
+            return _verificationType;
         }
     }
 
@@ -140,6 +149,7 @@ public class SgaFile: SgaEntry
         Parent = parent;
         _modified = drive!.Archive!._timeProvider.GetLocalNow();
         _crc = 0;
+        _verificationType = null;
     }
 
     internal SgaFile(
@@ -151,7 +161,8 @@ public class SgaFile: SgaEntry
         DateTimeOffset? modified,
         uint? crc,
         SgaDrive drive,
-        SgaFolder? parent
+        SgaFolder? parent,
+        VerificationType? verificationType = null
     )
     {
         _dataOffset = dataOffset;
@@ -163,6 +174,7 @@ public class SgaFile: SgaEntry
         Parent = parent;
         _modified = modified;
         _crc = crc;
+        _verificationType = verificationType;
         _isInStream = true;
     }
 
