@@ -11,7 +11,7 @@ static class SgaParserFactory
             SgaVersion.V2 => new SgaV2Parser(),
             SgaVersion.V4 => new SgaV4Parser(),
             SgaVersion.V5 => new SgaV5Parser(),
-            SgaVersion.V7 => throw new NotImplementedException(),
+            SgaVersion.V7 => new SgaV7Parser(),
             _ => throw new InvalidDataException($"SGA version '{version}' is not supported or is invalid."),
         };
     }

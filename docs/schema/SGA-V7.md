@@ -109,8 +109,8 @@ Offsets represent the count of bytes from the start of the TOC header. (Toc star
 | 16    | 19   | 4     | 32-bit Unix time  | Modified          |
 | 20    | 20   | 1     | UInt-8            | Verification type |
 | 21    | 21   | 1     | UInt-8            | Storage type      |
-| 22    | 25   | 1     | CRC-32            | CRC               |
-| 26    | 29   | 1     | UInt-32           | Hash offset       |
+| 22    | 25   | 4     | CRC-32            | CRC               |
+| 26    | 29   | 4     | UInt-32           | Hash offset       |
 
 1. Name offset - Byte offset to the beginning of the name of this file in the name list. 
 2. Data Offset - Relative byte offset to the beginning of the buffer containing the file data in the data block.

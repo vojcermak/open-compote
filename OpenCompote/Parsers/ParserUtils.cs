@@ -66,7 +66,7 @@ internal static class ParserUtils
         return (uint)seconds;
     }
 
-    // This function is used should be used for reading StorageType in all sga version except
+    // This function should be used for reading StorageType in all sga version except
     // for version 2 where the storage type is encoded differently
     public static StorageType ParseStorageType(ushort storageType)
     {
@@ -75,6 +75,18 @@ internal static class ParserUtils
             0 => StorageType.Uncompress,
             256 => StorageType.StreamCompress,
             512 => StorageType.BufferCompress,
+            _ => throw new InvalidDataException("File Storage flag invalid."),
+        };
+    }
+
+    // For versions 7 and up the storage type field changed its size.
+    public static StorageType ParseStorageType(byte storageType)
+    {
+        return storageType switch
+        {
+            0 => StorageType.Uncompress,
+            1 => StorageType.StreamCompress,
+            2 => StorageType.BufferCompress,
             _ => throw new InvalidDataException("File Storage flag invalid."),
         };
     }

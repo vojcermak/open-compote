@@ -1,4 +1,4 @@
-namespace OpenCompote.SGA.Parsers;
+namespace OpenCompote.SGA.Parsers.Structs;
 
 internal readonly struct V2FileMetadata(
     string FileName,
