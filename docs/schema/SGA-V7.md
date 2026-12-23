@@ -10,18 +10,20 @@
 | 12    | 139  | 128   | String (utf-16-le)| Archive name |
 | 140   | 143  | 4     | UInt-32           | TOC size     |
 | 144   | 147  | 4     | UInt-32           | Data offset  |
-| 148   | 151  | 4     | UInt-32           | Unknown      |
+| 148   | 151  | 4     | UInt-32           | Platform     |
 
 1. Magic word - Used to identify a file as an SGA archive. Always contains an ASCII string with the value "ARCHIVE_".
 2. Version Major - Used to identify the exact version of the SGA archive. For SGA V7, it should always be 7. 
-3. Version Minor - Sometimes called platform. Identifies the platform for which the archive was bundled.
+3. Version Minor - Sometimes called product. Identify the subversion of the archive.
 4. Archive name - UTF-16-LE string with the name of the archive. This name does not need to be the same as the name of the file itself.
 6. TOC size - Table of contents size in bytes. 
 7. Data offset - The starting position of the data block.
-8. Unknown - Unknown value, but is always 1.
+8. Platform - Defines the platform for which an archive was packed for. There are 2 possible options:
+    - **1** - Intel X86 - Used in archives for PC games. The archive is formatted in Little-endian.
+    - **2** - [Xenon32](https://en.wikipedia.org/wiki/Xenon_(processor)) - Used in archives for Xbox 360 games. The archive is formatted in Big-endian.
 
 ## Table of Contents (TOC)
-The table of contents is located directly after the archive header. TOC is divided into 6 parts: TOC header, Drive definition list, Folder definition list, File definition list, Name list and Hash list. 
+The table of contents is located directly after the archive header. TOC for sga version 7 is divided into 6 parts: TOC header, Drive definition list, Folder definition list, File definition list, Name list and Hash list. 
 
 ### TOC Header
 
@@ -63,8 +65,8 @@ Offsets represent the count of bytes from the start of the TOC header. (Toc star
 | 140   | 143  | 4     | UInt-32           | Last file    |
 | 144   | 147  | 4     | UInt-32           | Root folder  |
 
-1. Alias - 64 characters long UTF-8 encoded string representing the name of the drive.
-2. Name - 64 characters long UTF-8 encoded string working as a name alias.
+1. Alias - 64 characters long UTF-8 encoded string working as a drive name alias.
+2. Name - 64 characters long UTF-8 encoded string representing the name of the drive.
 
 > I'm not sure what the difference is between the Name and Alias fields. Some archives have these values the same, some have different values. The Company of Heroes 2 archive viewer shows the Alias as the name of the drive.
 
@@ -74,7 +76,7 @@ Offsets represent the count of bytes from the start of the TOC header. (Toc star
 6. Last file - Index into the file definition list to the last file in the drive.
 7. Root folder - Index into the folder definition of this drive root folder. 
 
->  File and folder definitions are indexed from 0. The root folder is generally the first folder in the folder list. The last file/folder index is the index of the first object that is not present in the folder. If the first and last indexes have the same value, that means the driver or folder does not contain any folders/files.
+>  File and folder definitions are indexed from 0. The root folder is generally the first folder in the folder list. The last file/folder index is the index of the first object that is not present in the folder. If the first and last indexes have the same value, that means the drive or folder does not contain any folders/files.
 
 >  Names in the name list, drive names and aliases are converted to lower case letters when they are written to the archive. 
 
@@ -132,6 +134,9 @@ Name list is an Array of UTF-8 null-terminated strings representing the names of
 
 ### Hash list
 A Hash list is a combined array of block CRC, MD5 or SHA-1 hashes. For more info, see [Error correction](./Error-Correction.md#newer-error-correction-v7---).
+
+## TOC Signature
+In version 7 there is also 0x100 long field located between the end of the TOC and the start of the data block. This field is used to store and SGA file signature or nothing when the file is not signed. If the file is not sign the entire 0x100 long field is just filled with 0. When the file is signed the place is filled with RSA-2048 signature of the TOC.
 
 ## Data Block
 The Data block remains the same between all SGA versions. For more info, see [Data block](index.md#data-block).
