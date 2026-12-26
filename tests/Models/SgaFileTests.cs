@@ -1,3 +1,7 @@
+using System.IO.Compression;
+using System.IO.Hashing;
+using System.Text;
+
 namespace OpenCompote.SGA.Tests.Models;
 
 public class SgaFileTests
@@ -41,6 +45,7 @@ public class SgaFileTests
 		archive.Dispose();
 
         Assert.Throws<ObjectDisposedException>(() => file.StorageType);
+        Assert.Throws<ObjectDisposedException>(() => file.VerificationType);
         Assert.Throws<ObjectDisposedException>(() => file.Size);
         Assert.Throws<ObjectDisposedException>(() => file.CompressedSize);
         Assert.Throws<ObjectDisposedException>(() => file.Modified);
@@ -183,40 +188,49 @@ public class SgaFileTests
 		Assert.True(stream.CanWrite);
 	}
 
-	[Fact]
-	public void File_OpenWrite_UpdatesMetadataWhenClosed()
-	{
-		string contents = "This is a new content.";
-		using var archive = MockParser.CreateArchive(SgaMode.Write, new("archive", [
+    [Theory]
+    [InlineData(SgaVersion.V5)]
+    [InlineData(SgaVersion.V7)]
+    public void File_OpenWrite_UpdatesMetadataWhenClosed(SgaVersion version)
+    {
+        string contents = "This is a new content.";
+        using var archive = MockParser.CreateArchive(SgaMode.Write, new("archive", [
             new TestDrive
             {
                 Name = "Drive",
                 Alias = "alias",
-                Files = [new TestFile {Name = "file1.txt"}]
+                Files = [new TestFile {Name = "file1.txt", StorageType = StorageType.StreamCompress, FileContent = "Existing content."}]
             }
         ], [
-			new TestDrive
+            new TestDrive
             {
                 Name = "Drive",
                 Alias = "alias",
-                Files = [new TestFile {Name = "file1.txt", FileContent = contents}]
+                Files = [new TestFile {Name = "file1.txt", StorageType = StorageType.StreamCompress, FileContent = contents}]
             }
-		]));
+        ]), version);
 
-		var drive = Assert.IsType<SgaDrive>(archive.GetDrive("Drive"));
+        var drive = Assert.IsType<SgaDrive>(archive.GetDrive("Drive"));
         var file = Assert.IsType<SgaFile>(drive.Contents.Single());
 
-		using (var stream = file.Open())
-		using (var writer = new StreamWriter(stream))
-		{
-			writer.Write(contents);
-		}
+        using (var stream = file.Open())
+        using (var writer = new StreamWriter(stream))
+        {
+            writer.Write(contents);
+        }
 
-		Assert.Equal((uint)22, file.Size);
-		Assert.Equal((uint)22, file.CompressedSize);
-		Assert.NotNull(file.Crc);
-		Assert.Equal(MockParser.FixedTime, file.Modified);
-	}
+        byte[] uncompressedBytes = Encoding.UTF8.GetBytes(contents);
+        using var compressedStream = new MemoryStream();
+        using (var compressor = new ZLibStream(compressedStream, CompressionLevel.Optimal, leaveOpen: true))
+            compressor.Write(uncompressedBytes);
+        byte[] compressedBytes = compressedStream.ToArray();
+        uint expectedCrc = Crc32.HashToUInt32(version > SgaVersion.V5 ? compressedBytes : uncompressedBytes);
+
+        Assert.Equal((uint)22, file.Size);
+        Assert.Equal((uint)compressedBytes.Length, file.CompressedSize);
+        Assert.Equal(expectedCrc, file.Crc);
+        Assert.Equal(MockParser.FixedTime, file.Modified);
+    }
 
 	[Fact]
 	public void File_OpenWrite_RejectsMultipleOpenStreams()
@@ -357,6 +371,7 @@ public class SgaFileTests
 		Assert.Throws<ObjectDisposedException>(() => file.Name);
 		Assert.Throws<ObjectDisposedException>(() => file.Path);
 		Assert.Throws<ObjectDisposedException>(() => file.StorageType);
+		Assert.Throws<ObjectDisposedException>(() => file.VerificationType);
 		Assert.Throws<ObjectDisposedException>(() => file.Size);
 		Assert.Throws<ObjectDisposedException>(() => file.CompressedSize);
 		Assert.Throws<ObjectDisposedException>(() => file.Modified);
@@ -398,6 +413,7 @@ public class SgaFileTests
 		Assert.Throws<ObjectDisposedException>(() => file.Name);
 		Assert.Throws<ObjectDisposedException>(() => file.Path);
 		Assert.Throws<ObjectDisposedException>(() => file.StorageType);
+		Assert.Throws<ObjectDisposedException>(() => file.VerificationType);
 		Assert.Throws<ObjectDisposedException>(() => file.Size);
 		Assert.Throws<ObjectDisposedException>(() => file.CompressedSize);
 		Assert.Throws<ObjectDisposedException>(() => file.Modified);

@@ -16,10 +16,10 @@ public class MockParser : ISgaParser
 
     public static readonly DateTimeOffset FixedTime = new(2024, 1, 1, 12, 0, 0, TimeSpan.Zero);
 
-    public static SgaArchive CreateArchive(SgaMode mode, MockParser mockParser)
+    public static SgaArchive CreateArchive(SgaMode mode, MockParser mockParser, SgaVersion version = SgaVersion.V2)
     {
         var stream = new MemoryStream();
-        return new SgaArchive(stream,mode,SgaVersion.V2,mockParser, timeProvider: new MockTimeProvider(FixedTime));
+        return new SgaArchive(stream, mode, version, mockParser, timeProvider: new MockTimeProvider(FixedTime));
     }
 
     public MockParser(string archiveName ,List<TestDrive> initialTree, List<TestDrive> expectedTree)
@@ -39,7 +39,7 @@ public class MockParser : ISgaParser
             var newDrive = new SgaDrive(testDrive.Alias, testDrive.Name, archive);
             archive._drives.Add(testDrive.Name, newDrive);
 
-            ParseTree(testDrive.Folders, testDrive.Files, newDrive, null);
+            ParseTree(testDrive.Folders, testDrive.Files, newDrive, null, archive.Version);
         }
     }
 
@@ -52,7 +52,7 @@ public class MockParser : ISgaParser
         }
     }
 
-    private void ParseTree(List<TestFolder> folders, List<TestFile> files, SgaDrive drive, SgaFolder? parent )
+    private void ParseTree(List<TestFolder> folders, List<TestFile> files, SgaDrive drive, SgaFolder? parent, SgaVersion version)
     {
         // add all files to the structure.
         foreach(var subfolder in folders)
@@ -62,7 +62,7 @@ public class MockParser : ISgaParser
                 drive._entries.Add(subfolder.Name, folder);
             else
                 parent._entries.Add(subfolder.Name, folder);
-            ParseTree(subfolder.Folders, subfolder.Files, drive, folder);
+            ParseTree(subfolder.Folders, subfolder.Files, drive, folder, version);
         }
 
         foreach( var testFile in files)
@@ -71,7 +71,7 @@ public class MockParser : ISgaParser
             byte[] inputBytes = Encoding.UTF8.GetBytes(testFile.FileContent);
             uint size = (uint)inputBytes.Length;
             uint compressedSize = 0;
-            uint crc =  Crc32.HashToUInt32(inputBytes);
+            byte[] storedBytes = inputBytes;
 
             if(testFile.StorageType == StorageType.Uncompress)
             {
@@ -80,13 +80,15 @@ public class MockParser : ISgaParser
             }
             else
             {
-                using (var zlib = new ZLibStream(_testStream, CompressionLevel.Optimal, leaveOpen: true))
-                {
+                using var compressedStream = new MemoryStream();
+                using (var zlib = new ZLibStream(compressedStream, CompressionLevel.Optimal, leaveOpen: true))
                     zlib.Write(inputBytes, 0, inputBytes.Length);
-                }
+                storedBytes = compressedStream.ToArray();
+                _testStream.Write(storedBytes);
                 compressedSize = (uint)_testStream.Length - dataOffset;
             }
 
+            uint crc = Crc32.HashToUInt32(version > SgaVersion.V5 ? storedBytes : inputBytes);
             SgaFile file = new (testFile.Name, testFile.StorageType, dataOffset, compressedSize, size, testFile.Modified, crc, drive, parent);
             if(parent == null)
                 drive._entries.Add(testFile.Name, file);
@@ -159,6 +161,7 @@ public class MockParser : ISgaParser
         byte[] expectedBytes = Encoding.UTF8.GetBytes(expectedFile.FileContent);
         uint expectedSize = (uint)expectedBytes.Length;
         uint expectedCompressedSize = expectedSize;
+        byte[] storedBytes = expectedBytes;
 
         if(expectedFile.StorageType != StorageType.Uncompress)
         {
@@ -167,7 +170,8 @@ public class MockParser : ISgaParser
             {
                 zlib.Write(expectedBytes, 0, expectedBytes.Length);
             }
-            expectedCompressedSize = (uint)tempStream.Length;
+            storedBytes = tempStream.ToArray();
+            expectedCompressedSize = (uint)storedBytes.Length;
         }
 
         Assert.Equal(expectedFile.Name, actualFile.Name);
@@ -184,6 +188,9 @@ public class MockParser : ISgaParser
 
         if(stream != null)
         {
+            if(stream.CanSeek)
+                stream.Position = 0;
+
             if(actualFile.StorageType != StorageType.Uncompress)
             {
                 using var zLib = new ZLibStream(stream, CompressionMode.Decompress);
@@ -194,7 +201,7 @@ public class MockParser : ISgaParser
 
         }
 
-        uint crc = Crc32.HashToUInt32(buffer);
+        uint crc = Crc32.HashToUInt32(expectedDrive.Archive.Version > SgaVersion.V5 ? storedBytes : buffer);
         string actualContents = Encoding.Default.GetString(buffer);
 
         Assert.Equal(crc, actualFile.Crc ?? 0);

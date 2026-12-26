@@ -1,9 +1,9 @@
 # Error Correction
 
-Error correction in .sga files is different between older versions of SGA files (v2 - v4), where the entire archive is verified by checksum and newer versions, where each file is verified separately. 
+Error correction in .sga files is different between older versions of SGA files (v2 - v5), where the entire archive is verified by checksum and newer versions, where each file is verified separately. 
 
 # Older error correction (V2 - V5)
-This method uses two checksums located in the archive header: File hash and TOC hash.
+This method uses two checksums located in the archive header: File hash and TOC hash. And also CRC for each file located in file metadata block.
 
 ## File hash
 File hash is an MD5 hash used to validate the entire contents of the archive. It starts after the archive header and contains the rest of the file, including the TOC. 
@@ -14,6 +14,9 @@ The hash uses an eigenvalue of `E01519D6-2DB7-4640-AF54-0A23319C56C3`.
 TOC hash is an MD5 hash used to validate the integrity of the table of contents. 
 
 The hash uses an eigenvalue of `DFC9AF62-FC1B-4180-BC27-11CCE87D3EFF`.
+
+## File Metadata CRC
+File metadata CRC is CRC-32 of the uncompressed file contents.
 
 # Newer error correction (V7 - ?)
 This method applies to each file separately. You can choose between different error correction options using the Verification type attribute in the file definition. Available options are:

@@ -128,9 +128,13 @@ public class SgaFile: SgaEntry
     }
 
     /// <summary>
-    /// Get the CRC(Cyclic redundant check) of the opened file. Only loaded when present in the archive. If the crc in newly open archive this property will be <see langword="null"/>.
+    /// Get the CRC(Cyclic redundant check) of the file. Only loaded when present in the archive. If the crc in newly open archive this property will be <see langword="null"/>.
     /// CRC is automatically calculated for sga versions which are using CRCs. CRCs are not automatically check when file is opened, but you can check the your self by opening the file.
     /// </summary>
+    /// <remarks>
+    /// For sga versions <see cref="SgaVersion.V5"/> and lower the crc is the CRC of the uncompressed file contents. 
+    /// For Sga versions <see cref="SgaVersion.V7"/> and higher the crc is the CRC of the compressed file contents.
+    /// </remarks>
     /// <exception cref="ObjectDisposedException">This file was deleted or the parent archive has been disposed.</exception>
     public uint? Crc
     {
@@ -321,19 +325,27 @@ public class SgaFile: SgaEntry
         _fileContents ??= new MemoryStream();
         _isOpen = true;
 
-        return new WrapperStream(_fileContents, (hasChange) =>
+        return new WrapperStream(_fileContents, (hasChanged) =>
         {
             _size = (uint)_fileContents.Length;
-            _crc = CalculateCrc();
+            
+            // In SGA V5 and lower the CRC is the CRC of uncompressed content.
+            if(Drive!.Archive!.Version <= SgaVersion.V5)
+                _crc = CalculateCrc();
+
 
             if(StorageType != StorageType.Uncompress)
                 _fileContents = CompressFileContents();
+
+            // In SGA version is bigger the CRC is calculated from compressed content.
+            if(Drive!.Archive!.Version > SgaVersion.V5)
+                _crc = CalculateCrc();
 
             _compressedSize = (uint)_fileContents.Length;
             _isOpen = false;
 
             // Only change the modified time when the contents was modified.
-            if(hasChange)
+            if(hasChanged)
                 _modified = Drive!.Archive!._timeProvider.GetLocalNow();
         });
     }
