@@ -212,6 +212,15 @@ public class SgaFile: SgaEntry
         }
     }
 
+    /// <summary>
+    /// Validates if file contains is valid.
+    /// </summary>
+    /// <returns></returns>
+    public ValidationStatus Validate()
+    {
+        throw new NotImplementedException();
+    }   
+
     internal Stream GetResultStream()
     {
         if(_isInStream && _fileContents == null)
