@@ -1,5 +1,6 @@
 using System.IO.Compression;
 using System.IO.Hashing;
+using System.Runtime.InteropServices;
 using OpenCompote.SGA.CustomStreams;
 
 namespace OpenCompote.SGA;
@@ -12,7 +13,8 @@ public class SgaFile: SgaEntry
     private readonly bool _isInStream = false;
     private readonly uint _dataOffset;
     private Stream? _fileContents;
-    private bool _isOpen;
+    private bool _isOpen = false;
+    private bool _hasChanged = false;
     private StorageType _storageType;
     private VerificationType? _verificationType;
     private uint _size;
@@ -58,6 +60,7 @@ public class SgaFile: SgaEntry
             }
 
             _compressedSize = (uint)_fileContents!.Length;
+            _hasChanged = true;
             _storageType = value;
         }
     }
@@ -75,9 +78,12 @@ public class SgaFile: SgaEntry
                 throw new InvalidOperationException("Writing is not supported.");
             if(_isOpen)
                 throw new IOException("Cannot change verification type when file is open.");
-            if( value != null && !Enum.IsDefined((VerificationType)value))
+            if(value != null && !Enum.IsDefined((VerificationType)value))
                 throw new ArgumentOutOfRangeException(nameof(value));
+            if(_verificationType == value)
+                return;
             
+            _hasChanged = true;
             _verificationType = value;
         }
     }
@@ -270,7 +276,49 @@ public class SgaFile: SgaEntry
     /// <returns></returns>
     public ValidationStatus Validate()
     {
-        throw new NotImplementedException();
+        ThrowIfDeleted();
+
+        if(_hasChanged ||
+           Drive.Archive.Version < SgaVersion.V7 && Crc == null ||
+           Drive.Archive.Version >= SgaVersion.V7 && VerificationType == null ||
+           Drive.Archive.Version >= SgaVersion.V7 && VerificationType == SGA.VerificationType.Crc && Crc == null
+        )
+            return ValidationStatus.NotSupported;
+        
+        if(Drive.Archive.Version < SgaVersion.V7)
+        {
+            Stream contents = OpenReadOnly();
+            
+            Crc32 crc = new Crc32();
+            crc.Append(contents);
+
+            if(crc.GetCurrentHashAsUInt32() == _crc)
+                return ValidationStatus.Valid;
+            else
+                return ValidationStatus.Invalid;
+        }
+
+        switch (VerificationType)
+        {
+            case SGA.VerificationType.None:
+                return ValidationStatus.NotConfigured;
+            case SGA.VerificationType.Crc:
+                Stream contents = new ReadSubStream(Drive!.Archive!._archiveStream, _dataOffset, CompressedSize);
+                
+                Crc32 crc = new Crc32();
+                crc.Append(contents);
+
+                if(crc.GetCurrentHashAsUInt32() == _crc)
+                    return ValidationStatus.Valid;
+                else
+                    return ValidationStatus.Invalid;            
+            case SGA.VerificationType.CrcBlocks:
+            case SGA.VerificationType.Md5Blocks:
+            case SGA.VerificationType.Sha1Blocks:
+                throw new NotImplementedException();
+            default:
+                return ValidationStatus.NotSupported;
+        }
     }   
 
     internal Stream GetResultStream()
@@ -385,6 +433,7 @@ public class SgaFile: SgaEntry
 
         _fileContents ??= new MemoryStream();
         _isOpen = true;
+        _hasChanged = true;
 
         return new WrapperStream(_fileContents, (hasChanged) =>
         {

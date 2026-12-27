@@ -88,8 +88,18 @@ public class MockParser : ISgaParser
                 compressedSize = (uint)_testStream.Length - dataOffset;
             }
 
-            uint crc = Crc32.HashToUInt32(version > SgaVersion.V5 ? storedBytes : inputBytes);
-            SgaFile file = new (testFile.Name, testFile.StorageType, dataOffset, compressedSize, size, testFile.Modified, crc, drive, parent);
+            uint calculatedCrc = Crc32.HashToUInt32(version > SgaVersion.V5 ? storedBytes : inputBytes);
+            uint? crc = testFile.Crc ?? (testFile.IncludeCrc ? calculatedCrc : null);
+            SgaFile file;
+            if(version >= SgaVersion.V7 && testFile.VerificationType is VerificationType verificationType)
+            {
+                file = new SgaFile(testFile.Name, testFile.StorageType, verificationType, dataOffset, compressedSize, size, testFile.Modified, crc ?? 0, drive, parent);
+            }
+            else
+            {
+                file = new SgaFile(testFile.Name, testFile.StorageType, dataOffset, compressedSize, size, testFile.Modified, crc, drive, parent);
+            }
+
             if(parent == null)
                 drive._entries.Add(testFile.Name, file);
             else
@@ -179,6 +189,8 @@ public class MockParser : ISgaParser
         Assert.Equal(expectedFile.Modified, actualFile.Modified);
         Assert.Equal(expectedSize, actualFile.Size);
         Assert.Equal(expectedCompressedSize, actualFile.CompressedSize);
+        if(expectedDrive.Archive.Version >= SgaVersion.V7)
+            Assert.Equal(expectedFile.VerificationType, actualFile.VerificationType);
 
         Assert.Same(expectedParent, actualFile.Parent);
         Assert.Same(expectedDrive, actualFile.Drive);
@@ -229,6 +241,8 @@ public class TestFile
     public required string Name {get; set;}
     public StorageType StorageType {get; set;} = StorageType.Uncompress;
     public VerificationType? VerificationType {get; set;} = null;
+    public bool IncludeCrc {get; set;} = true;
+    public uint? Crc {get; set;}
     public DateTimeOffset Modified {get; set;} = MockParser.FixedTime;
     public string FileContent {get; set;} = "";
 }
