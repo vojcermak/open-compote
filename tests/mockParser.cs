@@ -228,6 +228,7 @@ public class TestFile
 {
     public required string Name {get; set;}
     public StorageType StorageType {get; set;} = StorageType.Uncompress;
+    public VerificationType? VerificationType {get; set;} = null;
     public DateTimeOffset Modified {get; set;} = MockParser.FixedTime;
     public string FileContent {get; set;} = "";
 }

@@ -1,5 +1,6 @@
 using System.IO.Compression;
 using System.IO.Hashing;
+using System.Reflection;
 using System.Text;
 
 namespace OpenCompote.SGA.Tests.Models;
@@ -15,7 +16,7 @@ public class SgaFileTests
             {
                 Name = "Drive",
                 Alias = "alias",
-                Files = [new TestFile {Name = "file1.txt"}]
+                Files = [new TestFile {Name = "file1.txt", VerificationType = VerificationType.None}]
             }
         ], []));
 
@@ -23,6 +24,7 @@ public class SgaFileTests
         var file = Assert.IsType<SgaFile>(drive.Contents.Single());
 
         Assert.Throws<InvalidOperationException>(() => file.StorageType = StorageType.Uncompress);
+        Assert.Throws<InvalidOperationException>(() => file.VerificationType = VerificationType.Crc);
         Assert.Throws<InvalidOperationException>(() => file.Modified = DateTimeOffset.Now);
         Assert.Throws<InvalidOperationException>(file.Delete);
     }
@@ -52,6 +54,7 @@ public class SgaFileTests
         Assert.Throws<ObjectDisposedException>(() => file.Crc);
         Assert.Throws<ObjectDisposedException>(file.Open);
         Assert.Throws<ObjectDisposedException>(file.Delete);
+        Assert.Throws<ObjectDisposedException>(() => file.Validate());
         Assert.Throws<ObjectDisposedException>(() => file.ExtractToFile("output.txt"));
 	}
 
@@ -329,96 +332,98 @@ public class SgaFileTests
 
     // ==================== Delete Tests ====================
 
-	[Fact]
-	public void File_Delete_FromFolderRemovesFileAndInvalidatesIt()
+    [Fact]
+    public void File_Delete_FromFolderRemovesFileAndInvalidatesIt()
 	{
-		string contents = "This is a small file contents.";
-		using var archive = MockParser.CreateArchive(SgaMode.Write, new("archive", [
+        string contents = "This is a small file contents.";
+        using var archive = MockParser.CreateArchive(SgaMode.Write, new("archive", [
             new TestDrive
             {
                 Name = "Drive",
                 Alias = "alias",
-				Folders = [
-					new TestFolder {
-						Name = "folder",
-						Files = [
-							new TestFile {
-								Name = "file1.txt",
-								FileContent = contents
-							}
-						]
-					}
-				],
+                Folders = [
+                    new TestFolder {
+                        Name = "folder",
+                        Files = [
+                            new TestFile {
+                                Name = "file1.txt",
+                                FileContent = contents
+                            }
+                        ]
+                    }
+                ],
             }
         ], [
-			new TestDrive
+            new TestDrive
             {
                 Name = "Drive",
                 Alias = "alias",
-				Folders = [new TestFolder {Name = "folder"}]
+                Folders = [new TestFolder {Name = "folder"}]
             }
-		]));
+        ]));
 
         var drive = Assert.IsType<SgaDrive>(archive.GetDrive("Drive"));
-		var folder = Assert.IsType<SgaFolder>(drive.Contents.Single());
+        var folder = Assert.IsType<SgaFolder>(drive.Contents.Single());
         var file = Assert.IsType<SgaFile>(folder.Contents.Single());
 
-		file.Delete();
+        file.Delete();
 
-		Assert.Empty(folder.Contents);
-		Assert.Null(file.Parent);
-		Assert.Null(file.Drive);
-		Assert.Throws<ObjectDisposedException>(() => file.Name);
-		Assert.Throws<ObjectDisposedException>(() => file.Path);
-		Assert.Throws<ObjectDisposedException>(() => file.StorageType);
-		Assert.Throws<ObjectDisposedException>(() => file.VerificationType);
-		Assert.Throws<ObjectDisposedException>(() => file.Size);
-		Assert.Throws<ObjectDisposedException>(() => file.CompressedSize);
-		Assert.Throws<ObjectDisposedException>(() => file.Modified);
-		Assert.Throws<ObjectDisposedException>(() => file.Crc);
-		Assert.Throws<ObjectDisposedException>(() => file.Open());
-		Assert.Throws<ObjectDisposedException>(() => file.Delete());
-	}
+        Assert.Empty(folder.Contents);
+        Assert.Null(file.Parent);
+        Assert.Null(file.Drive);
+        Assert.Throws<ObjectDisposedException>(() => file.Name);
+        Assert.Throws<ObjectDisposedException>(() => file.Path);
+        Assert.Throws<ObjectDisposedException>(() => file.StorageType);
+        Assert.Throws<ObjectDisposedException>(() => file.VerificationType);
+        Assert.Throws<ObjectDisposedException>(() => file.Size);
+        Assert.Throws<ObjectDisposedException>(() => file.CompressedSize);
+        Assert.Throws<ObjectDisposedException>(() => file.Modified);
+        Assert.Throws<ObjectDisposedException>(() => file.Crc);
+        Assert.Throws<ObjectDisposedException>(() => file.Open());
+        Assert.Throws<ObjectDisposedException>(() => file.Delete());
+        Assert.Throws<ObjectDisposedException>(() => file.Validate());
+    }
 
-		[Fact]
-	public void File_Delete_FromDriveRemovesFileAndInvalidatesIt()
-	{
-		string contents = "This is a small file contents.";
-		using var archive = MockParser.CreateArchive(SgaMode.Write, new("archive", [
+    [Fact]
+    public void File_Delete_FromDriveRemovesFileAndInvalidatesIt()
+    {
+        string contents = "This is a small file contents.";
+        using var archive = MockParser.CreateArchive(SgaMode.Write, new("archive", [
             new TestDrive
             {
                 Name = "Drive",
                 Alias = "alias",
                 Files = [new TestFile {
-					Name = "file1.txt",
-					FileContent = contents
-				}]
+                    Name = "file1.txt",
+                    FileContent = contents
+                }]
             }
         ], [
-			new TestDrive
+            new TestDrive
             {
                 Name = "Drive",
                 Alias = "alias"
             }
-		]));
+        ]));    
 
         var drive = Assert.IsType<SgaDrive>(archive.GetDrive("Drive"));
         var file = Assert.IsType<SgaFile>(drive.Contents.Single());
 
-		file.Delete();
+        file.Delete();
 
-		Assert.Empty(drive.Contents);
-		Assert.Null(file.Parent);
-		Assert.Null(file.Drive);
-		Assert.Throws<ObjectDisposedException>(() => file.Name);
-		Assert.Throws<ObjectDisposedException>(() => file.Path);
-		Assert.Throws<ObjectDisposedException>(() => file.StorageType);
-		Assert.Throws<ObjectDisposedException>(() => file.VerificationType);
-		Assert.Throws<ObjectDisposedException>(() => file.Size);
-		Assert.Throws<ObjectDisposedException>(() => file.CompressedSize);
-		Assert.Throws<ObjectDisposedException>(() => file.Modified);
-		Assert.Throws<ObjectDisposedException>(() => file.Crc);
-		Assert.Throws<ObjectDisposedException>(() => file.Open());
-		Assert.Throws<ObjectDisposedException>(() => file.Delete());
+        Assert.Empty(drive.Contents);
+        Assert.Null(file.Parent);
+        Assert.Null(file.Drive);
+        Assert.Throws<ObjectDisposedException>(() => file.Name);
+        Assert.Throws<ObjectDisposedException>(() => file.Path);
+        Assert.Throws<ObjectDisposedException>(() => file.StorageType);
+        Assert.Throws<ObjectDisposedException>(() => file.VerificationType);
+        Assert.Throws<ObjectDisposedException>(() => file.Size);
+        Assert.Throws<ObjectDisposedException>(() => file.CompressedSize);
+        Assert.Throws<ObjectDisposedException>(() => file.Modified);
+        Assert.Throws<ObjectDisposedException>(() => file.Crc);
+        Assert.Throws<ObjectDisposedException>(() => file.Open());
+        Assert.Throws<ObjectDisposedException>(() => file.Delete());
+        Assert.Throws<ObjectDisposedException>(() => file.Validate());
 	}
 }

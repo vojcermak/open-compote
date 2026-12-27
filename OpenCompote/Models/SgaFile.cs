@@ -68,6 +68,18 @@ public class SgaFile: SgaEntry
             ThrowIfDeleted();
             return _verificationType;
         }
+
+        set{
+            ThrowIfDeleted();
+            if(Drive!.Archive.Mode == SgaMode.Read)
+                throw new InvalidOperationException("Writing is not supported.");
+            if(_isOpen)
+                throw new IOException("Cannot change verification type when file is open.");
+            if( value != null && !Enum.IsDefined((VerificationType)value))
+                throw new ArgumentOutOfRangeException(nameof(value));
+            
+            _verificationType = value;
+        }
     }
 
     /// <summary>
@@ -153,9 +165,11 @@ public class SgaFile: SgaEntry
         Parent = parent;
         _modified = drive!.Archive!._timeProvider.GetLocalNow();
         _crc = 0;
-        _verificationType = null;
     }
 
+    /// <summary>
+    /// SGA V2-V5 Constructor
+    /// </summary>
     internal SgaFile(
         string name, 
         StorageType type,
@@ -165,8 +179,7 @@ public class SgaFile: SgaEntry
         DateTimeOffset? modified,
         uint? crc,
         SgaDrive drive,
-        SgaFolder? parent,
-        VerificationType? verificationType = null
+        SgaFolder? parent
     )
     {
         _dataOffset = dataOffset;
@@ -178,7 +191,35 @@ public class SgaFile: SgaEntry
         Parent = parent;
         _modified = modified;
         _crc = crc;
+        _isInStream = true;
+    }
+
+    /// <summary>
+    /// SGA V7+ Constructor
+    /// </summary>
+    internal SgaFile(
+        string name, 
+        StorageType type,
+        VerificationType verificationType,
+        uint dataOffset,
+        uint compressedSize,
+        uint size,
+        DateTimeOffset modified,
+        uint crc,
+        SgaDrive drive,
+        SgaFolder? parent
+    )
+    {
+        _dataOffset = dataOffset;
+        _name = name;
+        _storageType = type;
         _verificationType = verificationType;
+        _compressedSize = compressedSize;
+        _size = size;
+        Drive = drive;
+        Parent = parent;
+        _modified = modified;
+        _crc = crc;
         _isInStream = true;
     }
 
@@ -214,6 +255,17 @@ public class SgaFile: SgaEntry
 
     /// <summary>
     /// Validates if file contains is valid.
+    /// 
+    /// - IF file is unchanged
+    ///     - IF Archive.Version smaller then V7
+    ///         - CRC is present -> VALIDATE USING CRC
+    ///         - CRC is not present -> NotSupported
+    ///     - IF Archive.Version >= V7
+    ///         - Verification type == None -> NotConfigured
+    ///         - Verification type == Crc -> VALIDATE USING CRC
+    ///         - Verification type is something else -> VALIDATE USING BLOCK VALIDATION
+    /// - IF file is Open for editing or changed -> NotSupported
+    /// 
     /// </summary>
     /// <returns></returns>
     public ValidationStatus Validate()

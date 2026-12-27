@@ -223,14 +223,14 @@ public class SgaV7Parser : ISgaParser
 
                     SgaFile currentFile = new SgaFile(fileName,
                                                       storageType,
+                                                      verificationType,
                                                       fileRecord.RawDataOffset,
                                                       fileRecord.CompressedSize,
                                                       fileRecord.Size,
                                                       modifiedDate,
                                                       fileRecord.CRC,
                                                       newDrive,
-                                                      currentFolder,
-                                                      verificationType);
+                                                      currentFolder);
                     if(currentFolder == null)
                         newDrive._entries.Add(fileName, currentFile);
                     else
