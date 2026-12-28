@@ -93,7 +93,7 @@ public class MockParser : ISgaParser
             SgaFile file;
             if(version >= SgaVersion.V7 && testFile.VerificationType is VerificationType verificationType)
             {
-                file = new SgaFile(testFile.Name, testFile.StorageType, verificationType, dataOffset, compressedSize, size, testFile.Modified, crc ?? 0, drive, parent);
+                file = new SgaFile(testFile.Name, testFile.StorageType, verificationType, dataOffset, compressedSize, size, testFile.Modified, crc ?? 0, [], drive, parent);
             }
             else
             {

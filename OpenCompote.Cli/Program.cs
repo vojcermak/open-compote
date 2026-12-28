@@ -56,6 +56,7 @@ using (SgaArchive archive = SgaArchiveFile.Open(sgaPath, SgaMode.Read))
             if (entry is SgaFile file)
             {
                 Console.WriteLine(new string(' ', item.Item2 *2) + $"    File: {file.Name} - Type: {file.StorageType} - Verification: {file.VerificationType} - Size: {file.Size} - Modified: {file.Modified?.ToLocalTime()} - CRC: {file.Crc:X8}");
+                Console.WriteLine(new string(' ', item.Item2 *2) + $"    Validation result: {file.Validate()}");
                 // if dump folder is specified export all files to there.
             }
             else if (entry is SgaFolder folder)
