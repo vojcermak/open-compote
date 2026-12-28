@@ -52,6 +52,28 @@ internal static class ParserUtils
         return hash.GetHashAndReset();
     }
 
+    public static byte[] ReadHashList(Span<byte> hashBlock, VerificationType verificationType, uint hashOffset, uint compressedSize, uint blockSize)
+    {
+        // If verification type is not block or is invalid return an empty array
+        if(!Enum.IsDefined(verificationType) ||
+           verificationType == VerificationType.None||
+           verificationType == VerificationType.Crc)
+           return [];
+
+        // Calculate the number of blocks
+        uint blockCount = compressedSize / blockSize + (compressedSize % blockSize == 0 ? 0u : 1u);
+
+        int hashSize = verificationType switch
+        {
+            VerificationType.CrcBlocks => 4, // The size of CRC-32 in bytes
+            VerificationType.Md5Blocks => 16, // The size of Md5 digest in bytes
+            VerificationType.Sha1Blocks => 20, // The size of Sha1 digest in bytes
+            _ => throw new InvalidDataException()
+        };
+
+        return hashBlock.Slice((int)hashOffset, (int)(hashSize * blockCount)).ToArray();
+    }
+
     public static uint ConvertToSgaTimestamp(DateTimeOffset? value)
     {
         if (value is null)

@@ -1,6 +1,5 @@
 using System.IO.Compression;
 using System.IO.Hashing;
-using System.Runtime.InteropServices;
 using OpenCompote.SGA.CustomStreams;
 
 namespace OpenCompote.SGA;
@@ -12,6 +11,7 @@ public class SgaFile: SgaEntry
 {
     private readonly bool _isInStream = false;
     private readonly uint _dataOffset;
+    private readonly byte[] _hashArray = [];
     private Stream? _fileContents;
     private bool _isOpen = false;
     private bool _hasChanged = false;
@@ -204,7 +204,7 @@ public class SgaFile: SgaEntry
     /// SGA V7+ Constructor
     /// </summary>
     internal SgaFile(
-        string name, 
+        string name,
         StorageType type,
         VerificationType verificationType,
         uint dataOffset,
@@ -212,6 +212,7 @@ public class SgaFile: SgaEntry
         uint size,
         DateTimeOffset modified,
         uint crc,
+        byte[] hashes,
         SgaDrive drive,
         SgaFolder? parent
     )
@@ -226,6 +227,7 @@ public class SgaFile: SgaEntry
         Parent = parent;
         _modified = modified;
         _crc = crc;
+        _hashArray = hashes;
         _isInStream = true;
     }
 
@@ -279,13 +281,13 @@ public class SgaFile: SgaEntry
         ThrowIfDeleted();
 
         if(_hasChanged ||
-           Drive.Archive.Version < SgaVersion.V7 && Crc == null ||
-           Drive.Archive.Version >= SgaVersion.V7 && VerificationType == null ||
-           Drive.Archive.Version >= SgaVersion.V7 && VerificationType == SGA.VerificationType.Crc && Crc == null
+           Drive!.Archive.Version < SgaVersion.V7 && Crc == null ||
+           Drive!.Archive.Version >= SgaVersion.V7 && VerificationType == null ||
+           Drive!.Archive.Version >= SgaVersion.V7 && VerificationType == SGA.VerificationType.Crc && Crc == null
         )
             return ValidationStatus.NotSupported;
         
-        if(Drive.Archive.Version < SgaVersion.V7)
+        if(Drive!.Archive.Version < SgaVersion.V7)
         {
             Stream contents = OpenReadOnly();
             
@@ -303,7 +305,7 @@ public class SgaFile: SgaEntry
             case SGA.VerificationType.None:
                 return ValidationStatus.NotConfigured;
             case SGA.VerificationType.Crc:
-                Stream contents = new ReadSubStream(Drive!.Archive!._archiveStream, _dataOffset, CompressedSize);
+                Stream contents = new ReadSubStream(Drive!.Archive._archiveStream, _dataOffset, CompressedSize);
                 
                 Crc32 crc = new Crc32();
                 crc.Append(contents);
