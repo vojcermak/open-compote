@@ -164,11 +164,12 @@ public class SgaFile: SgaEntry
         }
     }
 
-    internal SgaFile(string name, StorageType type, SgaDrive drive, SgaFolder? parent)
+    internal SgaFile(string name, StorageType storageType, VerificationType? verificationType, SgaDrive drive, SgaFolder? parent)
     {   
         Drive = drive;
         _name = name;
-        _storageType = type;
+        _storageType = storageType;
+        _verificationType = verificationType;
         Parent = parent;
         _modified = drive!.Archive!._timeProvider.GetLocalNow();
         _crc = 0;

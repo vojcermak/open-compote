@@ -148,21 +148,34 @@ public class SgaDrive
     /// <exception cref="ArgumentOutOfRangeException">The <paramref name="type"/> is invalid.</exception>
     public SgaFile AddFile(string name, StorageType type)
     {
+       return AddFile(name, type, null);
+    }
+
+    public SgaFile AddFile(string name, StorageType storageType, VerificationType verificationType)
+    {
+        return AddFile(name, storageType, (VerificationType?)verificationType);
+    }
+
+    private SgaFile AddFile(string name, StorageType storageType, VerificationType? verificationType)
+    {
         ThrowIfDeleted(); // Test if this folder was deleted.
         if(_archive!.Mode == SgaMode.Read)
             throw new InvalidOperationException("Writing is not supported in this mode.");
 
-        if (!Enum.IsDefined(type))
+        if (!Enum.IsDefined(storageType))
             throw new ArgumentOutOfRangeException("Invalid file storage type value.");
+        
+        if(verificationType != null && !Enum.IsDefined((VerificationType)verificationType))
+            throw new ArgumentOutOfRangeException("Invalid file verification type value.");
 
         string trimmedName = SgaNameValidator.ValidateEntryName(name);
 
-        SgaFile newFile = new SgaFile(trimmedName, type, this, null);
+        SgaFile newFile = new SgaFile(trimmedName, storageType, verificationType, this, null);
         
         if(!_entries.TryAdd(newFile.Name, newFile))
             throw new ArgumentException($"Sga entry named '{trimmedName}' already exists.");
         
-        return newFile;
+        return newFile; 
     }
 
     /// <summary>
