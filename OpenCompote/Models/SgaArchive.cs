@@ -112,7 +112,7 @@ public class SgaArchive: IDisposable
     }
 
     /// <summary>
-    /// Holds the information if the block size changed or not. Needed to invalidate the usage of validate function.
+    /// Holds the information if the block size changed or not. Needed to invalidate the usage of validate method.
     /// </summary>
     internal bool BlockSizeChanged { get; private set;} = false;
 

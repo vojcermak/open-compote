@@ -1,6 +1,6 @@
 namespace OpenCompote.SGA.Parsers.Structs;
 
-public readonly struct V7FileRecord(
+internal readonly struct V7FileRecord(
     uint nameOffset,
     uint rawDataOffset,
     uint compressSize,

@@ -1,6 +1,6 @@
 namespace OpenCompote.SGA.Parsers.Structs;
 
-public readonly struct V7DriveRecord(
+internal readonly struct V7DriveRecord(
   string driveAlias,
   string driveName,
   uint firstFolder,

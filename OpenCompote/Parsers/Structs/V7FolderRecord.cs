@@ -1,6 +1,6 @@
 namespace OpenCompote.SGA.Parsers.Structs;
 
-public readonly struct V7FolderRecord(
+internal readonly struct V7FolderRecord(
   uint nameOffset,
   uint firstFolder,
   uint lastFolder,

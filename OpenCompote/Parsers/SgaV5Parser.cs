@@ -4,7 +4,7 @@ using OpenCompote.SGA.Parsers.Structs;
 
 namespace OpenCompote.SGA.Parsers;
 
-public class SgaV5Parser : ISgaParser
+internal class SgaV5Parser : ISgaParser
 {
   // Archive record sizes
     private const int FILE_HEADER_SIZE = 196;

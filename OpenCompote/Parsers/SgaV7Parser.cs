@@ -3,7 +3,7 @@ using OpenCompote.SGA.Parsers.Structs;
 
 namespace OpenCompote.SGA.Parsers;
 
-public class SgaV7Parser : ISgaParser
+internal class SgaV7Parser : ISgaParser
 {
     // Archive record sizes
     private const int FILE_HEADER_SIZE = 152;
@@ -159,10 +159,7 @@ public class SgaV7Parser : ISgaParser
 
             while(stack.Count > 0)
             {
-                var item = stack.Dequeue();
-                V7FolderRecord currentRecord = item.Item1;
-                SgaFolder? parent = item.Item2;
-                bool isRoot = item.Item3;
+                var (currentRecord, parent, isRoot) = stack.Dequeue();
 
                 // Basic validation of the Folder/File records in the current record.
                 if(currentRecord.FirstFolder > folderList.Count)
@@ -220,7 +217,11 @@ public class SgaV7Parser : ISgaParser
                     DateTimeOffset modifiedDate = DateTimeOffset.FromUnixTimeSeconds(fileRecord.Modified);
                     StorageType storageType = ParserUtils.ParseStorageType(fileRecord.StorageType);
                     VerificationType verificationType = ParserUtils.ParseVerificationType(fileRecord.VerificationType);
-                    byte[] hashes = ParserUtils.ReadHashList(toc[(int)hashOffset..], verificationType, fileRecord.HashOffset, fileRecord.CompressedSize, (uint)archive._blockSize);
+                    byte[] hashes = ParserUtils.ReadHashList(toc[(int)hashOffset..],
+                                                             verificationType,
+                                                             fileRecord.HashOffset,
+                                                             fileRecord.CompressedSize,
+                                                             (uint)archive._blockSize);
 
                     SgaFile currentFile = new SgaFile(fileName,
                                                       storageType,
