@@ -1,5 +1,6 @@
 using System.IO.Compression;
 using System.IO.Hashing;
+using System.Security.Cryptography;
 using OpenCompote.SGA.CustomStreams;
 
 namespace OpenCompote.SGA;
@@ -316,9 +317,11 @@ public class SgaFile: SgaEntry
                 else
                     return ValidationStatus.Invalid;            
             case SGA.VerificationType.CrcBlocks:
+                return ValidateCrcBlocks();
             case SGA.VerificationType.Md5Blocks:
+                return ValidateMd5Blocks();
             case SGA.VerificationType.Sha1Blocks:
-                throw new NotImplementedException();
+                return ValidateSha1Blocks();
             default:
                 return ValidationStatus.NotSupported;
         }
@@ -461,6 +464,112 @@ public class SgaFile: SgaEntry
             if(hasChanged)
                 _modified = Drive!.Archive!._timeProvider.GetLocalNow();
         });
+    }
+
+    private const int MD5_DIGEST_LENGTH = 16;
+    private const int CRC_DIGEST_LENGTH = 4;
+    private const int SHA1_DIGEST_LENGTH = 20;
+
+    private ValidationStatus ValidateMd5Blocks()
+    {
+        using Stream contents = new ReadSubStream(Drive!.Archive._archiveStream, _dataOffset, CompressedSize);
+        using IncrementalHash hash = IncrementalHash.CreateHash(HashAlgorithmName.MD5);
+
+        byte[] buffer = GC.AllocateUninitializedArray<byte>(32 * 1024);
+        Span<byte> blockHash = stackalloc byte[MD5_DIGEST_LENGTH];
+
+        int hashOffset = 0;
+
+        while(contents.Position < contents.Length)
+        {
+            long remaining = Math.Min((long)Drive!.Archive._blockSize!, contents.Length - contents.Position);
+
+            while (remaining > 0)
+            {
+                int readSize = (int)Math.Min(buffer.Length, remaining);
+                int bytesRead = contents.Read(buffer, 0, readSize);
+                hash.AppendData(buffer.AsSpan(0, bytesRead));
+                remaining -= bytesRead;
+            }
+
+            hash.GetHashAndReset(blockHash);
+
+            Span<byte> ExpectedHash = _hashArray.AsSpan(hashOffset, MD5_DIGEST_LENGTH);
+            hashOffset += MD5_DIGEST_LENGTH;
+            
+            if(!ExpectedHash.SequenceEqual(blockHash))
+                return ValidationStatus.Invalid;
+        }
+
+        return ValidationStatus.Valid;
+    }
+
+    private ValidationStatus ValidateCrcBlocks()
+    {
+        using Stream contents = new ReadSubStream(Drive!.Archive._archiveStream, _dataOffset, CompressedSize);
+        Crc32 hash = new Crc32();
+
+        byte[] buffer = GC.AllocateUninitializedArray<byte>(32 * 1024);
+        Span<byte> blockHash = stackalloc byte[CRC_DIGEST_LENGTH];
+
+        int hashOffset = 0;
+
+        while(contents.Position < contents.Length)
+        {
+            long remaining = Math.Min((long)Drive!.Archive._blockSize!, contents.Length - contents.Position);
+
+            while (remaining > 0)
+            {
+                int readSize = (int)Math.Min(buffer.Length, remaining);
+                int bytesRead = contents.Read(buffer, 0, readSize);
+                hash.Append(buffer.AsSpan(0, bytesRead));
+                remaining -= bytesRead;
+            }
+
+            hash.GetHashAndReset(blockHash);
+
+            Span<byte> ExpectedHash = _hashArray.AsSpan(hashOffset, CRC_DIGEST_LENGTH);
+            hashOffset += CRC_DIGEST_LENGTH;
+            
+            if(!ExpectedHash.SequenceEqual(blockHash))
+                return ValidationStatus.Invalid;
+        }
+
+        return ValidationStatus.Valid; 
+    }
+
+    private ValidationStatus ValidateSha1Blocks()
+    {
+        using Stream contents = new ReadSubStream(Drive!.Archive._archiveStream, _dataOffset, CompressedSize);
+        using IncrementalHash hash = IncrementalHash.CreateHash(HashAlgorithmName.SHA1);
+
+        byte[] buffer = GC.AllocateUninitializedArray<byte>(32 * 1024);
+        Span<byte> blockHash = stackalloc byte[SHA1_DIGEST_LENGTH];
+
+        int hashOffset = 0;
+
+        while(contents.Position < contents.Length)
+        {
+            long remaining = Math.Min((long)Drive!.Archive._blockSize!, contents.Length - contents.Position);
+
+            while (remaining > 0)
+            {
+                int readSize = (int)Math.Min(buffer.Length, remaining);
+                int bytesRead = contents.Read(buffer, 0, readSize);
+                hash.AppendData(buffer.AsSpan(0, bytesRead));
+                remaining -= bytesRead;
+            }
+
+            hash.GetHashAndReset(blockHash);
+
+            Span<byte> ExpectedHash = _hashArray.AsSpan(hashOffset, SHA1_DIGEST_LENGTH);
+            hashOffset += SHA1_DIGEST_LENGTH;
+            
+            if(!ExpectedHash.SequenceEqual(blockHash))
+                return ValidationStatus.Invalid;
+        }
+
+        return ValidationStatus.Valid;
     }
 
 // ----------------------- Extending functions -----------------------
