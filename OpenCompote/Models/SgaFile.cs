@@ -283,6 +283,7 @@ public class SgaFile: SgaEntry
         if(_hasChanged ||
            Drive!.Archive.Version < SgaVersion.V7 && Crc == null ||
            Drive!.Archive.Version >= SgaVersion.V7 && VerificationType == null ||
+           Drive!.Archive.Version >= SgaVersion.V7 && Drive!.Archive.BlockSizeChanged ||
            Drive!.Archive.Version >= SgaVersion.V7 && VerificationType == SGA.VerificationType.Crc && Crc == null
         )
             return ValidationStatus.NotSupported;

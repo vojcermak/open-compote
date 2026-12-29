@@ -100,15 +100,21 @@ public class SgaArchive: IDisposable
     {
         get{
            ThrowIfDisposed();
-           return _blockSize; 
+           return _blockSize;
         }
         set{
             ThrowIfDisposed();
             if(_mode == SgaMode.Read)
                 throw new InvalidOperationException("Cannot write to an archive opened in read-only mode.");
+            BlockSizeChanged = true;
             _blockSize = value;
         }
     }
+
+    /// <summary>
+    /// Holds the information if the block size changed or not. Needed to invalidate the usage of validate function.
+    /// </summary>
+    internal bool BlockSizeChanged { get; private set;} = false;
 
     /// <summary>
     /// Initializes new instance of SgaArchive on the given empty stream in the specific mode, using specific SGA version, specifying whether to leave the stream open. 
