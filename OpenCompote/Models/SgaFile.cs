@@ -278,20 +278,20 @@ public class SgaFile: SgaEntry
     }
 
     /// <summary>
-    /// Validates if file contains is valid.
-    /// 
-    /// - IF file is unchanged
-    ///     - IF Archive.Version smaller then V7
-    ///         - CRC is present -> VALIDATE USING CRC
-    ///         - CRC is not present -> NotSupported
-    ///     - IF Archive.Version >= V7
-    ///         - Verification type == None -> NotConfigured
-    ///         - Verification type == Crc -> VALIDATE USING CRC
-    ///         - Verification type is something else -> VALIDATE USING BLOCK VALIDATION
-    /// - IF file is Open for editing or changed -> NotSupported
-    /// 
+    /// Validates the file contents against the archive's stored CRC or block hash data.
     /// </summary>
-    /// <returns></returns>
+    /// <returns>
+    /// <see cref="ValidationStatus.Valid"/> when validation succeeds,
+    /// <see cref="ValidationStatus.Invalid"/> when the contents differ,
+    /// <see cref="ValidationStatus.NotConfigured"/> when validation is disabled,
+    /// or <see cref="ValidationStatus.NotSupported"/> when validation cannot be performed.
+    /// </returns>
+    /// <remarks>
+    /// SGA archives before <see cref="SgaVersion.V7"/> use the CRC-32 value if the <see cref="Crc"/> property is present.
+    /// V7 and newer archives use the configured <see cref="VerificationType"/>, which may validate the entire file or individual blocks.
+    /// Validation is not supported if the file or the <see cref="SgaArchive.BlockSize"/> changed, verification data is missing.
+    /// </remarks>
+    /// <exception cref="ObjectDisposedException">This file was deleted or the parent archive has been disposed.</exception>
     public ValidationStatus Validate()
     {
         ThrowIfDeleted();
