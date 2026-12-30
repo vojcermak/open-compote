@@ -273,7 +273,7 @@ public class SgaDrive
 
     private void ThrowIfDeleted()
     {
-        ObjectDisposedException.ThrowIf(_archive == null, this);
+        ObjectDisposedException.ThrowIf(_archive is null, this);
         _archive.ThrowIfDisposed();
     }
 

@@ -24,7 +24,7 @@ public class SgaFolder: SgaEntry
     {   
         _entries = new Dictionary<string, SgaEntry>(StringComparer.OrdinalIgnoreCase);
         _contentCollection = _entries.Values;
-        Drive = drive;
+        _drive = drive;
         Parent = parent;
 
         _name = path.Split('\\').Last();
@@ -44,12 +44,12 @@ public class SgaFolder: SgaEntry
     public SgaFolder AddFolder(string name)
     {
         ThrowIfDeleted(); // Test if this folder was deleted.
-        if(Drive!.Archive.Mode == SgaMode.Read)
+        if(Drive.Archive.Mode == SgaMode.Read)
             throw new InvalidOperationException("Writing is not supported in this mode.");
 
         string trimmedName = SgaNameValidator.ValidateEntryName(name);
         
-        SgaFolder newFolder = new SgaFolder(Path + '\\' + trimmedName, Drive!, this);
+        SgaFolder newFolder = new SgaFolder(Path + '\\' + trimmedName, Drive, this);
         
         if(!_entries.TryAdd(trimmedName, newFolder))
             throw new ArgumentException($"Sga entry named '{trimmedName}' already exists.");
@@ -165,7 +165,7 @@ public class SgaFolder: SgaEntry
     {
         ThrowIfDeleted();
 
-        if(Drive!.Archive.Mode == SgaMode.Read)
+        if(Drive.Archive.Mode == SgaMode.Read)
             throw new InvalidOperationException("Deleting is not supported in this mode.");
 
         foreach (var item in _entries.Values)
@@ -183,7 +183,7 @@ public class SgaFolder: SgaEntry
         }
         
         Parent = null;
-        Drive = null;   
+        _drive = null;   
     }
 
     // ------------------------ Extending functions ------------------------

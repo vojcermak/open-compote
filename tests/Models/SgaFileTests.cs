@@ -519,7 +519,7 @@ public class SgaFileTests
 
         Assert.Empty(folder.Contents);
         Assert.Null(file.Parent);
-        Assert.Null(file.Drive);
+        Assert.Throws<ObjectDisposedException>(() => file.Drive);
         Assert.Throws<ObjectDisposedException>(() => file.Name);
         Assert.Throws<ObjectDisposedException>(() => file.Path);
         Assert.Throws<ObjectDisposedException>(() => file.StorageType);
@@ -562,7 +562,7 @@ public class SgaFileTests
 
         Assert.Empty(drive.Contents);
         Assert.Null(file.Parent);
-        Assert.Null(file.Drive);
+        Assert.Throws<ObjectDisposedException>(() => file.Drive);
         Assert.Throws<ObjectDisposedException>(() => file.Name);
         Assert.Throws<ObjectDisposedException>(() => file.Path);
         Assert.Throws<ObjectDisposedException>(() => file.StorageType);

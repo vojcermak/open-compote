@@ -309,7 +309,7 @@ public class SgaFolderTests
 
         Assert.Empty(parent.Contents);
         Assert.Null(child.Parent);
-        Assert.Null(child.Drive);
+        Assert.Throws<ObjectDisposedException>(() => child.Drive);
         Assert.Throws<ObjectDisposedException>(() => child.Name);
         Assert.Throws<ObjectDisposedException>(() => child.Path);
         Assert.Throws<ObjectDisposedException>(() => child.Contents);
@@ -344,7 +344,7 @@ public class SgaFolderTests
         folder.Delete();
 
         Assert.Empty(drive.Contents);
-        Assert.Null(folder.Drive);
+        Assert.Throws<ObjectDisposedException>(() => folder.Drive);
         Assert.Throws<ObjectDisposedException>(() => folder.Name);
         Assert.Throws<ObjectDisposedException>(() => folder.Path);
         Assert.Throws<ObjectDisposedException>(() => folder.Contents);
@@ -395,11 +395,11 @@ public class SgaFolderTests
 
         Assert.Throws<ObjectDisposedException>(() => file.Path);
         Assert.Throws<ObjectDisposedException>(() => file.Name);
-        Assert.Null(file.Drive);
+        Assert.Throws<ObjectDisposedException>(() => file.Drive);
 
         Assert.Throws<ObjectDisposedException>(() => subFolder.Path);
         Assert.Throws<ObjectDisposedException>(() => subFolder.Name);
-        Assert.Null(subFolder.Drive);
+        Assert.Throws<ObjectDisposedException>(() => subFolder.Drive);
     }
 
     // ==================== GetEntry Tests ====================
