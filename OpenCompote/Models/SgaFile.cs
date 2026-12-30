@@ -24,7 +24,7 @@ public class SgaFile: SgaEntry
     private uint? _crc;
 
     /// <summary>
-    /// Gets or sets the file's storage type.
+    /// Gets or sets the file storage type.
     /// </summary>
     /// <exception cref="ObjectDisposedException">This file was deleted or the parent archive has been disposed.</exception>
     /// <exception cref="InvalidOperationException">The archive is opened in read-only mode.</exception>
@@ -66,6 +66,17 @@ public class SgaFile: SgaEntry
         }
     }
 
+    /// <summary>
+    /// Gets or sets the file verification type.
+    /// </summary>
+    /// <exception cref="ObjectDisposedException">This file was deleted or the parent archive has been disposed.</exception>
+    /// <exception cref="InvalidOperationException">The archive is opened in read-only mode.</exception>
+    /// <exception cref="IOException">The entry is currently open for writing and verification type cannot be changed.</exception>
+    /// <exception cref="ArgumentOutOfRangeException">The new value is <see langword="null"/> or is not a valid option for <see cref="SGA.VerificationType"/>.</exception>
+    /// <remarks>
+    /// This value is available only for SGA <see cref="SgaVersion.V7"/> and newer archives. Older archive versions does not support verification type.
+    /// Accessing this property on unsupported versions will always return <see langword="null"/>.
+    /// </remarks>
     public VerificationType? VerificationType
     {
         get{
@@ -79,7 +90,9 @@ public class SgaFile: SgaEntry
                 throw new InvalidOperationException("Writing is not supported.");
             if(_isOpen)
                 throw new IOException("Cannot change verification type when file is open.");
-            if(value != null && !Enum.IsDefined((VerificationType)value))
+            if(Drive.Archive.Version < SgaVersion.V7)
+                throw new NotSupportedException("Verification type is only supported for SGA V7 and newer.");
+            if(value is null || !Enum.IsDefined((VerificationType)value))
                 throw new ArgumentOutOfRangeException(nameof(value));
             if(_verificationType == value)
                 return;

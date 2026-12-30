@@ -400,20 +400,7 @@ public class SgaFileTests
 
         Assert.Equal(verificationType, file.VerificationType);
     }
-
-    [Fact]
-    public void File_VerificationType_CanBeCleared()
-    {
-        var initial = new TestFile { Name = "file.txt", VerificationType = VerificationType.None };
-        var expected = new TestFile { Name = "file.txt" };
-        using var archive = CreateArchiveWithFile(SgaMode.Write, SgaVersion.V7, initial, expected);
-        var file = GetOnlyFile(archive);
-
-        file.VerificationType = null;
-
-        Assert.Null(file.VerificationType);
-    }
-
+    
     [Fact]
     public void File_VerificationType_RejectsInvalidValue()
     {
