@@ -164,14 +164,15 @@ public class SgaFile: SgaEntry
         }
     }
 
-    internal SgaFile(string name, StorageType storageType, VerificationType? verificationType, SgaDrive drive, SgaFolder? parent)
+    internal SgaFile(string name, StorageType storageType, VerificationType verificationType, SgaDrive drive, SgaFolder? parent)
     {   
         Drive = drive;
         _name = name;
         _storageType = storageType;
-        _verificationType = verificationType;
+        // If the archive is from a version which does not support verification type set it to null, else set it to provided value.
+        _verificationType = drive.Archive.Version >= SgaVersion.V7 ? verificationType : null;
         Parent = parent;
-        _modified = drive!.Archive!._timeProvider.GetLocalNow();
+        _modified = drive.Archive._timeProvider.GetLocalNow();
         _crc = 0;
     }
 

@@ -96,6 +96,19 @@ public class SgaArchive: IDisposable
         }
     }
 
+    /// <summary>
+    /// Gets or sets the archive block size.
+    /// </summary>
+    /// <exception cref="ObjectDisposedException">The archive was already closed.</exception>
+    /// <exception cref="InvalidOperationException">Setter throws this exception when the archive was opened in read-only mode.</exception>
+    /// <exception cref="NotSupportedException">
+    /// Setter throws this exception when you try to set the value to an archive which version does not support file block error correction.
+    /// </exception>
+    /// <exception cref="ArgumentOutOfRangeException">Setter throws this exception when the new value is <see langword="null"/> or 0.</exception>
+    /// <remarks>
+    /// This value is available only for SGA <see cref="SgaVersion.V7"/> and newer archives. Older archive versions does not support block size.
+    /// Accessing this property on unsupported versions will always return <see langword="null"/>.
+    /// </remarks>
     public uint? BlockSize
     {
         get{
@@ -104,8 +117,14 @@ public class SgaArchive: IDisposable
         }
         set{
             ThrowIfDisposed();
+            
             if(_mode == SgaMode.Read)
                 throw new InvalidOperationException("Cannot write to an archive opened in read-only mode.");
+            if(Version < SgaVersion.V7)
+                throw new NotSupportedException("Block size is only supported for SGA V7 and newer.");
+            if(value is null || value == 0)
+                throw new ArgumentOutOfRangeException(nameof(value), "Block size must be greater than zero.");
+            
             BlockSizeChanged = true;
             _blockSize = value;
         }

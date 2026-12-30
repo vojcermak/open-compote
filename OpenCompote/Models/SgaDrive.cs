@@ -138,25 +138,43 @@ public class SgaDrive
     /// <summary>
     /// Creates an empty <see cref="SgaFile"/> in this drive.
     /// </summary>
-    /// <param name="name">The name of the new file. File name must be a valid sga name. for more info see <see href="/examples/naming.html">File/Folder naming restrictions</see>.</param>
+    /// <param name="name">
+    /// The name of the new file. File name must be a valid sga name. for more info see <see href="/examples/naming.html">File/Folder naming restrictions</see>.
+    /// </param>
     /// <param name="type">The storage type of the new file.</param>
     /// <returns>New empty file.</returns>
     /// <exception cref="InvalidOperationException">The parent SGA archive was open in readonly mode.</exception>
-    /// <exception cref="ObjectDisposedException">The parent SGA archive has been disposed, or drive is deleted.</exception>
+    /// <exception cref="ObjectDisposedException">The parent SGA archive has been disposed, or the current drive is deleted.</exception>
     /// <exception cref="ArgumentException">The <paramref name="name"/> is not a valid sga file name, or entry with this name already exists in this drive.</exception>
     /// <exception cref="ArgumentNullException">The <paramref name="name"/> is <see langword="null"/>.</exception>
     /// <exception cref="ArgumentOutOfRangeException">The <paramref name="type"/> is invalid.</exception>
+    /// <remarks>
+    /// The value of <see cref="SgaFile.VerificationType"/> property will use <see cref="VerificationType.None"/> as default for versions supporting file verifications.
+    /// </remarks>
     public SgaFile AddFile(string name, StorageType type)
     {
-       return AddFile(name, type, null);
+       return AddFile(name, type, VerificationType.None);
     }
 
+    /// <summary>
+    /// Creates an empty <see cref="SgaFile"/> with verification type in this drive.
+    /// </summary>
+    /// <param name="name">
+    /// The name of the new file. File name must be a valid sga name. for more info see <see href="/examples/naming.html">File/Folder naming restrictions</see>.
+    /// </param>
+    /// <param name="storageType">The storage type of the new file.</param>
+    /// <param name="verificationType">The verification type of the new file.</param>
+    /// <returns>New empty file.</returns>
+    /// <exception cref="InvalidOperationException">The parent SGA archive was open in readonly mode.</exception>
+    /// <exception cref="ObjectDisposedException">The parent SGA archive has been disposed, or the current drive is deleted.</exception>
+    /// <exception cref="ArgumentException">The <paramref name="name"/> is not a valid sga file name, or entry with this name already exists in this drive.</exception>
+    /// <exception cref="ArgumentNullException">The <paramref name="name"/> is <see langword="null"/>.</exception>
+    /// <exception cref="ArgumentOutOfRangeException">The <paramref name="storageType"/> or <paramref name="verificationType"/> is invalid.</exception>
+    /// <remarks>
+    /// The <paramref name="verificationType"/> only works with <see cref="SgaVersion.V7"/> and newer archives. 
+    /// For older versions this parameter is ignored and the <see cref="SgaFile.VerificationType"/> will be set to <see langword="null"/>.
+    /// </remarks>
     public SgaFile AddFile(string name, StorageType storageType, VerificationType verificationType)
-    {
-        return AddFile(name, storageType, (VerificationType?)verificationType);
-    }
-
-    private SgaFile AddFile(string name, StorageType storageType, VerificationType? verificationType)
     {
         ThrowIfDeleted(); // Test if this folder was deleted.
         if(_archive!.Mode == SgaMode.Read)
@@ -165,7 +183,7 @@ public class SgaDrive
         if (!Enum.IsDefined(storageType))
             throw new ArgumentOutOfRangeException("Invalid file storage type value.");
         
-        if(verificationType != null && !Enum.IsDefined((VerificationType)verificationType))
+        if(!Enum.IsDefined(verificationType))
             throw new ArgumentOutOfRangeException("Invalid file verification type value.");
 
         string trimmedName = SgaNameValidator.ValidateEntryName(name);
@@ -175,7 +193,7 @@ public class SgaDrive
         if(!_entries.TryAdd(newFile.Name, newFile))
             throw new ArgumentException($"Sga entry named '{trimmedName}' already exists.");
         
-        return newFile; 
+        return newFile;
     }
 
     /// <summary>
