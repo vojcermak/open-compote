@@ -1,6 +1,4 @@
-﻿using System.Buffers.Binary;
-using System.Collections.ObjectModel;
-using OpenCompote.SGA.Parsers;
+﻿using OpenCompote.SGA.Parsers;
 
 namespace OpenCompote.SGA;
 
@@ -266,11 +264,15 @@ public class SgaArchive: IDisposable
                 case SgaMode.Write:
 
                     // When the archive is changed i need to write to a temp stream first and the move it to the target stream.
-                    // Preallocate the change stream to a reasonable default. in this case the size of the target stream.
-                    var writeStream = new MemoryStream((int)_archiveStream.Length);
+                    var writeStream = new MemoryStream();
                     _parser.Write(this, writeStream);
+
+                    // Ensure that both stream positions are at the start of a file.
                     writeStream.Position = 0;
-                    writeStream.CopyTo(_archiveStream);
+                    _archiveStream.Position = 0;
+                    
+                    writeStream.CopyTo(_archiveStream); // copies the new contents to the archive stream
+                    _archiveStream.SetLength(writeStream.Length); // Force the file length to be the same as the temp length.
                     break;
             }
         }

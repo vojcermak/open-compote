@@ -246,6 +246,200 @@ internal class SgaV7Parser : ISgaParser
 
     public void Write(SgaArchive archive, Stream sgaStream)
     {
-        throw new NotImplementedException();
+        List<DriveRecord> driveList = new List<DriveRecord>();
+        List<FolderWriterRecord> folderList = new List<FolderWriterRecord>();
+        List<SgaFile> fileList = new List<SgaFile>();
+
+        // Traverse drives and append their folder trees
+        foreach (var drive in archive.Drives)
+        {
+            var stack = new Stack<FolderWriterRecord>();
+            ushort firstFolder = (ushort)folderList.Count;
+            ushort firstFile = (ushort)fileList.Count;
+
+            FolderWriterRecord folderTest = new FolderWriterRecord(null, drive);
+            stack.Push(folderTest);
+            folderList.Add(folderTest);
+
+            while (stack.Count > 0)
+            {
+                var f = stack.Pop();
+                f.FirstFolder = (ushort)folderList.Count;
+                f.FirstFile = (ushort)fileList.Count;
+                
+                IReadOnlyCollection<SgaEntry> Contents;
+                if(f.Drive != null)
+                    Contents = f.Drive.Contents;
+                else
+                    Contents = f.Folder!.Contents;
+
+                // Add files of this folder (collect now but add their names later)
+                foreach (var e in Contents)
+                {
+                    if (e is SgaFile sf)
+                    {
+                        // record file will be appended to fileList, but we also need to keep mapping for names
+                        fileList.Add(sf);
+                    }
+
+                    if (e is SgaFolder childFolder)
+                    {
+                        FolderWriterRecord child = new FolderWriterRecord(childFolder, null);
+                        folderList.Add(child);
+                    }
+                }
+
+                for(int i = folderList.Count-1; i >= f.FirstFolder; i--)
+                    stack.Push(folderList[i]);
+
+                f.LastFolder = (ushort)folderList.Count;
+                f.LastFile = (ushort)fileList.Count;
+                
+            }
+            driveList.Add(new DriveRecord(drive.Alias, drive.Name, firstFolder, (ushort)folderList.Count, firstFile ,(ushort)fileList.Count, 0));
+        }
+        
+        using var nameBuffer = new MemoryStream();
+        
+        uint folderOffset = (uint)(TOC_HEADER_SIZE + driveList.Count * DRIVE_SIZE);
+        uint fileOffset = folderOffset + (uint)folderList.Count * FOLDER_SIZE;
+        uint nameOffset = fileOffset + (uint)fileList.Count * FILE_SIZE;
+
+        if(archive._blockSize is null || archive._blockSize == 0)
+            throw new InvalidDataException("Archive block size is null or 0.");
+
+        uint blockSize = (uint)archive._blockSize;
+
+        // Create TOC buffer
+        Span<byte> toc = stackalloc byte[(int)nameOffset];
+
+        // Write TOC Header
+        BinaryPrimitives.WriteUInt32LittleEndian(toc[..4],    TOC_HEADER_SIZE);         // Drive offset
+        BinaryPrimitives.WriteUInt32LittleEndian(toc[4..8],   (uint)driveList.Count);   // Drive count
+        BinaryPrimitives.WriteUInt32LittleEndian(toc[8..12],  folderOffset);            // Folder offset
+        BinaryPrimitives.WriteUInt32LittleEndian(toc[12..16], (uint)folderList.Count);  // Folder count
+        BinaryPrimitives.WriteUInt32LittleEndian(toc[16..20], fileOffset);              // File offset
+        BinaryPrimitives.WriteUInt32LittleEndian(toc[20..24], (uint)fileList.Count);    // File count
+        BinaryPrimitives.WriteUInt32LittleEndian(toc[24..28], nameOffset);              // Name offset
+        BinaryPrimitives.WriteUInt32LittleEndian(toc[28..32], (uint)(folderList.Count + fileList.Count)); // Name count
+        BinaryPrimitives.WriteUInt32LittleEndian(toc[36..40], blockSize);               // Block size (skipped offset for now)
+
+        int tocOffset = TOC_HEADER_SIZE;
+
+        // Write drives
+        foreach (var drive in driveList)
+        {
+            System.Text.Encoding.UTF8.GetBytes(drive.DriveAlias, toc[tocOffset..(tocOffset + 64)]);
+            System.Text.Encoding.UTF8.GetBytes(drive.DriveName, toc[(tocOffset + 64)..(tocOffset + 128)]);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 128)..(tocOffset + 132)], drive.FirstFolder);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 132)..(tocOffset + 136)], drive.LastFolder);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 136)..(tocOffset + 140)], drive.FirstFile);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 140)..(tocOffset + 144)], drive.LastFile);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 144)..(tocOffset + 148)], drive.FirstFolder);
+
+            tocOffset += DRIVE_SIZE;
+        }
+
+        // Write folders
+        foreach (var f in folderList)
+        {
+            uint folderNameOffset = (uint)nameBuffer.Position;
+
+            string folderName = "";
+            if(f.Folder is not null)
+            {
+                string fullPath = f.Folder.Path;
+                folderName = fullPath[(fullPath.IndexOf(":\\") + 2)..];
+            }
+
+            ParserUtils.WriteDynamicString(nameBuffer, folderName);
+
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[tocOffset..(tocOffset + 4)],   folderNameOffset);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 4)..(tocOffset + 8)],f.FirstFolder);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 8)..(tocOffset + 12)], f.LastFolder);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 12)..(tocOffset + 16)], f.FirstFile);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 16)..(tocOffset + 20)], f.LastFile);
+
+            tocOffset += FOLDER_SIZE;
+        }
+
+        uint dataOffset = 0; // Set data offset counter to 0.
+        uint hashOffset = 0; // Set hash offset counter to 0.
+        
+        // Write Files
+        foreach (var f in fileList)
+        {
+            uint folderNameOffset = (uint)nameBuffer.Position;
+            // If verification type is set to Crc or None the hahs offset should be 0.
+            uint finalHashOffset = f.VerificationType <= VerificationType.Crc ? 0 : hashOffset; 
+
+            ParserUtils.WriteDynamicString(nameBuffer, f.Name);
+
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[tocOffset..(tocOffset + 4)], folderNameOffset);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 4)..(tocOffset + 8)], dataOffset);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 8)..(tocOffset + 12)], f.CompressedSize);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 12)..(tocOffset + 16)], f.Size);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 16)..(tocOffset + 20)], ParserUtils.ConvertToSgaTimestamp(f.Modified));
+            toc[tocOffset + 20] = ParserUtils.WriteVerificationType(f.VerificationType ?? VerificationType.None);
+            toc[tocOffset + 21] = ParserUtils.WriteStorageTypeByte(f.StorageType);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 22)..(tocOffset + 26)], f.Crc ?? 0);
+            BinaryPrimitives.WriteUInt32LittleEndian(toc[(tocOffset + 26)..(tocOffset + 30)], finalHashOffset);
+
+            tocOffset += FILE_SIZE;
+            dataOffset += f.CompressedSize;
+            uint blockCount = f.CompressedSize / blockSize + (f.CompressedSize % blockSize == 0 ? 0u : 1u);
+
+            switch (f.VerificationType)
+            {
+                case VerificationType.CrcBlocks:
+                    hashOffset += blockCount * 4;
+                    break;
+                case VerificationType.Md5Blocks:
+                    hashOffset += blockCount * 16;
+                    break;
+                case VerificationType.Sha1Blocks:
+                    hashOffset += blockCount * 20;
+                    break;
+                case VerificationType.None:
+                case VerificationType.Crc:
+                default:
+                    break;
+            }
+        }
+
+        // Write the missing hash offset to the TOC
+        BinaryPrimitives.WriteUInt32LittleEndian(toc[32..36], (uint)nameBuffer.Length + nameOffset);
+        
+        uint tocSize = (uint)nameBuffer.Length + nameOffset + hashOffset;
+
+        // Create file header:
+        Span<byte> fileHeader = stackalloc byte[FILE_HEADER_SIZE];
+
+        "_ARCHIVE"u8.CopyTo(fileHeader);                                                    // Magic word
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[8..12], (uint)archive.Version); // SGA version
+        System.Text.Encoding.Unicode.GetBytes(archive.ArchiveName, fileHeader[12..140]);    // Archive name
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[140..144], tocSize);            // TOC size
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[144..148], tocSize + FILE_HEADER_SIZE + 256); // Data Offset
+        BinaryPrimitives.WriteUInt32LittleEndian(fileHeader[148..152], I32_PLATFORM);       // Platform
+
+        // Write the file header to the fileStream:
+        sgaStream.Write(fileHeader);
+
+        // Write the TOC to the file stream.
+        sgaStream.Write(toc);
+        nameBuffer.Position = 0;
+        nameBuffer.CopyTo(sgaStream);
+        sgaStream.Position += hashOffset + 256; // move the stream position to the start of the data block.
+
+
+        byte[] buffer = GC.AllocateUninitializedArray<byte>(32 * 1024);
+
+        // Write the actual content of the files.
+        foreach(var file in fileList)
+        {
+            // Do not write file metadata if they were not present in the original file.
+
+            //ParserUtils.WriteFileContents(file, sgaStream, null, buffer);
+        }
     }
 }

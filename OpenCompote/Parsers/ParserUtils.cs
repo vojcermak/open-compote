@@ -124,6 +124,17 @@ internal static class ParserUtils
         };
     }
 
+    public static byte WriteStorageTypeByte(StorageType storageType)
+    {
+        return storageType switch
+        {
+            StorageType.Uncompress => 0,
+            StorageType.StreamCompress => 1,
+            StorageType.BufferCompress => 2,
+            _ => throw new InvalidDataException("File Storage flag invalid.")
+        };
+    }
+
     public static VerificationType ParseVerificationType(byte storageType)
     {
         return storageType switch
@@ -133,7 +144,20 @@ internal static class ParserUtils
             2 => VerificationType.CrcBlocks,
             3 => VerificationType.Md5Blocks,
             4 => VerificationType.Sha1Blocks,
-            _ => throw new InvalidDataException("File Storage flag invalid."),
+            _ => throw new InvalidDataException("File verification flag invalid."),
+        };
+    }
+
+    public static byte WriteVerificationType(VerificationType verificationType)
+    {
+        return verificationType switch
+        {
+            VerificationType.None => 0,
+            VerificationType.Crc => 1,
+            VerificationType.CrcBlocks => 2,
+            VerificationType.Md5Blocks => 3,
+            VerificationType.Sha1Blocks => 4,
+            _ => throw new InvalidDataException("File verification flag invalid."),
         };
     }
 
