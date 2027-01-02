@@ -1,6 +1,4 @@
-﻿using System.Buffers.Binary;
-using System.Collections.ObjectModel;
-using OpenCompote.SGA.Parsers;
+﻿using OpenCompote.SGA.Parsers;
 
 namespace OpenCompote.SGA;
 
@@ -17,6 +15,7 @@ public class SgaArchive: IDisposable
     private readonly SgaMode _mode;
     internal string _archiveName;
     internal DateTimeOffset? _lastModified = null;
+    internal uint? _blockSize = null;
     internal readonly Stream _archiveStream;
     internal readonly TimeProvider _timeProvider;
 
@@ -94,6 +93,45 @@ public class SgaArchive: IDisposable
            return _lastModified; 
         }
     }
+
+    /// <summary>
+    /// Gets or sets the archive block size.
+    /// </summary>
+    /// <exception cref="ObjectDisposedException">The archive was already closed.</exception>
+    /// <exception cref="InvalidOperationException">Setter throws this exception when the archive was opened in read-only mode.</exception>
+    /// <exception cref="NotSupportedException">
+    /// Setter throws this exception when you try to set the value to an archive which version does not support file block error correction.
+    /// </exception>
+    /// <exception cref="ArgumentOutOfRangeException">Setter throws this exception when the new value is <see langword="null"/> or 0.</exception>
+    /// <remarks>
+    /// This value is available only for SGA <see cref="SgaVersion.V7"/> and newer archives. Older archive versions does not support block size.
+    /// Accessing this property on unsupported versions will always return <see langword="null"/>.
+    /// </remarks>
+    public uint? BlockSize
+    {
+        get{
+           ThrowIfDisposed();
+           return _blockSize;
+        }
+        set{
+            ThrowIfDisposed();
+            
+            if(_mode == SgaMode.Read)
+                throw new InvalidOperationException("Cannot write to an archive opened in read-only mode.");
+            if(Version < SgaVersion.V7)
+                throw new NotSupportedException("Block size is only supported for SGA V7 and newer.");
+            if(value is null || value == 0)
+                throw new ArgumentOutOfRangeException(nameof(value), "Block size must be greater than zero.");
+            
+            BlockSizeChanged = true;
+            _blockSize = value;
+        }
+    }
+
+    /// <summary>
+    /// Holds the information if the block size changed or not. Needed to invalidate the usage of validate method.
+    /// </summary>
+    internal bool BlockSizeChanged { get; private set;} = false;
 
     /// <summary>
     /// Initializes new instance of SgaArchive on the given empty stream in the specific mode, using specific SGA version, specifying whether to leave the stream open. 
@@ -226,11 +264,15 @@ public class SgaArchive: IDisposable
                 case SgaMode.Write:
 
                     // When the archive is changed i need to write to a temp stream first and the move it to the target stream.
-                    // Preallocate the change stream to a reasonable default. in this case the size of the target stream.
-                    var writeStream = new MemoryStream((int)_archiveStream.Length);
+                    var writeStream = new MemoryStream();
                     _parser.Write(this, writeStream);
+
+                    // Ensure that both stream positions are at the start of a file.
                     writeStream.Position = 0;
-                    writeStream.CopyTo(_archiveStream);
+                    _archiveStream.Position = 0;
+                    
+                    writeStream.CopyTo(_archiveStream); // copies the new contents to the archive stream
+                    _archiveStream.SetLength(writeStream.Length); // Force the file length to be the same as the temp length.
                     break;
             }
         }

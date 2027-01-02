@@ -1,5 +1,6 @@
 using System.IO.Compression;
 using System.IO.Hashing;
+using System.Security.Cryptography;
 using OpenCompote.SGA.CustomStreams;
 
 namespace OpenCompote.SGA;
@@ -11,16 +12,19 @@ public class SgaFile: SgaEntry
 {
     private readonly bool _isInStream = false;
     private readonly uint _dataOffset;
+    private readonly byte[] _hashArray = [];
     private Stream? _fileContents;
-    private bool _isOpen;
+    private bool _isOpen = false;
+    private bool _hasChanged = false;
     private StorageType _storageType;
+    private VerificationType? _verificationType;
     private uint _size;
     private uint _compressedSize;
     private DateTimeOffset? _modified;
     private uint? _crc;
 
     /// <summary>
-    /// Gets or sets the file's storage type.
+    /// Gets or sets the file storage type.
     /// </summary>
     /// <exception cref="ObjectDisposedException">This file was deleted or the parent archive has been disposed.</exception>
     /// <exception cref="InvalidOperationException">The archive is opened in read-only mode.</exception>
@@ -36,7 +40,7 @@ public class SgaFile: SgaEntry
         set
         {
             ThrowIfDeleted();
-            if(Drive!.Archive.Mode == SgaMode.Read)
+            if(Drive.Archive.Mode == SgaMode.Read)
                 throw new InvalidOperationException("Writing is not supported.");
             if(_isOpen)
                 throw new IOException("Cannot change Storage type when file is open.");
@@ -57,7 +61,44 @@ public class SgaFile: SgaEntry
             }
 
             _compressedSize = (uint)_fileContents!.Length;
+            _hasChanged = true;
             _storageType = value;
+        }
+    }
+
+    /// <summary>
+    /// Gets or sets the file verification type.
+    /// </summary>
+    /// <exception cref="ObjectDisposedException">This file was deleted or the parent archive has been disposed.</exception>
+    /// <exception cref="InvalidOperationException">The archive is opened in read-only mode.</exception>
+    /// <exception cref="IOException">The entry is currently open for writing and verification type cannot be changed.</exception>
+    /// <exception cref="ArgumentOutOfRangeException">The new value is <see langword="null"/> or is not a valid option for <see cref="SGA.VerificationType"/>.</exception>
+    /// <remarks>
+    /// This value is available only for SGA <see cref="SgaVersion.V7"/> and newer archives. Older archive versions does not support verification type.
+    /// Accessing this property on unsupported versions will always return <see langword="null"/>.
+    /// </remarks>
+    public VerificationType? VerificationType
+    {
+        get{
+            ThrowIfDeleted();
+            return _verificationType;
+        }
+
+        set{
+            ThrowIfDeleted();
+            if(Drive.Archive.Mode == SgaMode.Read)
+                throw new InvalidOperationException("Writing is not supported.");
+            if(_isOpen)
+                throw new IOException("Cannot change verification type when file is open.");
+            if(Drive.Archive.Version < SgaVersion.V7)
+                throw new NotSupportedException("Verification type is only supported for SGA V7 and newer.");
+            if(value is null || !Enum.IsDefined((VerificationType)value))
+                throw new ArgumentOutOfRangeException(nameof(value));
+            if(_verificationType == value)
+                return;
+            
+            _hasChanged = true;
+            _verificationType = value;
         }
     }
 
@@ -112,16 +153,20 @@ public class SgaFile: SgaEntry
         set
         {
             ThrowIfDeleted();
-            if(Drive!.Archive.Mode == SgaMode.Read)
+            if(Drive.Archive.Mode == SgaMode.Read)
                 throw new InvalidOperationException("Writing is not supported.");
             _modified = value;
         }
     }
 
     /// <summary>
-    /// Get the CRC(Cyclic redundant check) of the opened file. Only loaded when present in the archive. If the crc in newly open archive this property will be <see langword="null"/>.
+    /// Get the CRC(Cyclic redundant check) of the file. Only loaded when present in the archive. If the crc in newly open archive this property will be <see langword="null"/>.
     /// CRC is automatically calculated for sga versions which are using CRCs. CRCs are not automatically check when file is opened, but you can check the your self by opening the file.
     /// </summary>
+    /// <remarks>
+    /// For sga versions <see cref="SgaVersion.V5"/> and lower the crc is the CRC of the uncompressed file contents. 
+    /// For Sga versions <see cref="SgaVersion.V7"/> and higher the crc is the CRC of the compressed file contents.
+    /// </remarks>
     /// <exception cref="ObjectDisposedException">This file was deleted or the parent archive has been disposed.</exception>
     public uint? Crc
     {
@@ -132,16 +177,21 @@ public class SgaFile: SgaEntry
         }
     }
 
-    internal SgaFile(string name, StorageType type, SgaDrive drive, SgaFolder? parent)
+    internal SgaFile(string name, StorageType storageType, VerificationType verificationType, SgaDrive drive, SgaFolder? parent)
     {   
-        Drive = drive;
+        _drive = drive;
         _name = name;
-        _storageType = type;
+        _storageType = storageType;
+        // If the archive is from a version which does not support verification type set it to null, else set it to provided value.
+        _verificationType = drive.Archive.Version >= SgaVersion.V7 ? verificationType : null;
         Parent = parent;
-        _modified = drive!.Archive!._timeProvider.GetLocalNow();
+        _modified = drive.Archive._timeProvider.GetLocalNow();
         _crc = 0;
     }
 
+    /// <summary>
+    /// SGA V2-V5 Constructor
+    /// </summary>
     internal SgaFile(
         string name, 
         StorageType type,
@@ -159,10 +209,41 @@ public class SgaFile: SgaEntry
         _storageType = type;
         _compressedSize = compressedSize;
         _size = size;
-        Drive = drive;
+        _drive = drive;
         Parent = parent;
         _modified = modified;
         _crc = crc;
+        _isInStream = true;
+    }
+
+    /// <summary>
+    /// SGA V7+ Constructor
+    /// </summary>
+    internal SgaFile(
+        string name,
+        StorageType type,
+        VerificationType verificationType,
+        uint dataOffset,
+        uint compressedSize,
+        uint size,
+        DateTimeOffset modified,
+        uint crc,
+        byte[] hashes,
+        SgaDrive drive,
+        SgaFolder? parent
+    )
+    {
+        _dataOffset = dataOffset;
+        _name = name;
+        _storageType = type;
+        _verificationType = verificationType;
+        _compressedSize = compressedSize;
+        _size = size;
+        _drive = drive;
+        Parent = parent;
+        _modified = modified;
+        _crc = crc;
+        _hashArray = hashes;
         _isInStream = true;
     }
 
@@ -184,7 +265,7 @@ public class SgaFile: SgaEntry
     {   
         ThrowIfDeleted();
 
-        switch (Drive!.Archive.Mode)
+        switch (Drive.Archive.Mode)
         {
             case SgaMode.Read:
                 return OpenReadOnly();
@@ -196,10 +277,75 @@ public class SgaFile: SgaEntry
         }
     }
 
+    /// <summary>
+    /// Validates the file contents against the archive's stored CRC or block hash data.
+    /// </summary>
+    /// <returns>
+    /// <see cref="ValidationStatus.Valid"/> when validation succeeds,
+    /// <see cref="ValidationStatus.Invalid"/> when the contents differ,
+    /// <see cref="ValidationStatus.NotConfigured"/> when validation is disabled,
+    /// or <see cref="ValidationStatus.NotSupported"/> when validation cannot be performed.
+    /// </returns>
+    /// <remarks>
+    /// SGA archives before <see cref="SgaVersion.V7"/> use the CRC-32 value if the <see cref="Crc"/> property is present.
+    /// V7 and newer archives use the configured <see cref="VerificationType"/>, which may validate the entire file or individual blocks.
+    /// Validation is not supported if the file or the <see cref="SgaArchive.BlockSize"/> changed, verification data is missing.
+    /// </remarks>
+    /// <exception cref="ObjectDisposedException">This file was deleted or the parent archive has been disposed.</exception>
+    public ValidationStatus Validate()
+    {
+        ThrowIfDeleted();
+
+        if(_hasChanged ||
+           Drive.Archive.Version < SgaVersion.V7 && Crc == null ||
+           Drive.Archive.Version >= SgaVersion.V7 && VerificationType == null ||
+           Drive.Archive.Version >= SgaVersion.V7 && Drive.Archive.BlockSizeChanged ||
+           Drive.Archive.Version >= SgaVersion.V7 && VerificationType == SGA.VerificationType.Crc && Crc == null
+        )
+            return ValidationStatus.NotSupported;
+        
+        if(Drive.Archive.Version < SgaVersion.V7)
+        {
+            Stream contents = OpenReadOnly();
+            
+            Crc32 crc = new Crc32();
+            crc.Append(contents);
+
+            if(crc.GetCurrentHashAsUInt32() == _crc)
+                return ValidationStatus.Valid;
+            else
+                return ValidationStatus.Invalid;
+        }
+
+        switch (VerificationType)
+        {
+            case SGA.VerificationType.None:
+                return ValidationStatus.NotConfigured;
+            case SGA.VerificationType.Crc:
+                Stream contents = new ReadSubStream(Drive.Archive._archiveStream, _dataOffset, CompressedSize);
+                
+                Crc32 crc = new Crc32();
+                crc.Append(contents);
+
+                if(crc.GetCurrentHashAsUInt32() == _crc)
+                    return ValidationStatus.Valid;
+                else
+                    return ValidationStatus.Invalid;            
+            case SGA.VerificationType.CrcBlocks:
+                return ValidateCrcBlocks();
+            case SGA.VerificationType.Md5Blocks:
+                return ValidateMd5Blocks();
+            case SGA.VerificationType.Sha1Blocks:
+                return ValidateSha1Blocks();
+            default:
+                return ValidationStatus.NotSupported;
+        }
+    }   
+
     internal Stream GetResultStream()
     {
         if(_isInStream && _fileContents == null)
-            return new ReadSubStream(Drive!.Archive._archiveStream, _dataOffset, CompressedSize);
+            return new ReadSubStream(Drive.Archive._archiveStream, _dataOffset, CompressedSize);
             
         return _fileContents!;    
     }
@@ -208,7 +354,7 @@ public class SgaFile: SgaEntry
     {
         ThrowIfDeleted();
         
-        if(Drive!.Archive.Mode == SgaMode.Read)
+        if(Drive.Archive.Mode == SgaMode.Read)
             throw new InvalidOperationException("Deleting is not supported in this mode.");
         if(_isOpen)
             throw new IOException("Open file cannot be deleted.");
@@ -223,7 +369,7 @@ public class SgaFile: SgaEntry
         }
 
         Parent = null;
-        Drive = null;
+        _drive = null;
         
         _fileContents?.Dispose();
     }
@@ -236,7 +382,7 @@ public class SgaFile: SgaEntry
 
             if (_isInStream)
             {
-                var tempStream = new ReadSubStream(Drive!.Archive!._archiveStream, _dataOffset, CompressedSize);;
+                var tempStream = new ReadSubStream(Drive.Archive._archiveStream, _dataOffset, CompressedSize);;
                 tempStream.CopyTo(_fileContents);
                 _fileContents.Position = 0;
             }
@@ -288,7 +434,7 @@ public class SgaFile: SgaEntry
 
     private Stream OpenReadOnly()
     {
-        ReadSubStream compressed = new ReadSubStream(Drive!.Archive!._archiveStream, _dataOffset, CompressedSize);
+        ReadSubStream compressed = new ReadSubStream(Drive.Archive._archiveStream, _dataOffset, CompressedSize);
 
         if(StorageType == StorageType.Uncompress)
             return compressed;
@@ -308,22 +454,137 @@ public class SgaFile: SgaEntry
 
         _fileContents ??= new MemoryStream();
         _isOpen = true;
+        _hasChanged = true;
 
-        return new WrapperStream(_fileContents, (hasChange) =>
+        return new WrapperStream(_fileContents, (hasChanged) =>
         {
             _size = (uint)_fileContents.Length;
-            _crc = CalculateCrc();
+            
+            // In SGA V5 and lower the CRC is the CRC of uncompressed content.
+            if(Drive.Archive.Version <= SgaVersion.V5)
+                _crc = CalculateCrc();
+
 
             if(StorageType != StorageType.Uncompress)
                 _fileContents = CompressFileContents();
+
+            // In SGA version is bigger the CRC is calculated from compressed content.
+            if(Drive.Archive.Version > SgaVersion.V5)
+                _crc = CalculateCrc();
 
             _compressedSize = (uint)_fileContents.Length;
             _isOpen = false;
 
             // Only change the modified time when the contents was modified.
-            if(hasChange)
-                _modified = Drive!.Archive!._timeProvider.GetLocalNow();
+            if(hasChanged)
+                _modified = Drive.Archive._timeProvider.GetLocalNow();
         });
+    }
+
+    private const int MD5_DIGEST_LENGTH = 16;
+    private const int CRC_DIGEST_LENGTH = 4;
+    private const int SHA1_DIGEST_LENGTH = 20;
+
+    private ValidationStatus ValidateMd5Blocks()
+    {
+        using Stream contents = new ReadSubStream(Drive.Archive._archiveStream, _dataOffset, CompressedSize);
+        using IncrementalHash hash = IncrementalHash.CreateHash(HashAlgorithmName.MD5);
+
+        byte[] buffer = GC.AllocateUninitializedArray<byte>(32 * 1024);
+        Span<byte> blockHash = stackalloc byte[MD5_DIGEST_LENGTH];
+
+        int hashOffset = 0;
+
+        while(contents.Position < contents.Length)
+        {
+            long remaining = Math.Min((long)Drive.Archive._blockSize!, contents.Length - contents.Position);
+
+            while (remaining > 0)
+            {
+                int readSize = (int)Math.Min(buffer.Length, remaining);
+                int bytesRead = contents.Read(buffer, 0, readSize);
+                hash.AppendData(buffer.AsSpan(0, bytesRead));
+                remaining -= bytesRead;
+            }
+
+            hash.GetHashAndReset(blockHash);
+
+            Span<byte> ExpectedHash = _hashArray.AsSpan(hashOffset, MD5_DIGEST_LENGTH);
+            hashOffset += MD5_DIGEST_LENGTH;
+            
+            if(!ExpectedHash.SequenceEqual(blockHash))
+                return ValidationStatus.Invalid;
+        }
+
+        return ValidationStatus.Valid;
+    }
+
+    private ValidationStatus ValidateCrcBlocks()
+    {
+        using Stream contents = new ReadSubStream(Drive.Archive._archiveStream, _dataOffset, CompressedSize);
+        Crc32 hash = new Crc32();
+
+        byte[] buffer = GC.AllocateUninitializedArray<byte>(32 * 1024);
+        Span<byte> blockHash = stackalloc byte[CRC_DIGEST_LENGTH];
+
+        int hashOffset = 0;
+
+        while(contents.Position < contents.Length)
+        {
+            long remaining = Math.Min((long)Drive.Archive._blockSize!, contents.Length - contents.Position);
+
+            while (remaining > 0)
+            {
+                int readSize = (int)Math.Min(buffer.Length, remaining);
+                int bytesRead = contents.Read(buffer, 0, readSize);
+                hash.Append(buffer.AsSpan(0, bytesRead));
+                remaining -= bytesRead;
+            }
+
+            hash.GetHashAndReset(blockHash);
+
+            Span<byte> ExpectedHash = _hashArray.AsSpan(hashOffset, CRC_DIGEST_LENGTH);
+            hashOffset += CRC_DIGEST_LENGTH;
+            
+            if(!ExpectedHash.SequenceEqual(blockHash))
+                return ValidationStatus.Invalid;
+        }
+
+        return ValidationStatus.Valid; 
+    }
+
+    private ValidationStatus ValidateSha1Blocks()
+    {
+        using Stream contents = new ReadSubStream(Drive.Archive._archiveStream, _dataOffset, CompressedSize);
+        using IncrementalHash hash = IncrementalHash.CreateHash(HashAlgorithmName.SHA1);
+
+        byte[] buffer = GC.AllocateUninitializedArray<byte>(32 * 1024);
+        Span<byte> blockHash = stackalloc byte[SHA1_DIGEST_LENGTH];
+
+        int hashOffset = 0;
+
+        while(contents.Position < contents.Length)
+        {
+            long remaining = Math.Min((long)Drive.Archive._blockSize!, contents.Length - contents.Position);
+
+            while (remaining > 0)
+            {
+                int readSize = (int)Math.Min(buffer.Length, remaining);
+                int bytesRead = contents.Read(buffer, 0, readSize);
+                hash.AppendData(buffer.AsSpan(0, bytesRead));
+                remaining -= bytesRead;
+            }
+
+            hash.GetHashAndReset(blockHash);
+
+            Span<byte> ExpectedHash = _hashArray.AsSpan(hashOffset, SHA1_DIGEST_LENGTH);
+            hashOffset += SHA1_DIGEST_LENGTH;
+            
+            if(!ExpectedHash.SequenceEqual(blockHash))
+                return ValidationStatus.Invalid;
+        }
+
+        return ValidationStatus.Valid;
     }
 
 // ----------------------- Extending functions -----------------------

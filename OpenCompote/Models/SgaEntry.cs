@@ -7,6 +7,7 @@ public abstract class SgaEntry
 {
     /// <exclude />
     protected string _name = "";
+    protected SgaDrive? _drive;
 
     /// <summary>
     /// Gets or sets the name of the entry in the SGA archive. Entry name must be a valid sga name. For more info see <see href="/examples/naming.html">File/Folder naming restrictions</see>.
@@ -26,7 +27,7 @@ public abstract class SgaEntry
         {
             // Validate if the entry is open and writable.
             ThrowIfDeleted();
-            if(Drive!.Archive!.Mode == SgaMode.Read)
+            if(Drive.Archive.Mode == SgaMode.Read)
                 throw new InvalidOperationException("Cannot write to an archive opened in read-only mode.");
             
             // Validate if the new name is valid.
@@ -37,7 +38,7 @@ public abstract class SgaEntry
                 return;
 
             // When this entry is in subFolder, update the parent. Else update the drive.
-            if(Parent != null)
+            if(Parent is not null)
             {
                 if(!Parent._entries.TryAdd(trimmedName,this))
                     throw new ArgumentException($"Sga entry named '{trimmedName}' already exists.");
@@ -60,7 +61,7 @@ public abstract class SgaEntry
     /// <summary>
     /// Gets the fully qualified path of the entry in the SGA drive.
     /// </summary>
-    /// <exception cref="ObjectDisposedException">The SGA archive for this folder has been disposed, or this entry is deleted.</exception>
+    /// <exception cref="ObjectDisposedException">The SGA archive for this entry has been disposed, or this entry is deleted.</exception>
     public string Path
     {
         get
@@ -69,7 +70,7 @@ public abstract class SgaEntry
             List<string> pathParts = [];
             
             SgaEntry? current = this;
-            while (current != null)
+            while (current is not null)
             {
                 if(current._name != "")
                     pathParts.Add(current._name);
@@ -77,7 +78,7 @@ public abstract class SgaEntry
                 current = current.Parent;
             }
             
-            pathParts.Add(Drive!.Name.ToUpper() + ":");
+            pathParts.Add(Drive.Name.ToUpper() + ":");
 
             pathParts.Reverse();
             return string.Join("\\", pathParts);
@@ -92,7 +93,15 @@ public abstract class SgaEntry
     /// <summary>
     /// Gets the SGA drive that the entry belongs to.
     /// </summary>
-    public SgaDrive? Drive {get; internal set;}
+    /// <exception cref="ObjectDisposedException">The SGA archive for this entry has been disposed, or this entry is deleted.</exception>
+    public SgaDrive Drive
+    {
+        get
+        {
+            ThrowIfDeleted();
+            return _drive!;
+        }
+    }
     
     internal abstract void Delete(bool subDelete);
 
@@ -112,7 +121,7 @@ public abstract class SgaEntry
 
     protected internal void ThrowIfDeleted()
     {
-        ObjectDisposedException.ThrowIf(Drive == null || Drive.Archive == null,this);
-        Drive.Archive.ThrowIfDisposed();
+        ObjectDisposedException.ThrowIf(_drive is null, this);
+        _drive.Archive.ThrowIfDisposed();
     }
 }

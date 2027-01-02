@@ -1,7 +1,4 @@
-using System;
-using OpenCompote.SGA;
-
-namespace OpenCompote;
+namespace OpenCompote.SGA.Parsers.Structs;
 
 internal readonly struct FileRecord(
     uint nameOffset,

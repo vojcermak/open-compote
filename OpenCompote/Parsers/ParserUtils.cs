@@ -52,6 +52,28 @@ internal static class ParserUtils
         return hash.GetHashAndReset();
     }
 
+    public static byte[] ReadHashList(Span<byte> hashBlock, VerificationType verificationType, uint hashOffset, uint compressedSize, uint blockSize)
+    {
+        // If verification type is not block or is invalid return an empty array
+        if(!Enum.IsDefined(verificationType) ||
+           verificationType == VerificationType.None||
+           verificationType == VerificationType.Crc)
+           return [];
+
+        // Calculate the number of blocks
+        uint blockCount = compressedSize / blockSize + (compressedSize % blockSize == 0 ? 0u : 1u);
+
+        int hashSize = verificationType switch
+        {
+            VerificationType.CrcBlocks => 4, // The size of CRC-32 in bytes
+            VerificationType.Md5Blocks => 16, // The size of Md5 digest in bytes
+            VerificationType.Sha1Blocks => 20, // The size of Sha1 digest in bytes
+            _ => throw new InvalidDataException()
+        };
+
+        return hashBlock.Slice((int)hashOffset, (int)(hashSize * blockCount)).ToArray();
+    }
+
     public static uint ConvertToSgaTimestamp(DateTimeOffset? value)
     {
         if (value is null)
@@ -66,7 +88,7 @@ internal static class ParserUtils
         return (uint)seconds;
     }
 
-    // This function is used should be used for reading StorageType in all sga version except
+    // This function should be used for reading StorageType in all sga version except
     // for version 2 where the storage type is encoded differently
     public static StorageType ParseStorageType(ushort storageType)
     {
@@ -79,6 +101,18 @@ internal static class ParserUtils
         };
     }
 
+    // For versions 7 and up the storage type field changed its size.
+    public static StorageType ParseStorageType(byte storageType)
+    {
+        return storageType switch
+        {
+            0 => StorageType.Uncompress,
+            1 => StorageType.StreamCompress,
+            2 => StorageType.BufferCompress,
+            _ => throw new InvalidDataException("File Storage flag invalid."),
+        };
+    }
+
     public static ushort WriteStorageType(StorageType storageType)
     {
         return storageType switch
@@ -87,6 +121,43 @@ internal static class ParserUtils
             StorageType.StreamCompress => 256,
             StorageType.BufferCompress => 512,
             _ => throw new InvalidDataException("File storage flag invalid.")
+        };
+    }
+
+    public static byte WriteStorageTypeByte(StorageType storageType)
+    {
+        return storageType switch
+        {
+            StorageType.Uncompress => 0,
+            StorageType.StreamCompress => 1,
+            StorageType.BufferCompress => 2,
+            _ => throw new InvalidDataException("File Storage flag invalid.")
+        };
+    }
+
+    public static VerificationType ParseVerificationType(byte storageType)
+    {
+        return storageType switch
+        {
+            0 => VerificationType.None,
+            1 => VerificationType.Crc,
+            2 => VerificationType.CrcBlocks,
+            3 => VerificationType.Md5Blocks,
+            4 => VerificationType.Sha1Blocks,
+            _ => throw new InvalidDataException("File verification flag invalid."),
+        };
+    }
+
+    public static byte WriteVerificationType(VerificationType verificationType)
+    {
+        return verificationType switch
+        {
+            VerificationType.None => 0,
+            VerificationType.Crc => 1,
+            VerificationType.CrcBlocks => 2,
+            VerificationType.Md5Blocks => 3,
+            VerificationType.Sha1Blocks => 4,
+            _ => throw new InvalidDataException("File verification flag invalid."),
         };
     }
 
