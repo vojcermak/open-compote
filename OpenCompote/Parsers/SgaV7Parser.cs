@@ -1,4 +1,6 @@
 using System.Buffers.Binary;
+using System.IO.Hashing;
+using System.Security.Cryptography;
 using OpenCompote.SGA.Parsers.Structs;
 
 namespace OpenCompote.SGA.Parsers;
@@ -429,17 +431,74 @@ internal class SgaV7Parser : ISgaParser
         sgaStream.Write(toc);
         nameBuffer.Position = 0;
         nameBuffer.CopyTo(sgaStream);
-        sgaStream.Position += hashOffset + 256; // move the stream position to the start of the data block.
-
+        sgaStream.SetLength(sgaStream.Length + hashOffset + 256); // Add the hash block and signature blocks.
+        sgaStream.Seek(0, SeekOrigin.End); // move the stream position to the start of the data block.
 
         byte[] buffer = GC.AllocateUninitializedArray<byte>(32 * 1024);
+        Span<byte> hashBlockBuffer = stackalloc byte[(int)hashOffset];
+        int hashBlockPosition = 0;
+
+        // Initialize hashing functions.
+        Crc32 crcBlockHash = new Crc32();
+        using IncrementalHash md5Hash = IncrementalHash.CreateHash(HashAlgorithmName.MD5);
+        using IncrementalHash sha1Hash = IncrementalHash.CreateHash(HashAlgorithmName.SHA1);
 
         // Write the actual content of the files.
         foreach(var file in fileList)
         {
-            // Do not write file metadata if they were not present in the original file.
+            if(file.CompressedSize == 0)
+                continue;
 
-            //ParserUtils.WriteFileContents(file, sgaStream, null, buffer);
+            using Stream fileContents = file.GetResultStream();
+
+            while (fileContents.Position < fileContents.Length)
+            {
+                long blockRemaining = Math.Min(blockSize, fileContents.Length - fileContents.Position);
+
+                while (blockRemaining > 0)
+                {
+                    int readSize = (int)Math.Min(buffer.Length, blockRemaining);
+                    int bytesRead = fileContents.Read(buffer, 0, readSize);
+                    if(bytesRead == 0)
+                        throw new EndOfStreamException("File content ended before the recorded compressed size.");
+
+                    ReadOnlySpan<byte> data = buffer.AsSpan(0, bytesRead);
+                    switch(file.VerificationType)
+                    {
+                        case VerificationType.CrcBlocks:
+                            crcBlockHash.Append(data);
+                            break;
+                        case VerificationType.Md5Blocks:
+                            md5Hash.AppendData(data);
+                            break;
+                        case VerificationType.Sha1Blocks:
+                            sha1Hash.AppendData(data);
+                            break;
+                    }
+
+                    sgaStream.Write(data);
+                    blockRemaining -= bytesRead;
+                }
+
+                switch(file.VerificationType)
+                {
+                    case VerificationType.CrcBlocks:
+                        crcBlockHash.GetHashAndReset(hashBlockBuffer.Slice(hashBlockPosition, 4));
+                        hashBlockPosition += 4;
+                        break;
+                    case VerificationType.Md5Blocks:
+                        md5Hash.GetHashAndReset(hashBlockBuffer.Slice(hashBlockPosition, 16));
+                        hashBlockPosition += 16;
+                        break;
+                    case VerificationType.Sha1Blocks:
+                        sha1Hash.GetHashAndReset(hashBlockBuffer.Slice(hashBlockPosition, 20));
+                        hashBlockPosition += 20;
+                        break;
+                }
+            }
         }
+
+        sgaStream.Position = FILE_HEADER_SIZE + nameBuffer.Length + nameOffset; // Seek to the start of the hash block.
+        sgaStream.Write(hashBlockBuffer); // Write the hash block buffer.
     }
 }
